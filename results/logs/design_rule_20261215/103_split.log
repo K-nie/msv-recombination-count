@@ -1,0 +1,3 @@
+seed 20261215, 100 draws: 67 train, 33 validate
+first five by file order: [('abc_0003', 'train'), ('abc_0004', 'train'), ('abc_0005', 'train'), ('abc_0011', 'train'), ('abc_0012', 'train')]
+wrote results/tables/design_rule_split.csv

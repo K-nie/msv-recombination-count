@@ -1,0 +1,10 @@
+"stratum","genomes","climate","covariate","r_gen_clim","p_gen_clim","r_gen_clim_given_cov","p_gen_clim_given_cov","r_cov_clim"
+"all genomes with climate",796,"sampling-year value","geographic distance",0.0936,0.005,0.0488,0.025,0.263
+"all genomes with climate",796,"sampling-year anomaly","difference in collection year",-0.0323,0.935,-0.0472,0.99,0.2004
+"all genomes with climate",796,"sampling-year anomaly","(anomaly against geography, diagnostic)",NA,NA,NA,NA,0.011
+"within strain A",639,"sampling-year value","geographic distance",0.1726,0.005,0.11,0.005,0.2644
+"within strain A",639,"sampling-year anomaly","difference in collection year",0.108,0.005,0.0596,0.005,0.1964
+"within strain A",639,"sampling-year anomaly","(anomaly against geography, diagnostic)",NA,NA,NA,NA,0.0515
+"within strain B",59,"sampling-year value","geographic distance",0.1981,0.005,-0.2823,1,0.4967
+"within strain B",59,"sampling-year anomaly","difference in collection year",0.1582,0.005,0.1127,0.005,0.2804
+"within strain B",59,"sampling-year anomaly","(anomaly against geography, diagnostic)",NA,NA,NA,NA,0.3281

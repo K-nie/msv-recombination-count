@@ -1,0 +1,2 @@
+checks passed: [('events', 66, np.int64(66)), ('breakpoints', 132, np.int64(132)), ('breakpoints in SIR', 21, np.float64(21.0)), ('informative columns in SIR', 102, 102), ('informative columns total', 1293, 1293)]
+versions: numpy 2.4.6 pandas 2.3.3 matplotlib 3.11.2

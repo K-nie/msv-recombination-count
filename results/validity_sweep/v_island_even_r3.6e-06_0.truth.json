@@ -1,0 +1,1 @@
+{"scenario": "island_even", "kind": "island", "mig": 0.0005, "weights": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1], "n": 933, "rho_per_site": 3.6e-06, "mu_per_site": 2e-05, "replicate": 0, "seed": 20261302, "mean_pairwise_divergence": 0.09004, "segregating_sites": 1042, "true_re_events": 322, "true_topology_changes": 129, "polymorphic_columns": 1036}

@@ -1,0 +1,3 @@
+method,replicates_fitted,replicates_zero,slope,fraction_exp_intercept,residual_sd_log,inverted_at,K_hat,K_lo95,K_hi95
+RDP5CL,38,2,0.978,0.664,0.22,49.0,81.5,52.3,127.4
+3SEQ exact signatures,38,2,0.7,2.61,0.299,,,,

@@ -1,0 +1,1 @@
+{"n": 933, "rho_per_site": 3e-05, "mu_per_site": 3.6e-05, "Ne": 1000.0, "demes": 1, "migration_rate": 0.0, "replicate": 1, "seed": 20261443, "mean_pairwise_divergence": 0.05962, "segregating_sites": 1135, "true_re_events": 2169, "true_topology_changes": 797, "polymorphic_columns": 1133}

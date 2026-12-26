@@ -1,0 +1,15 @@
+# Step 1 of the ABC reference run: simulate 300 accepted alignments.
+universe                = vanilla
+executable              = simulate.sh
+should_transfer_files   = YES
+when_to_transfer_output = ON_EXIT
+transfer_input_files    = 22_sim_recomb_truth.py,86_validity_sweep_sim.py,90_abc_reference_sim.py
+transfer_output_files   = fasta,tags.txt,draws_log.json
+output                  = logs/simulate.out
+error                   = logs/simulate.err
+log                     = logs/condor.log
+request_cpus            = 1
+request_memory          = 4GB
+request_disk            = 10GB
+requirements            = (OpSys == "LINUX") && (Arch == "X86_64")
+queue

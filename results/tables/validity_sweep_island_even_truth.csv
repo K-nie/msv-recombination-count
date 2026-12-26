@@ -1,0 +1,7 @@
+scenario,n,rho_per_site,mu_per_site,demes,replicate,seed,mean_pairwise_divergence,segregating_sites,true_re_events,true_topology_changes,polymorphic_columns,triplets,triplets_used,detected_bp_exact,detected_bp_bin,detected_parentpair,detected_parentpair_bp,top_class_rows,singleton_signatures,status,pvals_approximated
+island_even,933,3.6e-06,2e-05,10,0,20261302,0.09004,1042,322,129,1036,933,933,42,37,29,45,164,8,ok,0
+island_even,933,3.6e-06,2e-05,10,1,20261309,0.10182,1066,310,100,1057,933,933,37,31,24,37,119,6,ok,0
+island_even,933,3.6e-06,2e-05,10,2,20261316,0.0585,927,202,94,920,933,933,39,30,36,40,118,6,ok,0
+island_even,933,3.6e-06,2e-05,10,3,20261323,0.07285,1091,343,112,1085,933,933,39,26,37,47,175,9,ok,0
+island_even,933,3.6e-06,2e-05,10,4,20261330,0.05142,938,241,106,937,933,933,47,42,41,47,81,13,ok,0
+island_even,933,3.6e-06,2e-05,10,5,20261337,0.0525,980,242,111,977,933,933,46,35,43,49,96,8,ok,0

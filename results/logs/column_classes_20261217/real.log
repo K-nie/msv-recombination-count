@@ -1,0 +1,5 @@
+real         msv_935.aln.fasta                  var  1806  sing   513  info  1293
+wrote results/tables/column_classes_real.csv
+  real variable     median    1806  range 1806-1806
+  real singleton    median     513  range 513-513
+  real informative  median    1293  range 1293-1293

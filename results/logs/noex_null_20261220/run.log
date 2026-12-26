@@ -1,0 +1,90 @@
+real alignment: {'K_cap': 12, 'K_rep': 17, 'N': 20, 'Delta': 9, 'recur_cap': 1, 'recur_rep': 2, 'n_shared_edges': 6, 'frac_shared_below_clock': 1.0, 'scenario': 'REAL', 'seed': -1}
+scenario   K_cap        K_rep        N            Delta        shared       recur_cap    recur_rep   (mean [min,max])
+A         21.9[18,26]  21.9[18,25]  23.3[20,27]  19.6[17,23]  17.5[12,22]   0.0[0,2]     0.0[0,1]
+C         12.0[9,15]   16.6[14,20]  16.7[14,20]  11.0[8,14]    7.3[3,12]    0.0[0,0]     0.0[0,0]
+A_JC      22.5[19,26]  22.5[20,25]  23.7[21,27]  20.3[17,24]  18.4[13,22]   0.0[0,1]     0.0[0,1]
+REAL      12.0[12,12]  17.0[17,17]  20.0[20,20]   9.0[9,9]     6.0[6,6]     1.0[1,1]     2.0[2,2]
+real alignment: {'K_cap': 12, 'K_rep': 17, 'N': 20, 'Delta': 9, 'recur_cap': 1, 'recur_rep': 2, 'n_shared_edges': 6, 'frac_shared_below_clock': 1.0, 'scenario': 'REAL', 'seed': -1}
+scenario   K_cap        K_rep        N            Delta        shared       recur_cap    recur_rep   (mean [min,max])
+A         21.9[18,25]  22.0[19,26]  23.3[20,26]  19.7[16,22]  17.5[12,22]   0.0[0,1]     0.0[0,1]
+C         12.0[8,15]   16.6[14,19]  16.7[14,19]  11.0[7,14]    7.1[2,12]    0.0[0,0]     0.0[0,0]
+A_JC      22.5[19,25]  22.4[19,25]  23.7[20,27]  20.3[17,23]  18.4[12,22]   0.0[0,1]     0.0[0,0]
+REAL      12.0[12,12]  17.0[17,17]  20.0[20,20]   9.0[9,9]     6.0[6,6]     1.0[1,1]     2.0[2,2]
+real alignment: {'K_cap': 12, 'K_rep': 17, 'N': 20, 'Delta': 9, 'recur_cap': 1, 'recur_rep': 2, 'n_shared_edges': 6, 'frac_shared_below_clock': 1.0, 'scenario': 'REAL', 'seed': -1}
+scenario   K_cap        K_rep        N            Delta        shared       recur_cap    recur_rep   (mean [min,max])
+A         21.9[19,25]  21.9[18,25]  23.2[20,27]  19.6[17,22]  17.6[12,22]   0.0[0,1]     0.0[0,0]
+C         12.0[9,15]   16.6[14,20]  16.7[14,20]  11.0[8,14]    7.2[2,14]    0.0[0,1]     0.0[0,0]
+A_JC      22.5[20,26]  22.5[19,25]  23.7[21,28]  20.3[17,23]  18.4[13,23]   0.0[0,1]     0.0[0,1]
+REAL      12.0[12,12]  17.0[17,17]  20.0[20,20]   9.0[9,9]     6.0[6,6]     1.0[1,1]     2.0[2,2]
+real alignment: {'K_cap': 12, 'K_rep': 17, 'N': 20, 'Delta': 9, 'recur_cap': 1, 'recur_rep': 2, 'n_shared_edges': 6, 'frac_shared_below_clock': 1.0, 'scenario': 'REAL', 'seed': -1}
+scenario   K_cap        K_rep        N            Delta        shared       recur_cap    recur_rep   (mean [min,max])
+A         22.0[18,26]  21.9[19,26]  23.2[20,27]  19.7[17,22]  17.6[12,22]   0.0[0,1]     0.0[0,1]
+C         12.0[9,15]   16.6[14,21]  16.7[14,21]  11.0[8,14]    7.2[2,13]    0.0[0,0]     0.0[0,0]
+A_JC      22.5[19,26]  22.4[20,25]  23.7[21,27]  20.3[17,23]  18.4[12,23]   0.0[0,1]     0.0[0,0]
+REAL      12.0[12,12]  17.0[17,17]  20.0[20,20]   9.0[9,9]     6.0[6,6]     1.0[1,1]     2.0[2,2]
+real alignment: {'K_cap': 12, 'K_rep': 17, 'N': 20, 'Delta': 9, 'recur_cap': 1, 'recur_rep': 2, 'n_shared_edges': 6, 'frac_shared_below_clock': 1.0, 'scenario': 'REAL', 'seed': -1}
+scenario   K_cap        K_rep        N            Delta        shared       recur_cap    recur_rep   (mean [min,max])
+A         21.9[18,25]  21.9[19,25]  23.2[20,27]  19.6[17,22]  17.4[12,22]   0.0[0,1]     0.0[0,1]
+C         12.0[8,15]   16.7[14,20]  16.7[14,20]  10.9[7,14]    7.1[2,13]    0.0[0,0]     0.0[0,0]
+A_JC      22.5[19,25]  22.5[20,25]  23.7[21,28]  20.3[18,23]  18.4[12,23]   0.0[0,1]     0.0[0,0]
+REAL      12.0[12,12]  17.0[17,17]  20.0[20,20]   9.0[9,9]     6.0[6,6]     1.0[1,1]     2.0[2,2]
+real alignment: {'K_cap': 12, 'K_rep': 17, 'N': 20, 'Delta': 9, 'recur_cap': 1, 'recur_rep': 2, 'n_shared_edges': 6, 'frac_shared_below_clock': 1.0, 'scenario': 'REAL', 'seed': -1}
+scenario   K_cap        K_rep        N            Delta        shared       recur_cap    recur_rep   (mean [min,max])
+A         21.9[18,26]  21.9[19,25]  23.2[20,27]  19.7[17,23]  17.6[12,22]   0.0[0,1]     0.0[0,1]
+C         12.0[9,15]   16.6[14,20]  16.6[14,20]  11.0[8,14]    7.2[3,14]    0.0[0,0]     0.0[0,0]
+A_JC      22.5[20,25]  22.5[20,25]  23.7[21,28]  20.3[17,22]  18.4[13,22]   0.0[0,1]     0.0[0,1]
+REAL      12.0[12,12]  17.0[17,17]  20.0[20,20]   9.0[9,9]     6.0[6,6]     1.0[1,1]     2.0[2,2]
+real alignment: {'K_cap': 12, 'K_rep': 17, 'N': 20, 'Delta': 9, 'recur_cap': 1, 'recur_rep': 2, 'n_shared_edges': 6, 'frac_shared_below_clock': 1.0, 'scenario': 'REAL', 'seed': -1}
+scenario   K_cap        K_rep        N            Delta        shared       recur_cap    recur_rep   (mean [min,max])
+A         21.9[18,26]  21.9[17,25]  23.2[20,27]  19.7[16,23]  17.6[12,22]   0.0[0,1]     0.0[0,1]
+C         12.0[8,16]   16.6[14,20]  16.6[14,20]  11.0[7,14]    7.2[2,14]    0.0[0,0]     0.0[0,0]
+A_JC      22.5[20,26]  22.5[19,25]  23.7[21,27]  20.3[17,22]  18.5[12,22]   0.0[0,0]     0.0[0,1]
+REAL      12.0[12,12]  17.0[17,17]  20.0[20,20]   9.0[9,9]     6.0[6,6]     1.0[1,1]     2.0[2,2]
+real alignment: {'K_cap': 12, 'K_rep': 17, 'N': 20, 'Delta': 9, 'recur_cap': 1, 'recur_rep': 2, 'n_shared_edges': 6, 'frac_shared_below_clock': 1.0, 'scenario': 'REAL', 'seed': -1}
+scenario   K_cap        K_rep        N            Delta        shared       recur_cap    recur_rep   (mean [min,max])
+A         21.9[18,25]  21.9[18,25]  23.2[20,26]  19.6[17,22]  17.4[12,22]   0.0[0,1]     0.0[0,1]
+C         12.0[8,16]   16.6[14,20]  16.6[14,20]  11.0[7,15]    7.2[2,14]    0.0[0,1]     0.0[0,0]
+A_JC      22.5[19,25]  22.5[19,25]  23.7[21,28]  20.3[17,23]  18.3[13,22]   0.0[0,1]     0.0[0,0]
+REAL      12.0[12,12]  17.0[17,17]  20.0[20,20]   9.0[9,9]     6.0[6,6]     1.0[1,1]     2.0[2,2]
+real alignment: {'K_cap': 12, 'K_rep': 17, 'N': 20, 'Delta': 9, 'recur_cap': 1, 'recur_rep': 2, 'n_shared_edges': 6, 'frac_shared_below_clock': 1.0, 'scenario': 'REAL', 'seed': -1}
+scenario   K_cap        K_rep        N            Delta        shared       recur_cap    recur_rep   (mean [min,max])
+A         21.9[18,25]  22.0[19,25]  23.2[20,26]  19.7[16,22]  17.6[11,22]   0.0[0,1]     0.0[0,1]
+C         12.0[8,15]   16.6[14,20]  16.7[14,20]  10.9[7,14]    7.2[2,13]    0.0[0,1]     0.0[0,0]
+A_JC      22.5[20,26]  22.5[19,26]  23.7[21,27]  20.3[17,23]  18.5[12,22]   0.0[0,1]     0.0[0,1]
+REAL      12.0[12,12]  17.0[17,17]  20.0[20,20]   9.0[9,9]     6.0[6,6]     1.0[1,1]     2.0[2,2]
+real alignment: {'K_cap': 12, 'K_rep': 17, 'N': 20, 'Delta': 9, 'recur_cap': 1, 'recur_rep': 2, 'n_shared_edges': 6, 'frac_shared_below_clock': 1.0, 'scenario': 'REAL', 'seed': -1}
+scenario   K_cap        K_rep        N            Delta        shared       recur_cap    recur_rep   (mean [min,max])
+A         21.9[19,25]  21.9[19,25]  23.2[21,26]  19.6[16,22]  17.5[11,22]   0.0[0,1]     0.0[0,1]
+C         12.0[9,15]   16.6[14,20]  16.6[14,20]  10.9[8,14]    7.1[2,13]    0.0[0,1]     0.0[0,0]
+A_JC      22.5[19,26]  22.4[20,25]  23.6[21,27]  20.3[17,23]  18.4[13,23]   0.0[0,0]     0.0[0,1]
+REAL      12.0[12,12]  17.0[17,17]  20.0[20,20]   9.0[9,9]     6.0[6,6]     1.0[1,1]     2.0[2,2]
+real alignment: {'K_cap': 12, 'K_rep': 17, 'N': 20, 'Delta': 9, 'recur_cap': 1, 'recur_rep': 2, 'n_shared_edges': 6, 'frac_shared_below_clock': 1.0, 'scenario': 'REAL', 'seed': -1}
+scenario   K_cap        K_rep        N            Delta        shared       recur_cap    recur_rep   (mean [min,max])
+A         21.9[18,25]  21.9[18,25]  23.2[20,27]  19.6[17,23]  17.5[11,22]   0.0[0,0]     0.0[0,1]
+C         12.0[9,15]   16.6[14,20]  16.6[14,20]  10.9[8,14]    7.2[2,13]    0.0[0,0]     0.0[0,0]
+A_JC      22.5[19,26]  22.5[19,25]  23.7[21,27]  20.3[17,22]  18.4[11,22]   0.0[0,1]     0.0[0,0]
+REAL      12.0[12,12]  17.0[17,17]  20.0[20,20]   9.0[9,9]     6.0[6,6]     1.0[1,1]     2.0[2,2]
+real alignment: {'K_cap': 12, 'K_rep': 17, 'N': 20, 'Delta': 9, 'recur_cap': 1, 'recur_rep': 2, 'n_shared_edges': 6, 'frac_shared_below_clock': 1.0, 'scenario': 'REAL', 'seed': -1}
+scenario   K_cap        K_rep        N            Delta        shared       recur_cap    recur_rep   (mean [min,max])
+A         22.0[18,25]  21.9[18,26]  23.2[20,26]  19.6[16,22]  17.5[12,22]   0.0[0,1]     0.0[0,1]
+C         12.0[9,15]   16.6[14,21]  16.6[14,21]  11.0[8,14]    7.2[2,13]    0.0[0,0]     0.0[0,0]
+A_JC      22.5[20,27]  22.5[20,26]  23.7[21,27]  20.3[17,23]  18.4[13,22]   0.0[0,1]     0.0[0,1]
+REAL      12.0[12,12]  17.0[17,17]  20.0[20,20]   9.0[9,9]     6.0[6,6]     1.0[1,1]     2.0[2,2]
+real alignment: {'K_cap': 12, 'K_rep': 17, 'N': 20, 'Delta': 9, 'recur_cap': 1, 'recur_rep': 2, 'n_shared_edges': 6, 'frac_shared_below_clock': 1.0, 'scenario': 'REAL', 'seed': -1}
+scenario   K_cap        K_rep        N            Delta        shared       recur_cap    recur_rep   (mean [min,max])
+A         22.0[18,25]  21.9[18,25]  23.2[20,27]  19.7[16,22]  17.6[11,22]   0.0[0,1]     0.0[0,1]
+C         12.0[9,16]   16.6[14,20]  16.7[14,20]  11.0[8,15]    7.2[3,13]    0.0[0,1]     0.0[0,0]
+A_JC      22.5[19,27]  22.5[19,26]  23.7[21,28]  20.3[17,23]  18.4[12,23]   0.0[0,1]     0.0[0,0]
+REAL      12.0[12,12]  17.0[17,17]  20.0[20,20]   9.0[9,9]     6.0[6,6]     1.0[1,1]     2.0[2,2]
+real alignment: {'K_cap': 12, 'K_rep': 17, 'N': 20, 'Delta': 9, 'recur_cap': 1, 'recur_rep': 2, 'n_shared_edges': 6, 'frac_shared_below_clock': 1.0, 'scenario': 'REAL', 'seed': -1}
+scenario   K_cap        K_rep        N            Delta        shared       recur_cap    recur_rep   (mean [min,max])
+A         21.9[18,25]  21.9[19,25]  23.2[20,27]  19.6[17,22]  17.5[11,22]   0.0[0,1]     0.0[0,1]
+C         12.0[8,16]   16.6[13,20]  16.7[13,20]  11.0[7,15]    7.3[2,14]    0.0[0,0]     0.0[0,0]
+A_JC      22.5[19,26]  22.5[20,25]  23.6[21,27]  20.3[18,22]  18.5[12,22]   0.0[0,1]     0.0[0,1]
+REAL      12.0[12,12]  17.0[17,17]  20.0[20,20]   9.0[9,9]     6.0[6,6]     1.0[1,1]     2.0[2,2]
+real alignment: {'K_cap': 12, 'K_rep': 17, 'N': 20, 'Delta': 9, 'recur_cap': 1, 'recur_rep': 2, 'n_shared_edges': 6, 'frac_shared_below_clock': 1.0, 'scenario': 'REAL', 'seed': -1}
+scenario   K_cap        K_rep        N            Delta        shared       recur_cap    recur_rep   (mean [min,max])
+A         21.9[18,26]  21.9[18,25]  23.2[19,26]  19.6[16,22]  17.5[11,22]   0.0[0,1]     0.0[0,1]
+C         12.0[9,15]   16.6[14,20]  16.6[14,20]  11.0[8,14]    7.2[2,13]    0.0[0,0]     0.0[0,0]
+A_JC      22.4[19,26]  22.5[19,26]  23.7[21,28]  20.3[17,23]  18.5[13,22]   0.0[0,0]     0.0[0,1]
+REAL      12.0[12,12]  17.0[17,17]  20.0[20,20]   9.0[9,9]     6.0[6,6]     1.0[1,1]     2.0[2,2]

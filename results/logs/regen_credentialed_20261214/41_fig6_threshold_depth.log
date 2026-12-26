@@ -1,0 +1,21 @@
+- The project is out-of-sync -- use `renv::status()` for details.
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+   T_years K_table K_recomputed   ok
+1    150.0     105          105 TRUE
+2    250.0      32           32 TRUE
+3    350.0      30           30 TRUE
+4    476.2      20           20 TRUE
+5    550.0      20           20 TRUE
+6    650.0      17           17 TRUE
+7    715.0      15           15 TRUE
+8    800.0      14           14 TRUE
+9   1000.0      12           12 TRUE
+10  1500.0       6            6 TRUE
+Warning message:
+In plot_theme(plot) :
+  The `base_size` theme element is not defined in the element hierarchy.
+Warning message:
+In plot_theme(plot) :
+  The `base_size` theme element is not defined in the element hierarchy.
+R version 4.4.2 (2024-10-31) | ggtree 3.14.0 | treeio 1.30.0 | ape 5.8.1 | ggplot2 3.5.2 | patchwork 1.3.2 

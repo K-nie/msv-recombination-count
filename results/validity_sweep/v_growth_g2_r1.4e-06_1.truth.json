@@ -1,0 +1,1 @@
+{"scenario": "growth_g2", "kind": "growth", "gN": 50.0, "weights": null, "n": 933, "rho_per_site": 1.4e-06, "mu_per_site": 2.5e-05, "replicate": 1, "seed": 20261435, "mean_pairwise_divergence": 0.00605, "segregating_sites": 1354, "true_re_events": 101, "true_topology_changes": 98, "polymorphic_columns": 1354}

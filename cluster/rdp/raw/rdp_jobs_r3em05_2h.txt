@@ -1,0 +1,7 @@
+s_d1_n933_r3em05_0 $CLUSTER_HOME/msv_rdp/input/sim933_nohyphen/s_d1_n933_r3em05_0.fasta
+s_d1_n933_r3em05_1 $CLUSTER_HOME/msv_rdp/input/sim933_nohyphen/s_d1_n933_r3em05_1.fasta
+s_d1_n933_r3em05_2 $CLUSTER_HOME/msv_rdp/input/sim933_nohyphen/s_d1_n933_r3em05_2.fasta
+s_d1_n933_r3em05_3 $CLUSTER_HOME/msv_rdp/input/sim933_nohyphen/s_d1_n933_r3em05_3.fasta
+s_d1_n933_r3em05_4 $CLUSTER_HOME/msv_rdp/input/sim933_nohyphen/s_d1_n933_r3em05_4.fasta
+s_d1_n933_r3em05_5 $CLUSTER_HOME/msv_rdp/input/sim933_nohyphen/s_d1_n933_r3em05_5.fasta
+s_d1_n933_r3em05_6 $CLUSTER_HOME/msv_rdp/input/sim933_nohyphen/s_d1_n933_r3em05_6.fasta

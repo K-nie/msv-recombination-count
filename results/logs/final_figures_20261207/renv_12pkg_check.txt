@@ -1,0 +1,13 @@
+- The project is out-of-sync -- use `renv::status()` for details.
+gggenes     installed 0.7.0    lock 0.7.0    agree
+ggfittext   installed 0.10.4   lock 0.10.4   agree
+shades      installed 1.5.0    lock 1.5.0    agree
+gridtext    installed 0.1.6    lock 0.1.6    agree
+curl        installed 7.1.0    lock 7.1.0    agree
+markdown    installed 2.0      lock 2.0      agree
+png         installed 0.1-9    lock 0.1-9    agree
+jpeg        installed 0.1-11   lock 0.1-11   agree
+xml2        installed 1.6.0    lock 1.6.0    agree
+xfun        installed 0.60     lock 0.60     agree
+litedown    installed 0.10     lock 0.10     agree
+commonmark  installed 2.0.0    lock 2.0.0    agree

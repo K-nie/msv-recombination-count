@@ -1,0 +1,61 @@
+════════════════════════════════════════════════════════════════════════════════
+3SEQ -- Full Run
+════════════════════════════════════════════════════════════════════════════════
+
+COMMAND:
+  -full v_growth_g1_r7e-07_0.fasta -ptable $CLUSTER_HOME/msv_recomb/env/share/3seq/PVT.3SEQ.2017.700 -id v_growth_g1_r7e-07_0
+
+Using 933 sequences as parents.
+Using 933 sequences as children.
+
+Need a p-value of 6.17622e-11 to survive multiple comparisons correction.
+
+All recombinant triplets will be recorded to the file "v_growth_g1_r7e-07_0.3s.rec.csv".
+
+Long recombinants will be recorded to the file "v_growth_g1_r7e-07_0.3s.longRec".
+
+Loading P-value table from file
+"$CLUSTER_HOME/msv_recomb/env/share/3seq/PVT.3SEQ.2017.700"
+  Table size : 700 * 700 * 700
+
+This will take 436 MB of memory (RAM). Proceed? (Y/N) - YES
+
+Please be patient while the table loads into memory.
+This will typically take less than twenty seconds.
+
+────────────────────────────────────────────────────────────────────────────────
+
+                                                Recombinant
+Progress    Time Elapsed    Minimum P-Value    Triplets Found
+100.000%      003:23:04       4.091269e-15             6766
+
+────────────────────────────────────────────────────────────────────────────────
+
+Number of triples tested :              8.09557e+08
+Number of p-values computed exactly :   8.09557e+08
+Number of p-values approximated (HS) :  0
+Number of p-values not computed :       0
+
+Number of recombinant triplets :                               	6766
+Number of distinct recombinant sequences :                     	44
+Number of distinct recombinant sequences at least 100nt long : 	44
+Longest of short recombinant segments :                        	1347nt
+
+────────────────────────────────────────────────────────────────────────────────
+
+Rejection of the null hypothesis of clonal evolution at p = 3.31213e-06
+                                                        p = 3.312e-06
+                                            Uncorrected p = 4.09127e-15
+                                            Bonferroni  p = 3.31211e-06
+
+────────────────────────────────────────────────────────────────────────────────
+
+The histogram of P-values has been saved in the file "v_growth_g1_r7e-07_0.3s.pvalHist".
+
+════════════════════════════════════════════════════════════════════════════════
+
+
+                                            ╔══════════════════════════════════╗
+                                            ║ Log saved at 2026/12/10 19:48:10 ║
+                                            ╚══════════════════════════════════╝
+

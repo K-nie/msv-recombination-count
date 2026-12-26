@@ -1,0 +1,123 @@
+--- A: equation (1)
+PASS eq (1) vs multinomial sampling, K=108 m=933  predicted 50.863 simulated 50.845
+PASS eq (1) vs multinomial sampling, K=40 m=60  predicted 14.298 simulated 14.301
+PASS eq (1) vs multinomial sampling, K=200 m=100  predicted 58.146 simulated 58.189
+PASS eq (1) on the real MSV class profile  predicted 53.852 simulated 53.874 of 66 classes
+
+--- B: E[(1-q)^m] = B(a, b+m)/B(a, b)
+PASS symbolic, m=1
+PASS symbolic, m=2
+PASS symbolic, m=3
+PASS symbolic, m=5
+PASS sampled Beta moment, alpha=1e+06 beta=1.07e+08 m=933  sampled 0.00017010593 (se 7.4e-10) beta-ratio 0.000170104938
+PASS sampled Beta moment, alpha=0.166 beta=17.8 m=300  sampled 0.617361759 (se 0.00021) beta-ratio 0.61745804
+PASS sampled Beta moment, alpha=0.0025 beta=0.2675 m=933  sampled 0.973442582 (se 7.8e-05) beta-ratio 0.973447999
+PASS sampled Beta moment, alpha=0.2 beta=21.4 m=933  sampled 0.466150961 (se 0.00022) beta-ratio 0.466167568
+
+--- C: equation (2) against Monte Carlo over Dirichlet shares
+PASS eq (2), K=108 m=933 alpha=0.2  predicted 57.6539 simulated 57.3844
+PASS eq (2), K=108 m=933 alpha=2  predicted 104.2263 simulated 104.1412
+PASS eq (2), K=60 m=120 alpha=0.05  predicted 10.6177 simulated 10.6374
+PASS eq (2), K=30 m=300 alpha=1  predicted 27.3556 simulated 27.4301
+PASS eq (2), K=108 m=933 alpha=1e+06  predicted 107.9816 simulated 107.9816
+
+--- D: even-share limit and saturation at the real sample size
+PASS alpha -> inf gives K[1-(1-1/K)^m]  107.981622 vs 107.981629
+PASS occupancy factor is 0.9998 at K=108, m=933  0.999830
+     events expected with no flagged descendant: 0.0184
+
+--- E: local slope of the primary fit
+PASS dD/dK equals s to within 0.3%, so dK/dD = 1/s  dD/dK 0.491686  1/s 2.030
+PASS E[D] = 0.4925 K + 11.8 reproduces the fit at K=108  model 64.996 line 65.005 (c*m = 11.82)
+
+--- F: coalescent total branch length = 2 H_(n-1)
+PASS n=10  simulated 5.716 predicted 5.658
+PASS n=50  simulated 8.883 predicted 8.958
+PASS n=200  simulated 11.742 predicted 11.746
+
+--- G: the nesting identity, equation (4)
+PASS N = K(T1), s = K-1 for each half, and Delta = K(T2)-1  2200 threshold pairs on 40 random ultrametric trees, 0 violations
+
+--- H: marginal of a symmetric Dirichlet share is Beta(alpha, (K-1)alpha)
+PASS K=108 alpha=0.186: first share vs Beta(alpha,(K-1)alpha)  KS D=0.0049 p=0.716
+PASS K=108 alpha=0.0025: first share tail and moment vs Beta(alpha,(K-1)alpha)  P(q>1e-06) 0.0423 vs 0.0420; P(q>0.01) 0.0198 vs 0.0197; P(q>0.5) 0.0081 vs 0.0089; E[(1-q)^933] 0.9735 vs 0.9734
+PASS K=30 alpha=1: first share vs Beta(alpha,(K-1)alpha)  KS D=0.0105 p=0.024
+PASS K=108 alpha=50: first share vs Beta(alpha,(K-1)alpha)  KS D=0.0056 p=0.547
+
+--- I: boundary and limiting cases of equation (2)
+PASS K -> 1 gives a bracket of 1 (the single event is always seen), alpha=0.0025  0.999019343 0.999999018 0.999999999
+PASS K -> 1 gives a bracket of 1 (the single event is always seen), alpha=0.186  0.999741798 0.999999742 1.000000000
+PASS K -> 1 gives a bracket of 1 (the single event is always seen), alpha=1  0.999998928 0.999999999 1.000000000
+PASS K -> 1 gives a bracket of 1 (the single event is always seen), alpha=100  1.000000000 1.000000000 1.000000000
+PASS alpha -> infinity converges to the even-share bracket, K=108 m=933  gaps at alpha 1e2, 1e4, 1e6: 7.27e-05, 6.41e-07, 6.40e-09
+PASS alpha -> infinity converges to the even-share bracket, K=30 m=100  gaps at alpha 1e2, 1e4, 1e6: 1.93e-03, 1.92e-05, 1.92e-07
+PASS alpha -> infinity converges to the even-share bracket, K=500 m=300  gaps at alpha 1e2, 1e4, 1e6: 9.83e-04, 9.86e-06, 9.86e-08
+
+--- J: uneven shares lower the expected number seen (Schur concavity)
+PASS no share vector beats even shares (3,200 random vectors)  largest excess -8.28e-03
+PASS moving share from a smaller to a larger event never raises E[V] (5,000 moves)  0 violations
+
+--- K: E[V] rises with K and E[V]/K falls with K, alpha 0.0025-1e6, m 10-2000, K 1-2000
+PASS E[V] never falls as K rises  0 of 17100 steps
+PASS E[V]/K never rises as K rises  0 of 17100 steps
+
+--- L: independent but not identically distributed records (nested events)
+     n=100 K=64 m=100: E[V] exact 35.44, simulated naming 35.49, eq (1) at mean shares 35.22, seen/K 0.554
+     n=100 K=61 m=100: E[V] exact 32.41, simulated naming 32.16, eq (1) at mean shares 31.92, seen/K 0.531
+     n=300 K=91 m=300: E[V] exact 47.65, simulated naming 48.05, eq (1) at mean shares 47.14, seen/K 0.524
+     n=300 K=77 m=300: E[V] exact 44.31, simulated naming 44.27, eq (1) at mean shares 43.17, seen/K 0.575
+     n=933 K=151 m=933: E[V] exact 92.15, simulated naming 91.98, eq (1) at mean shares 91.85, seen/K 0.610
+     n=933 K=130 m=933: E[V] exact 81.82, simulated naming 82.25, eq (1) at mean shares 81.29, seen/K 0.629
+     over all 16 genealogies: eq (1) understates E[V] by 0.2-2.6%, share of events named 0.50-0.66, K 38-151
+PASS product formula matches simulated naming  16 trees
+PASS eq (1) at mean naming probabilities never exceeds E[V] (AM-GM)  largest understatement 2.6%
+
+--- M: K(m) = kappa * H_m against the recorded simulation counts
+     rho 1.0e-07: n=50 K/H=0.56 m/n=0.41; n=100 K/H=0.71 m/n=0.76; n=200 K/H=0.54 m/n=0.71; n=300 K/H=0.57 m/n=0.42; n=933 K/H=0.43 m/n=0.50
+     rho 5.0e-07: n=50 K/H=1.73 m/n=0.80; n=100 K/H=1.71 m/n=0.74; n=200 K/H=1.94 m/n=0.84; n=300 K/H=1.85 m/n=0.71; n=933 K/H=1.99 m/n=0.86
+     rho 2.0e-06: n=50 K/H=6.59 m/n=1.00; n=100 K/H=7.63 m/n=0.99; n=200 K/H=7.49 m/n=1.00; n=300 K/H=7.84 m/n=1.00; n=933 K/H=7.42 m/n=1.00
+       K/H change n=50->300: +19%, n=300->933: -5%
+     rho 8.0e-06: n=50 K/H=24.64 m/n=1.00; n=100 K/H=28.75 m/n=1.00; n=200 K/H=29.73 m/n=1.00; n=300 K/H=31.43 m/n=1.00; n=933 K/H=30.36 m/n=1.00
+       K/H change n=50->300: +28%, n=300->933: -3%
+     rho 3.0e-05: n=50 K/H=89.13 m/n=1.00; n=100 K/H=100.44 m/n=1.00; n=200 K/H=106.99 m/n=1.00; n=300 K/H=106.42 m/n=1.00; n=933 K/H=104.94 m/n=1.00
+       K/H change n=50->300: +19%, n=300->933: -1%
+PASS K/H_m rises by more than 10% from n = 50 to 300 at every rate >= 2e-6 (so Results line 586 needs rewording)
+PASS K/H_m changes by at most 6% from n = 300 to 933 at every rate >= 2e-6
+
+--- N: K(m) replaced by its expectation inside equation (3) (Jensen gap)
+     alpha of the all-replicate Dirichlet fit, m=100: plug-in 30.77, averaged 30.39, gap +1.27%, sd(K)/mean(K) 0.28
+     alpha of the all-replicate Dirichlet fit, m=300: plug-in 48.23, averaged 47.93, gap +0.63%, sd(K)/mean(K) 0.23
+     alpha of the all-replicate Dirichlet fit, m=933: plug-in 69.28, averaged 68.96, gap +0.47%, sd(K)/mean(K) 0.20
+     alpha of the primary n = 933 fit, m=100: plug-in 27.37, averaged 26.82, gap +2.04%, sd(K)/mean(K) 0.27
+     alpha of the primary n = 933 fit, m=300: plug-in 43.38, averaged 43.02, gap +0.82%, sd(K)/mean(K) 0.23
+     alpha of the primary n = 933 fit, m=933: plug-in 53.18, averaged 53.12, gap +0.11%, sd(K)/mean(K) 0.20
+PASS Jensen gap of the plug-in is at most 3% for m >= 100  largest 2.04%
+
+--- O: equation (3) at the parameters fitted to the real re-detection curve
+     bp_bin_50nt: kappa=6.945e+07 alpha=6.827e-08 s=0.392; pool K(933) = 5.15e+08
+PASS bp_bin_50nt m=47.4: eq (3) equals the Ewens expected class count, theta=20.94  eq (3) 9.847, Ewens 9.847
+PASS bp_bin_50nt m=98.7: eq (3) equals the Ewens expected class count, theta=24.45  eq (3) 15.654, Ewens 15.654
+PASS bp_bin_50nt m=149.2: eq (3) equals the Ewens expected class count, theta=26.45  eq (3) 19.796, Ewens 19.796
+PASS bp_bin_50nt m=198.1: eq (3) equals the Ewens expected class count, theta=27.80  eq (3) 23.003, Ewens 23.003
+PASS bp_bin_50nt m=298.6: eq (3) equals the Ewens expected class count, theta=29.74  eq (3) 28.177, Ewens 28.177
+PASS bp_bin_50nt m=398.8: eq (3) equals the Ewens expected class count, theta=31.11  eq (3) 32.211, Ewens 32.210
+PASS bp_bin_50nt m=500: eq (3) equals the Ewens expected class count, theta=32.20  eq (3) 35.589, Ewens 35.589
+PASS bp_bin_50nt m=700: eq (3) equals the Ewens expected class count, theta=33.79  eq (3) 40.962, Ewens 40.962
+PASS bp_bin_50nt m=933: eq (3) equals the Ewens expected class count, theta=35.16  eq (3) 45.883, Ewens 45.883
+     signature_exact: kappa=1.689e+08 alpha=4.397e-08 s=0.378; pool K(933) = 1.25e+09
+PASS signature_exact m=47.4: eq (3) equals the Ewens expected class count, theta=32.80  eq (3) 11.198, Ewens 11.198
+PASS signature_exact m=98.7: eq (3) equals the Ewens expected class count, theta=38.30  eq (3) 18.589, Ewens 18.589
+PASS signature_exact m=149.2: eq (3) equals the Ewens expected class count, theta=41.43  eq (3) 24.051, Ewens 24.051
+PASS signature_exact m=198.1: eq (3) equals the Ewens expected class count, theta=43.55  eq (3) 28.363, Ewens 28.363
+PASS signature_exact m=298.6: eq (3) equals the Ewens expected class count, theta=46.59  eq (3) 35.433, Ewens 35.433
+PASS signature_exact m=398.8: eq (3) equals the Ewens expected class count, theta=48.74  eq (3) 41.019, Ewens 41.019
+PASS signature_exact m=500: eq (3) equals the Ewens expected class count, theta=50.44  eq (3) 45.737, Ewens 45.738
+PASS signature_exact m=700: eq (3) equals the Ewens expected class count, theta=52.94  eq (3) 53.301, Ewens 53.301
+PASS signature_exact m=933: eq (3) equals the Ewens expected class count, theta=55.07  eq (3) 60.282, Ewens 60.281
+
+--- P: threshold relation on an ultrametric tree, and complete linkage
+PASS patristic distances on the ultrametric trees satisfy d(x,z) <= max(d(x,y), d(y,z))  0 of 30 trees violate it
+PASS complete linkage cut at T returns the maximal clades of diameter <= T, ties included  0 of 1440 cuts differ
+
+--- Q: an explicit most-parsimonious history of the module pair
+PASS the constructed history labels every tip, has K(T1)-1 fine, K(T2)-1 coarse and K(T1)-1 joint changes, and K(T2)-1 coincident ones  0 of 2200 threshold pairs fail

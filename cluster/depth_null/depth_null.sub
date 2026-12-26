@@ -1,0 +1,15 @@
+# Depth-only no-exchange null, >= 2,000 retained draws (cluster/depth_null/STATISTIC.md).
+universe              = vanilla
+executable            = depth_null.sh
+should_transfer_files = YES
+when_to_transfer_output = ON_EXIT
+transfer_input_files  = depth_null.R,msv_timetree.nex
+transfer_output_files = depth_null_retained.csv,depth_null_summary.csv,depth_null_all_draws.csv
+output                = logs/depth_null.out
+error                 = logs/depth_null.err
+log                   = logs/condor.log
+request_cpus          = 1
+request_memory        = 8GB
+request_disk          = 8GB
+requirements          = (OpSys == "LINUX") && (Arch == "X86_64")
+queue

@@ -1,0 +1,1 @@
+{"scenario": "hotspot_x5", "kind": "hotspot", "fold": 5.0, "weights": null, "n": 933, "rho_per_site": 3.6e-06, "mu_per_site": 3.6e-05, "replicate": 2, "seed": 20261484, "mean_pairwise_divergence": 0.08015, "segregating_sites": 1302, "true_re_events": 177, "true_topology_changes": 107, "polymorphic_columns": 1298}

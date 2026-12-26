@@ -1,0 +1,13 @@
+attempted (scenario C) 18000   retained (exactly 12 and 17) 2014   retention 0.112
+
+UNCONDITIONED (all scenario-C draws)  n=18000
+  N      median 17  range 13-21   {13: 1, 14: 134, 15: 2190, 16: 5730, 17: 6385, 18: 3008, 19: 511, 20: 39, 21: 2}
+  Delta  median 11  range 7-15   {7: 12, 8: 298, 9: 1676, 10: 4119, 11: 5741, 12: 4487, 13: 1527, 14: 137, 15: 3}
+  N >= 20 : 41 of 18000
+  Delta <= 9: 1986 of 18000  P = (1+1986)/(1+18000) = 0.1104
+
+CONDITIONED (exactly 12 and 17)  n=2014
+  N      median 17  range 17-19   {17: 1982, 18: 31, 19: 1}
+  Delta  median 11  range 9-11   {9: 1, 10: 31, 11: 1982}
+  N >= 20 : 0 of 2014   -> upper bound 3/2014 = 0.0015
+  Delta <= 9: 1 of 2014  P = (1+1)/(1+2014) = 0.0010

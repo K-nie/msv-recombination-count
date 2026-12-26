@@ -1,0 +1,15 @@
+# Column classes across every simulated set, one function (scripts/109).
+universe              = vanilla
+executable            = run_counts.sh
+should_transfer_files = YES
+when_to_transfer_output = ON_EXIT
+transfer_input_files  = 109_column_classes.py,s1_pilot.py,90_abc_reference_sim.py,86_validity_sweep_sim.py,22_sim_recomb_truth.py
+transfer_output_files = abc_reference_counts.csv,calibration_counts.csv,s1_pilot_counts.csv,s1_pilot_variation_rerun.csv
+output                = logs/run_counts.out
+error                 = logs/run_counts.err
+log                   = logs/condor.log
+request_cpus          = 1
+request_memory        = 8GB
+request_disk          = 20GB
+requirements          = (OpSys == "LINUX") && (Arch == "X86_64")
+queue

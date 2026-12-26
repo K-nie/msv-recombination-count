@@ -1,0 +1,7 @@
+scenario,n,rho_per_site,mu_per_site,demes,replicate,seed,mean_pairwise_divergence,segregating_sites,true_re_events,true_topology_changes,polymorphic_columns,triplets,triplets_used,detected_bp_exact,detected_bp_bin,detected_parentpair,detected_parentpair_bp,top_class_rows,singleton_signatures,status,pvals_approximated
+growth_g2,933,1.4e-06,2.5e-05,1,0,20261428,0.00514,1355,117,111,1355,0,0,0,0,0,0,0,0,no_recombinant_triplets,0
+growth_g2,933,1.4e-06,2.5e-05,1,1,20261435,0.00605,1354,101,98,1354,0,0,0,0,0,0,0,0,no_recombinant_triplets,0
+growth_g2,933,1.4e-06,2.5e-05,1,2,20261442,0.00652,1360,91,87,1360,0,0,0,0,0,0,0,0,no_recombinant_triplets,0
+growth_g2,933,1.4e-06,2.5e-05,1,3,20261449,0.00683,1346,93,90,1346,0,0,0,0,0,0,0,0,no_recombinant_triplets,0
+growth_g2,933,1.4e-06,2.5e-05,1,4,20261456,0.00731,1390,117,113,1387,0,0,0,0,0,0,0,0,no_recombinant_triplets,0
+growth_g2,933,1.4e-06,2.5e-05,1,5,20261463,0.00594,1382,91,91,1382,0,0,0,0,0,0,0,0,no_recombinant_triplets,0

@@ -1,0 +1,4 @@
+"stratum","genomes","mantel_r","p_value","median_geo_km","median_gen_years"
+"all genomes with coordinates",807,0.1798,0.001,2900,388
+"within strain A",650,0.2673,0.001,2761,156
+"within strain B",59,0.7339,0.001,2621,1137

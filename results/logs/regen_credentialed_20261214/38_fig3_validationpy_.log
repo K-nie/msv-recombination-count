@@ -1,0 +1,19 @@
+manifest checks passed: K and observed counts agree across the three tables
+          criterion                           series subset   n  median_ratio  min_ratio  max_ratio
+0   signature_exact               raw distinct count  K<=12   5          1.00       0.43       1.90
+1   signature_exact               raw distinct count   K>12  10          0.39       0.28       0.73
+2   signature_exact                            Chao1  K<=12   5          1.00       0.43       2.10
+3   signature_exact                            Chao1   K>12  10          0.63       0.40       1.16
+4   signature_exact  occupancy inversion (Dirichlet)  K<=12   5          1.39       0.51       3.36
+5   signature_exact  occupancy inversion (Dirichlet)   K>12  10          1.10       0.65       1.33
+6   signature_exact  inversion + spurious signatures  K<=12   4          1.78       0.84       3.31
+7   signature_exact  inversion + spurious signatures   K>12  10          1.20       0.56       1.39
+8       bp_bin_50nt               raw distinct count  K<=12   5          0.70       0.43       1.50
+9       bp_bin_50nt               raw distinct count   K>12  10          0.31       0.23       0.55
+10      bp_bin_50nt                            Chao1  K<=12   5          0.80       0.43       1.58
+11      bp_bin_50nt                            Chao1   K>12  10          0.48       0.32       0.66
+12      bp_bin_50nt  occupancy inversion (Dirichlet)  K<=12   5          1.29       0.67       3.30
+13      bp_bin_50nt  occupancy inversion (Dirichlet)   K>12  10          1.16       0.62       1.35
+14      bp_bin_50nt  inversion + spurious signatures  K<=12   5          1.01       0.19       3.27
+15      bp_bin_50nt  inversion + spurious signatures   K>12  10          1.23       0.53       1.51
+versions: numpy 2.4.6 pandas 2.3.3 matplotlib 3.11.2

@@ -1,0 +1,7 @@
+signature_exact stored #366299 px: 19589 -> sRGB: [('#4477AA', 19589)]
+signature_exact #4477AA px in srgb copy: 19589
+bp_bin_50nt stored #366299 px: 19589 -> sRGB: [('#4477AA', 19589)]
+bp_bin_50nt #4477AA px in srgb copy: 19589
+fig1_phylogeny vs final_v2: same size True pixel-identical True
+fig2_occupancy_signature_exact vs final_v2: same size True pixel-identical True
+fig2_occupancy_bp_bin_50nt vs final_v2: same size True pixel-identical True

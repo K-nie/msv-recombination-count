@@ -1,0 +1,33 @@
+{
+  "msprime": "1.4.5",
+  "tskit": "1.0.4",
+  "python": "3.15.2",
+  "threeseq": "ENV/envs/geneconv3seq/bin/3seq",
+  "sizes": [
+    50,
+    100,
+    200,
+    300
+  ],
+  "rho": [
+    1e-07,
+    5e-07,
+    2e-06,
+    8e-06,
+    3e-05
+  ],
+  "mu": 3.6e-05,
+  "Ne": 1000.0,
+  "demes": 1,
+  "migration_rate": 0.0005,
+  "deme_weights": null,
+  "mean_pairwise_divergence_real_alignment": 0.0664,
+  "mean_pairwise_divergence_simulated_median": 0.06568,
+  "seq_len": 2778,
+  "replicates": 8,
+  "tolerance_nt": 50,
+  "seed": 20261205,
+  "polymorphic_columns_real_alignment": 1806,
+  "polymorphic_columns_simulated_median": 916.0,
+  "approximated_pvalues_any": true
+}

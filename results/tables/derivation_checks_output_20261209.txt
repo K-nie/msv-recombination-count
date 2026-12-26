@@ -1,0 +1,39 @@
+--- A: equation (1)
+PASS eq (1) vs multinomial sampling, K=108 m=933  predicted 50.863 simulated 50.845
+PASS eq (1) vs multinomial sampling, K=40 m=60  predicted 14.298 simulated 14.301
+PASS eq (1) vs multinomial sampling, K=200 m=100  predicted 58.146 simulated 58.189
+PASS eq (1) on the real MSV class profile  predicted 53.852 simulated 53.874 of 66 classes
+
+--- B: E[(1-q)^m] = B(a, b+m)/B(a, b)
+PASS symbolic, m=1
+PASS symbolic, m=2
+PASS symbolic, m=3
+PASS symbolic, m=5
+PASS sampled Beta moment, alpha=1e+06 beta=1.07e+08 m=933  sampled 0.00017010593 (se 7.4e-10) beta-ratio 0.000170104938
+PASS sampled Beta moment, alpha=0.166 beta=17.8 m=300  sampled 0.617361759 (se 0.00021) beta-ratio 0.61745804
+PASS sampled Beta moment, alpha=0.0025 beta=0.2675 m=933  sampled 0.973442582 (se 7.8e-05) beta-ratio 0.973447999
+PASS sampled Beta moment, alpha=0.2 beta=21.4 m=933  sampled 0.466150961 (se 0.00022) beta-ratio 0.466167568
+
+--- C: equation (2) against Monte Carlo over Dirichlet shares
+PASS eq (2), K=108 m=933 alpha=0.2  predicted 57.6539 simulated 57.3844
+PASS eq (2), K=108 m=933 alpha=2  predicted 104.2263 simulated 104.1412
+PASS eq (2), K=60 m=120 alpha=0.05  predicted 10.6177 simulated 10.6374
+PASS eq (2), K=30 m=300 alpha=1  predicted 27.3556 simulated 27.4301
+PASS eq (2), K=108 m=933 alpha=1e+06  predicted 107.9816 simulated 107.9816
+
+--- D: even-share limit and saturation at the real sample size
+PASS alpha -> inf gives K[1-(1-1/K)^m]  107.981622 vs 107.981629
+PASS occupancy factor is 0.9998 at K=108, m=933  0.999830
+     events expected with no flagged descendant: 0.0184
+
+--- E: local slope of the primary fit
+PASS dD/dK equals s to within 0.3%, so dK/dD = 1/s  dD/dK 0.489190  1/s 2.041
+PASS E[D] = 0.49 K + 11.8 reproduces the fit at K=108  model 65.040 line 64.720
+
+--- F: coalescent total branch length = 2 H_(n-1)
+PASS n=10  simulated 5.716 predicted 5.658
+PASS n=50  simulated 8.883 predicted 8.958
+PASS n=200  simulated 11.742 predicted 11.746
+
+--- G: the nesting identity, equation (4)
+PASS N = K(T1), s = K-1 for each half, and Delta = K(T2)-1  2200 threshold pairs on 40 random ultrametric trees, 0 violations

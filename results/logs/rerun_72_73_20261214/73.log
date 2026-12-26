@@ -1,0 +1,8 @@
+- The project is out-of-sync -- use `renv::status()` for details.
+tips: 933  total tree length (yr): 43197.54 
+  ph  rep  0  mean p 0.08496  sd 0.08350  q95 0.23273  seg 903  K 23
+  ph  rep  1  mean p 0.08002  sd 0.07769  q95 0.23179  seg 896  K 23
+  ph  rep  2  mean p 0.08330  sd 0.08090  q95 0.22611  seg 886  K 23
+  ph  rep  3  mean p 0.08828  sd 0.08618  q95 0.24598  seg 887  K 23
+  ph  rep  4  mean p 0.08093  sd 0.08197  q95 0.22800  seg 895  K 21
+phangorn 2.12.1 ape 5.8.1 R version 4.4.2 (2024-10-31) 

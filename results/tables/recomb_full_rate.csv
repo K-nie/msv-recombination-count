@@ -1,0 +1,4 @@
+criterion,n_events,lineage_years,lambda_rec
+strain_pair,17,20409.8,0.0008329331987574597
+strain_pair_bp_50nt,50,20409.8,0.002449803525757234
+signature_exact,66,20409.8,0.0032337406539995495

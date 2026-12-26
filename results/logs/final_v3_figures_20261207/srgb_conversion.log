@@ -1,0 +1,12 @@
+Pillow 12.2.0 littlecms 2.18
+fig1_phylogeny_final.png RGBA (2880, 3200) src profile: Generic RGB Profile -> fig1_phylogeny_final_srgb.png
+fig2_occupancy_bp_bin_50nt_final.png RGBA (2880, 2240) src profile: Generic RGB Profile -> fig2_occupancy_bp_bin_50nt_final_srgb.png
+fig2_occupancy_signature_exact_final.png RGBA (2880, 2240) src profile: Generic RGB Profile -> fig2_occupancy_signature_exact_final_srgb.png
+fig3_validation_final.png RGBA (2880, 2240) src profile: Generic RGB Profile -> fig3_validation_final_srgb.png
+fig4_redetection_final.png RGBA (2880, 1320) src profile: Generic RGB Profile -> fig4_redetection_final_srgb.png
+fig5_breakpoints_bp_bin_50nt_final.png RGBA (2880, 1440) src profile: Generic RGB Profile -> fig5_breakpoints_bp_bin_50nt_final_srgb.png
+fig5_breakpoints_signature_exact_final.png RGBA (2880, 1440) src profile: Generic RGB Profile -> fig5_breakpoints_signature_exact_final_srgb.png
+fig6_threshold_depth_final.png RGBA (2880, 2640) src profile: Generic RGB Profile -> fig6_threshold_depth_final_srgb.png
+figA_occupancy_schematic_final.png RGBA (2880, 2160) src profile: Generic RGB Profile -> figA_occupancy_schematic_final_srgb.png
+figD_extrapolation_bp_bin_50nt_final.png RGBA (1839, 2000) src profile: Generic RGB Profile -> figD_extrapolation_bp_bin_50nt_final_srgb.png
+figD_extrapolation_signature_exact_final.png RGBA (1839, 2000) src profile: Generic RGB Profile -> figD_extrapolation_signature_exact_final_srgb.png

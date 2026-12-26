@@ -1,0 +1,7 @@
+- The project is out-of-sync -- use `renv::status()` for details.
+Warning message:
+A numeric `legend.position` argument in `theme()` was deprecated in ggplot2
+3.5.0.
+ℹ Please use the `legend.position.inside` argument of `theme()` instead. 
+wrote <scratch>/c71/fig_calib933_bp_bin_50nt.{pdf,png}
+R R version 4.4.2 (2024-10-31) ggplot2 3.5.2

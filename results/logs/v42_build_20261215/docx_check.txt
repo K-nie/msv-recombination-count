@@ -1,0 +1,3 @@
+file | images | credentialed | AI text in docProps | creator | lastModifiedBy | paragraphs
+12_manuscript_v42_lines.docx | 9 | 0 | none | 'Benjamin Narh-Madey' | 'Benjamin Narh-Madey' | 386
+14_supplementary_v42_lines.docx | 7 | 0 | none | 'Benjamin Narh-Madey' | 'Benjamin Narh-Madey' | 979

@@ -1,0 +1,11 @@
+# One small job: hyphen-free copies of the 40 simulated alignments (kept off the submit node).
+universe              = vanilla
+executable            = copy_nohyphen.sh
+should_transfer_files = NO
+output                = logs/copy_nohyphen.out
+error                 = logs/copy_nohyphen.err
+log                   = logs/copy_nohyphen.condor.log
+request_cpus          = 1
+request_memory        = 1GB
+request_disk          = 1GB
+queue

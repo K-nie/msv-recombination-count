@@ -1,0 +1,10 @@
+d41d8cd98f00b204e9800998ecf8427e ./MD5_before_run.txt
+5253cee2e17289d8d617d142758f7a33 ./figures/fig1v3_phylogeny.pdf
+5d632f24ce25e6f73520e9cd26920206 ./figures/fig1v3_phylogeny.png
+f1722e704f448360a3cfdf4537c3c73c ./figures/fig2R2_occupancy_bp_bin_50nt.pdf
+04cd63b63a6f1f38e457cadce6f56a54 ./figures/fig2R2_occupancy_bp_bin_50nt.png
+e80fc40982163ec5003d4fbb4dd319ad ./figures/fig2R2_occupancy_signature_exact.pdf
+f2b79aeace69beb7282e8b59cebd6b8a ./figures/fig2R2_occupancy_signature_exact.png
+da49518555329eca6ee9865f0145a64f ./tables/fig1v3_phylogeny_audit.csv
+730bbd581413cf835895e5fddb26aba0 ./tables/fig1v3_phylogeny_region_map.csv
+30311126b8d13fe7335121219cb54d2a ./tables/fig1v3_phylogeny_support.csv

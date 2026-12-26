@@ -1,0 +1,14 @@
+wrote results/tables/design_rule_v2_fits.csv
+wrote results/tables/design_rule_v2_screens.csv
+wrote results/tables/design_rule_v2_summary.csv
+
+{'scenario': 'n100', 'n': 100, 'train_screens': 67, 's': 1.09, 'log_alpha': -1.1687, 'log_c': -16812.5821, 'dispersion_phi': 2.008}
+{'scenario': 'n200', 'n': 200, 'train_screens': 67, 's': 1.3342, 'log_alpha': -1.7587, 'log_c': -1768.0233, 'dispersion_phi': 2.696}
+{'scenario': 'n400', 'n': 400, 'train_screens': 67, 's': 2.1401, 'log_alpha': -2.6363, 'log_c': -629.5869, 'dispersion_phi': 4.225}
+
+{'scenario': 'n100', 'side': 'train', 'screens': 67, 'K_true_median': 67.0, 'geo_mean_ratio': 0.97, 'min_ratio': 0.371, 'max_ratio': 2.4, 'coverage': '63/67', 'coverage_frac': 0.94, 'median_half_width_frac': 0.833}
+{'scenario': 'n100', 'side': 'validate', 'screens': 33, 'K_true_median': 98.0, 'geo_mean_ratio': 0.847, 'min_ratio': 0.283, 'max_ratio': 1.599, 'coverage': '27/33', 'coverage_frac': 0.818, 'median_half_width_frac': 0.867}
+{'scenario': 'n200', 'side': 'train', 'screens': 67, 'K_true_median': 84.0, 'geo_mean_ratio': 0.965, 'min_ratio': 0.438, 'max_ratio': 2.178, 'coverage': '63/67', 'coverage_frac': 0.94, 'median_half_width_frac': 0.68}
+{'scenario': 'n200', 'side': 'validate', 'screens': 33, 'K_true_median': 132.0, 'geo_mean_ratio': 0.84, 'min_ratio': 0.291, 'max_ratio': 1.524, 'coverage': '24/33', 'coverage_frac': 0.727, 'median_half_width_frac': 0.668}
+{'scenario': 'n400', 'side': 'train', 'screens': 67, 'K_true_median': 103.0, 'geo_mean_ratio': 0.959, 'min_ratio': 0.365, 'max_ratio': 1.97, 'coverage': '63/67', 'coverage_frac': 0.94, 'median_half_width_frac': 0.667}
+{'scenario': 'n400', 'side': 'validate', 'screens': 33, 'K_true_median': 165.0, 'geo_mean_ratio': 0.819, 'min_ratio': 0.265, 'max_ratio': 1.532, 'coverage': '24/33', 'coverage_frac': 0.727, 'median_half_width_frac': 0.631}

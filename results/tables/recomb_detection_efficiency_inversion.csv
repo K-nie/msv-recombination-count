@@ -1,0 +1,3 @@
+criterion,n_simulated,detected,true_topology_changes,true_re_events,rho_implied,bracket_lo_detected,bracket_hi_detected,bracket_lo_rho,bracket_hi_rho,compression_factor
+50 nt bin,300,50.0,147.6,305.2,5.0218440845662205e-06,27.5,61.38,2e-06,8e-06,2.95
+exact signature,300,66.0,157.0,327.0,5.483646746334841e-06,34.62,77.75,2e-06,8e-06,2.38

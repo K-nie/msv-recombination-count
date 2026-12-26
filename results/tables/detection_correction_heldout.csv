@@ -1,0 +1,11 @@
+criterion,model,heldout,params_trained,rmse,bias,mean_abs_rel_err
+bp_bin_50nt,linear,n=300,s=0.199,15.6,-8.0,0.487
+bp_bin_50nt,power,n=300,a=2.583;b=0.5379,19.14,-12.09,0.503
+bp_bin_50nt,uniform,n=300,s=0.6247,21.45,12.35,0.353
+bp_bin_50nt,dirichlet,n=300,s=0.8943;log_alpha=-1.037,16.4,8.53,0.268
+bp_bin_50nt,dirichlet_fp,n=300,s=0.9418;log_alpha=-1.546;log_c=-3.603,13.23,8.51,0.21
+signature_exact,linear,n=300,s=0.2375,19.47,-14.05,0.487
+signature_exact,power,n=300,a=3.154;b=0.5335,29.83,-18.97,0.611
+signature_exact,uniform,n=300,s=0.7456,20.64,10.25,0.335
+signature_exact,dirichlet,n=300,s=1.036;log_alpha=-0.9215,14.17,6.04,0.255
+signature_exact,dirichlet_fp,n=300,s=1.073;log_alpha=-1.455;log_c=-3.286,10.74,6.22,0.212

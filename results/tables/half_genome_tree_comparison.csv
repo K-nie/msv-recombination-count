@@ -1,0 +1,10 @@
+"quantity","value"
+"internal branches, capsid",932
+"internal branches, replication",932
+"branches in both trees",148
+"branches supported >= 80, capsid",246
+"branches supported >= 80, replication",321
+"supported branches shared",76
+"supported branches in conflict",374
+"Robinson-Foulds (ape::dist.topo PH85)",1568
+"RF as a fraction of its maximum",0.843

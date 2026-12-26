@@ -1,0 +1,19 @@
+R,target_rel_halfwidth95,n_required,K_at_n,within_simulated_range
+0.4,0.5,not reached by 3000,,
+0.4,0.33,not reached by 3000,,
+0.4,0.25,not reached by 3000,,
+2.0,0.5,not reached by 3000,,
+2.0,0.33,not reached by 3000,,
+2.0,0.25,not reached by 3000,,
+7.4,0.5,not reached by 3000,,
+7.4,0.33,not reached by 3000,,
+7.4,0.25,not reached by 3000,,
+14.56,0.5,359,94.0,True
+14.56,0.33,not reached by 3000,,
+14.56,0.25,not reached by 3000,,
+30.4,0.5,198,178.2,True
+30.4,0.33,598,211.9,True
+30.4,0.25,2756,258.4,False
+104.9,0.5,198,615.0,True
+104.9,0.33,359,677.6,True
+104.9,0.25,650,739.9,True

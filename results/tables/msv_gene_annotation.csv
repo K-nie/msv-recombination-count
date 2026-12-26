@@ -1,0 +1,8 @@
+feature,type,start,end,strand,n_genomes,note
+MP,gene,173,484,+,880,
+CP,gene,495,1229,+,928,
+Rep,gene,1404,2584,-,490,"two exons, modal exon1 (1404, 1846) exon2 (1940, 2584)"
+RepA,gene,1762,2584,-,888,
+SIR,region,1230,1403,+,929,
+LIR,region,2585,2778,+,929,
+LIR,region,1,172,+,929,

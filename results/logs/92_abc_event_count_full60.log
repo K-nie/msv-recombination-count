@@ -1,0 +1,58 @@
+reference rows 104  real: 65 933 0.2508039 0.4461538 
+real summaries inside reference range?
+  logD  real 4.174  ref 0.000..5.680  (37 of 104 ref rows >= real)
+  ltop  real -1.094  ref -3.929..4.111  (34 of 104 ref rows >= real)
+  sing  real 0.446  ref 0.000..1.000  (2 of 104 ref rows >= real)
+  summaries tol accepted K_median K_lo95 K_hi95
+1 logD_only 0.3       32    109.1  84.64  126.3
+2 logD_only 0.5       52    109.9  78.69  166.5
+3 logD_only 0.8       84    114.5  68.30  191.4
+4  logD_top 0.3       32    139.5  98.81  176.5
+5  logD_top 0.5       52    131.6  85.64  194.9
+6  logD_top 0.8       84    143.7  83.09  218.2
+7 all_three 0.3       32    241.3 173.07  326.0
+8 all_three 0.5       52    239.5 190.08  324.7
+9 all_three 0.8       84    254.6 193.90  317.9
+                        top_scenarios
+1         gap;hotspot_x5;island_m5e-3
+2            gap;panmictic;hotspot_x5
+3          panmictic;island_m5e-4;gap
+4         island_m5e-3;gap;hotspot_x5
+5            panmictic;gap;hotspot_x5
+6          panmictic;island_m5e-4;gap
+7 panmictic;island_m5e-4;island_m5e-3
+8          panmictic;island_m5e-4;gap
+9          panmictic;island_m5e-4;gap
+  summaries tol rmse_logK_all rmse_logK_K_ge_20 bias_logK_K_ge_20
+1 logD_only 0.3         0.851             0.895         -0.027050
+2 logD_only 0.5         0.802             0.840         -0.000248
+3 logD_only 0.8         0.816             0.826         -0.012876
+4  logD_top 0.3         0.971             1.035         -0.014276
+5  logD_top 0.5         0.833             0.800         -0.029684
+6  logD_top 0.8         0.825             0.821          0.009284
+7 all_three 0.3         0.883             0.867         -0.005574
+8 all_three 0.5         0.975             1.036         -0.064527
+9 all_three 0.8         0.895             0.940         -0.009973
+                 cover_note
+1 point-estimate error only
+2 point-estimate error only
+3 point-estimate error only
+4 point-estimate error only
+5 point-estimate error only
+6 point-estimate error only
+7 point-estimate error only
+8 point-estimate error only
+9 point-estimate error only
+                   scenario  n geo_mean_ratio min_ratio max_ratio
+gap                     gap  8          1.165  0.401266      6.45
+growth_g1         growth_g1  4          1.143  0.508890      2.32
+hotspot_x20     hotspot_x20  6          0.505  0.287275      1.05
+hotspot_x5       hotspot_x5  6          0.897  0.263585      1.55
+island_even     island_even  6          1.130  0.221303      2.72
+island_m5e-3   island_m5e-3  6          1.167  0.562948      6.80
+island_m5e-4   island_m5e-4 12          0.615  0.000856      4.38
+island_skew98 island_skew98  6          0.719  0.217725      1.93
+mutgamma_a0.2 mutgamma_a0.2  6          0.638  0.102742      9.45
+mutgamma_a0.5 mutgamma_a0.5  6          0.863  0.453323      1.62
+panmictic         panmictic 38          1.203  0.021869    106.63
+abc 2.2.2 R version 4.4.2 (2024-10-31) 

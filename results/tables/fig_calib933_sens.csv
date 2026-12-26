@@ -1,0 +1,14 @@
+label,K,lo,hi,group
+all 40 replicates,108.0,,,reference
+drop the 1e-07 tier,107.2,,,tier
+drop the 5e-07 tier,110.1,,,tier
+drop the 2e-06 tier,99.5,,,tier
+drop the 8e-06 tier,106.2,,,tier
+drop the 3e-05 tier,109.7,,,tier
+only replicates near the observed D,113.2,,,local
+leave one replicate out,107.9,107.1,108.7,resample
+bootstrap of replicates,107.75,104.0,111.5,resample
+share evenness fixed at 0.0025,114.6,,,alpha
+share evenness fixed at 0.37,97.1,,,alpha
+share evenness fixed at 2.7,102.0,,,alpha
+share evenness at its uniform limit,108.0,,,alpha

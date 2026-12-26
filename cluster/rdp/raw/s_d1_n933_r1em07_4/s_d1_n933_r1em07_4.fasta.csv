@@ -1,0 +1,228 @@
+Table key:
+~            = It is possible that this apparent recombination signal could have been caused by an evolutionary
+               process other than recombination.
+*            = The actual breakpoint position is undetermined (it was most likely either overprinted by a subsequent 
+               recombination event or off the edges of the analysed sequence fragments).
+$            = This might not be breakpoint - it is likey the edge of a genome segment (possibly exchanged during reassortment)
+^            = The recombinant sequence may have been misidentified (one of the identified parents might be the recombinant)
+Minor Parent = Parent contributing the smaller fraction of sequence.
+Major Parent = Parent contributing the larger fraction of sequence.
+Unknown      = Only one parent and a recombinant need be in the alignment for a recombination event to be detectable.
+               The sequence listed as unknown was used to infer the existance of a missing parental sequence.
+NS           = No significant P-value was recorded for this recombination event using the particular method in question.
+
+,,,Breakpoint Positions
+,,In Alignment, ,In Recombinant Sequence, ,Relative to sim0000,,, , , , , , Detection Methods
+Recombination Event Number, Number In .RDP File, Begin, End,Begin, End,Begin, End, Recombinant Sequence(s), Minor Parental Sequence(s), Major Parental Sequence(s), RDP, GENECONV, Bootscan, Maxchi, Chimaera, SiSscan,PhylPro, LARD, 3Seq
+ 1 ,1, 2752, 1246, 2752, 1246, 2752, 1246,sim0189,sim0797,sim0705, 1.85828263178793E-18, 6.14207410643266E-14, 1.98375707299422E-17, 9.19485223966744E-16, 1.52013832595904E-15, 1.21998273209974E-17,NS,NS, 8.12624229176078E-33,
+ 1,,,,,,,,sim0237,sim0051,sim0059
+ 1,,,,,,,,sim0667,sim0183,sim0112
+ 1,,,,,,,,,sim0187,sim0147
+ 1,,,,,,,,,sim0282,sim0188
+ 1,,,,,,,,,sim0309,sim0208
+ 1,,,,,,,,,sim0361,sim0296
+ 1,,,,,,,,,sim0365,sim0341
+ 1,,,,,,,,,sim0366,sim0368
+ 1,,,,,,,,,sim0438,sim0371
+ 1,,,,,,,,,sim0654,sim0388
+ 1,,,,,,,,,sim0700,sim0397
+ 1,,,,,,,,,sim0880,sim0456
+ 1,,,,,,,,,,sim0538
+ 1,,,,,,,,,,sim0563
+ 1,,,,,,,,,,sim0580
+ 1,,,,,,,,,,sim0618
+ 1,,,,,,,,,,sim0623
+ 1,,,,,,,,,,sim0671
+ 1,,,,,,,,,,sim0677
+ 1,,,,,,,,,,sim0687
+ 1,,,,,,,,,,sim0713
+ 1,,,,,,,,,,sim0782
+ 1,,,,,,,,,,sim0788
+ 1,,,,,,,,,,sim0903
+
+ 2 ,2, 1799, 2752, 1799, 2752, 1799, 2752,sim0929,sim0829,sim0806, 3.29246004497851E-19, 1.12660004340308E-16, 6.40520983101812E-18, 3.76812771223984E-15, 1.87062205764519E-15, 7.57457513293802E-16,NS,NS, 1.43964051723139E-34,
+ 2,,,,,,,,sim0090,sim0016,sim0005
+ 2,,,,,,,,sim0138,sim0049,sim0010
+ 2,,,,,,,,sim0177,sim0071,sim0014
+ 2,,,,,,,,sim0180,sim0129,sim0017
+ 2,,,,,,,,sim0211,sim0168,sim0018
+ 2,,,,,,,,sim0214,sim0174,sim0024
+ 2,,,,,,,,sim0258,sim0193,sim0028
+ 2,,,,,,,,sim0327,sim0199,sim0032
+ 2,,,,,,,,sim0331,sim0351,sim0035
+ 2,,,,,,,,sim0360,sim0364,sim0038
+ 2,,,,,,,,sim0399,sim0377,sim0046
+ 2,,,,,,,,sim0473,sim0386,sim0051
+ 2,,,,,,,,sim0475,sim0422,sim0052
+ 2,,,,,,,,sim0509,sim0427,sim0055
+ 2,,,,,,,,sim0528,sim0437,sim0056
+ 2,,,,,,,,sim0552,sim0444,sim0064
+ 2,,,,,,,,sim0681,sim0454,sim0069
+ 2,,,,,,,,sim0732,sim0533,sim0072
+ 2,,,,,,,,sim0808,sim0546,sim0084
+ 2,,,,,,,,sim0827,sim0579,sim0097
+ 2,,,,,,,,sim0862,sim0609,sim0108
+ 2,,,,,,,,sim0887,sim0628,sim0109
+ 2,,,,,,,,sim0909,sim0631,sim0120
+ 2,,,,,,,,sim0916,sim0635,sim0124
+ 2,,,,,,,,sim0925,sim0668,sim0125
+ 2,,,,,,,,,sim0758,sim0130
+ 2,,,,,,,,,sim0811,sim0136
+ 2,,,,,,,,,sim0815,sim0141
+ 2,,,,,,,,,sim0848,sim0142
+ 2,,,,,,,,,sim0869,sim0146
+ 2,,,,,,,,,,sim0160
+ 2,,,,,,,,,,sim0161
+ 2,,,,,,,,,,sim0163
+ 2,,,,,,,,,,sim0166
+ 2,,,,,,,,,,sim0170
+ 2,,,,,,,,,,sim0182
+ 2,,,,,,,,,,sim0183
+ 2,,,,,,,,,,sim0187
+ 2,,,,,,,,,,sim0190
+ 2,,,,,,,,,,sim0191
+ 2,,,,,,,,,,sim0195
+ 2,,,,,,,,,,sim0207
+ 2,,,,,,,,,,sim0219
+ 2,,,,,,,,,,sim0228
+ 2,,,,,,,,,,sim0229
+ 2,,,,,,,,,,sim0236
+ 2,,,,,,,,,,sim0239
+ 2,,,,,,,,,,sim0240
+ 2,,,,,,,,,,sim0254
+ 2,,,,,,,,,,sim0268
+ 2,,,,,,,,,,sim0270
+ 2,,,,,,,,,,sim0277
+ 2,,,,,,,,,,sim0278
+ 2,,,,,,,,,,sim0281
+ 2,,,,,,,,,,sim0282
+ 2,,,,,,,,,,sim0292
+ 2,,,,,,,,,,sim0294
+ 2,,,,,,,,,,sim0297
+ 2,,,,,,,,,,sim0307
+ 2,,,,,,,,,,sim0308
+ 2,,,,,,,,,,sim0309
+ 2,,,,,,,,,,sim0314
+ 2,,,,,,,,,,sim0323
+ 2,,,,,,,,,,sim0325
+ 2,,,,,,,,,,sim0333
+ 2,,,,,,,,,,sim0338
+ 2,,,,,,,,,,sim0343
+ 2,,,,,,,,,,sim0353
+ 2,,,,,,,,,,sim0358
+ 2,,,,,,,,,,sim0359
+ 2,,,,,,,,,,sim0361
+ 2,,,,,,,,,,sim0362
+ 2,,,,,,,,,,sim0365
+ 2,,,,,,,,,,sim0366
+ 2,,,,,,,,,,sim0367
+ 2,,,,,,,,,,sim0373
+ 2,,,,,,,,,,sim0380
+ 2,,,,,,,,,,sim0385
+ 2,,,,,,,,,,sim0390
+ 2,,,,,,,,,,sim0408
+ 2,,,,,,,,,,sim0419
+ 2,,,,,,,,,,sim0425
+ 2,,,,,,,,,,sim0434
+ 2,,,,,,,,,,sim0438
+ 2,,,,,,,,,,sim0439
+ 2,,,,,,,,,,sim0447
+ 2,,,,,,,,,,sim0450
+ 2,,,,,,,,,,sim0453
+ 2,,,,,,,,,,sim0459
+ 2,,,,,,,,,,sim0464
+ 2,,,,,,,,,,sim0467
+ 2,,,,,,,,,,sim0470
+ 2,,,,,,,,,,sim0472
+ 2,,,,,,,,,,sim0487
+ 2,,,,,,,,,,sim0498
+ 2,,,,,,,,,,sim0499
+ 2,,,,,,,,,,sim0502
+ 2,,,,,,,,,,sim0503
+ 2,,,,,,,,,,sim0504
+ 2,,,,,,,,,,sim0511
+ 2,,,,,,,,,,sim0515
+ 2,,,,,,,,,,sim0517
+ 2,,,,,,,,,,sim0523
+ 2,,,,,,,,,,sim0525
+ 2,,,,,,,,,,sim0529
+ 2,,,,,,,,,,sim0531
+ 2,,,,,,,,,,sim0532
+ 2,,,,,,,,,,sim0541
+ 2,,,,,,,,,,sim0570
+ 2,,,,,,,,,,sim0571
+ 2,,,,,,,,,,sim0576
+ 2,,,,,,,,,,sim0577
+ 2,,,,,,,,,,sim0582
+ 2,,,,,,,,,,sim0585
+ 2,,,,,,,,,,sim0591
+ 2,,,,,,,,,,sim0597
+ 2,,,,,,,,,,sim0605
+ 2,,,,,,,,,,sim0612
+ 2,,,,,,,,,,sim0626
+ 2,,,,,,,,,,sim0627
+ 2,,,,,,,,,,sim0633
+ 2,,,,,,,,,,sim0634
+ 2,,,,,,,,,,sim0639
+ 2,,,,,,,,,,sim0654
+ 2,,,,,,,,,,sim0657
+ 2,,,,,,,,,,sim0669
+ 2,,,,,,,,,,sim0690
+ 2,,,,,,,,,,sim0692
+ 2,,,,,,,,,,sim0697
+ 2,,,,,,,,,,sim0700
+ 2,,,,,,,,,,sim0707
+ 2,,,,,,,,,,sim0720
+ 2,,,,,,,,,,sim0725
+ 2,,,,,,,,,,sim0737
+ 2,,,,,,,,,,sim0738
+ 2,,,,,,,,,,sim0759
+ 2,,,,,,,,,,sim0762
+ 2,,,,,,,,,,sim0770
+ 2,,,,,,,,,,sim0773
+ 2,,,,,,,,,,sim0774
+ 2,,,,,,,,,,sim0778
+ 2,,,,,,,,,,sim0779
+ 2,,,,,,,,,,sim0784
+ 2,,,,,,,,,,sim0794
+ 2,,,,,,,,,,sim0795
+ 2,,,,,,,,,,sim0797
+ 2,,,,,,,,,,sim0803
+ 2,,,,,,,,,,sim0805
+ 2,,,,,,,,,,sim0809
+ 2,,,,,,,,,,sim0818
+ 2,,,,,,,,,,sim0820
+ 2,,,,,,,,,,sim0832
+ 2,,,,,,,,,,sim0835
+ 2,,,,,,,,,,sim0839
+ 2,,,,,,,,,,sim0843
+ 2,,,,,,,,,,sim0846
+ 2,,,,,,,,,,sim0847
+ 2,,,,,,,,,,sim0852
+ 2,,,,,,,,,,sim0854
+ 2,,,,,,,,,,sim0856
+ 2,,,,,,,,,,sim0857
+ 2,,,,,,,,,,sim0865
+ 2,,,,,,,,,,sim0867
+ 2,,,,,,,,,,sim0879
+ 2,,,,,,,,,,sim0880
+ 2,,,,,,,,,,sim0888
+ 2,,,,,,,,,,sim0898
+ 2,,,,,,,,,,sim0899
+ 2,,,,,,,,,,sim0901
+ 2,,,,,,,,,,sim0915
+ 2,,,,,,,,,,sim0920
+ 2,,,,,,,,,,sim0922
+ 2,,,,,,,,,,sim0930
+
+~            = It is possible that this apparent recombination signal could have been caused by an evolutionary
+               process other than recombination.
+*            = The actual breakpoint position is undetermined (it was most likely either overprinted by a subsequent 
+               recombination event or off the edges of the analysed sequence fragments).
+$            = This might not be breakpoint - it is likey the edge of a genome segment (possibly exchanged during reassortment)
+^            = The recombinant sequence may have been misidentified (one of the identified parents might be the recombinant)
+Minor Parent = Parent contributing the smaller fraction of sequence.
+Major Parent = Parent contributing the larger fraction of sequence.
+Unknown      = Only one parent and a recombinant need be in the alignment for a recombination event to be detectable.
+               The sequence listed as unknown was used to infer the existance of a missing parental sequence.
+NS           = No significant P-value was recorded for this recombination event using the particular method in question.

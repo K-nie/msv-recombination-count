@@ -1,0 +1,47 @@
+
+LEAST-SQUARE METHODS TO ESTIMATE RATES AND DATES - v.2.4.4 
+
+
+Input files:
+  i                                               Input tree file : work/dated.timetree.subst
+  d                                               Input date file : work/dated.timetree.date
+  p                                                Partition file : No
+  g                                               Given outgroups : No
+Output file:
+  o                                                  Output file  : work/dated.timetree
+Parameters:
+  a                                                     Root date : No
+  z                                                     Tips date : No
+  c                                              With constraints : Yes
+  t                                      Lower bound for the rate : 1e-10
+  v                                                With variances : Yes, use variances based on input branch lengths
+  b                              Adjusted parameter for variances : To estimate
+  r                                             Estimate the root : Use fast method to search on all branches
+  w                                       Given substitution rate : No
+  n                                             Multiple data set : No
+  f                                  Compute confidence intervals : No
+  e                                          Exclude outlier tips : No
+  u                Min internal branch length of time scaled tree : 0
+  U                Min external branch length of time scaled tree : 0
+  l                        Collapsed internal branch length limit : 0.000179986
+  D                                            Output date format : Based on input date format
+  E  Estimate rates for external and internal branches separately : No
+
+  h to print Help 
+  y to accept or type a letter to change an option (x = Exit) 
+Tree 1 
+Parameter to adjust variances was set to 0.00359971 (settable via option -b)
+Minimum branch length of time scaled tree (settable via option -u and -U): 0
+
+*WARNINGS:
+- The tips EU628583_MSVB_c16_grass EU628580_MSVB_c16_grass EU152260_MSVB_c16_NA EU152261_MSVB_c16_NA AJ224505_MSVA_c13_NA AJ224508_MSVA_c13_NA AJ224506_MSVA_c13_NA AJ224504_MSVA_c13_NA AJ224507_MSVA_c13_NA AJ225006_MSVA_c13_NA AJ225011_MSVA_c13_NA X94330_MSVA_c13_maize AJ225007_MSVA_c13_NA AJ225009_MSVA_c13_NA AJ225008_MSVA_c13_NA AJ225010_MSVA_c13_NA X01089_MSVA_c12_NA X01633_MSVA_c12_NA EU152259_MSVA_c13_NA FJ882125_MSVA_c13_maize EU152258_MSVA_c13_NA Y00514_MSVA_c13_NA NC_075135_MSVA_c13_NA EF547121_MSVA_c12_NA EF547083_MSVA_c12_NA EF547102_MSVA_c12_NA EF547091_MSVA_c12_NA EF547114_MSVA_c12_NA EF547064_MSVA_c12_NA EF547084_MSVA_c12_NA EF547111_MSVA_c12_NA EF547120_MSVA_c12_NA EF547075_MSVA_c12_NA EF547122_MSVA_c12_NA EF547081_MSVA_c12_NA EF547098_MSVA_c12_NA EF547066_MSVA_c12_NA EF547070_MSVA_c12_NA EF547085_MSVA_c12_NA EF547068_MSVA_c12_NA EF547099_MSVA_c12_NA EF547069_MSVA_c12_NA EF547118_MSVA_c12_NA EF547063_MSVA_c12_NA AF395891_MSVA_c12_NA KY304941_MSVA_c12_maize EF547074_MSVA_c12_NA EF547113_MSVA_c12_NA EF547124_MSVA_c12_NA EU152257_MSVA_c12_NA EU152256_MSVA_c12_NA EF547087_MSVA_c12_NA EF547097_MSVA_c12_NA EF547089_MSVA_c12_NA EF547090_MSVA_c12_NA EF547107_MSVA_c12_NA EF547078_MSVA_c12_NA EF547105_MSVA_c12_NA EF547115_MSVA_c12_NA EF547086_MSVA_c12_NA EF547123_MSVA_c12_NA EF547119_MSVA_c12_NA EF547106_MSVA_c12_NA EF547093_MSVA_c12_NA EF547103_MSVA_c12_NA EF547117_MSVA_c12_NA EF547076_MSVA_c12_NA EF547109_MSVA_c12_NA EF547088_MSVA_c12_NA EF547116_MSVA_c12_NA EF547072_MSVA_c12_NA EF547077_MSVA_c12_NA EF547067_MSVA_c12_NA EF547104_MSVA_c12_NA EF547079_MSVA_c12_NA EF547095_MSVA_c12_NA EF547112_MSVA_c12_NA EF547094_MSVA_c12_NA EF547071_MSVA_c12_NA EF547110_MSVA_c12_NA EF547082_MSVA_c12_NA EF547100_MSVA_c12_NA EF547108_MSVA_c12_NA EF547065_MSVA_c12_NA EF547080_MSVA_c12_NA EF547092_MSVA_c12_NA EF547096_MSVA_c12_NA EF547101_MSVA_c12_NA EF547073_MSVA_c12_NA do not have temporal constraint, their dates will be infered.
+- 35.6989% internal branches were collapsed.
+- The tips EU628583_MSVB_c16_grass EU628580_MSVB_c16_grass EU152260_MSVB_c16_NA EU152261_MSVB_c16_NA AJ224505_MSVA_c13_NA AJ224508_MSVA_c13_NA AJ224506_MSVA_c13_NA AJ224504_MSVA_c13_NA AJ224507_MSVA_c13_NA AJ225006_MSVA_c13_NA AJ225011_MSVA_c13_NA X94330_MSVA_c13_maize AJ225007_MSVA_c13_NA AJ225009_MSVA_c13_NA AJ225008_MSVA_c13_NA AJ225010_MSVA_c13_NA X01089_MSVA_c12_NA X01633_MSVA_c12_NA EU152259_MSVA_c13_NA FJ882125_MSVA_c13_maize EU152258_MSVA_c13_NA Y00514_MSVA_c13_NA NC_075135_MSVA_c13_NA EF547121_MSVA_c12_NA EF547083_MSVA_c12_NA EF547102_MSVA_c12_NA EF547091_MSVA_c12_NA EF547114_MSVA_c12_NA EF547064_MSVA_c12_NA EF547084_MSVA_c12_NA EF547111_MSVA_c12_NA EF547120_MSVA_c12_NA EF547075_MSVA_c12_NA EF547122_MSVA_c12_NA EF547081_MSVA_c12_NA EF547098_MSVA_c12_NA EF547066_MSVA_c12_NA EF547070_MSVA_c12_NA EF547085_MSVA_c12_NA EF547068_MSVA_c12_NA EF547099_MSVA_c12_NA EF547069_MSVA_c12_NA EF547118_MSVA_c12_NA EF547063_MSVA_c12_NA AF395891_MSVA_c12_NA KY304941_MSVA_c12_maize EF547074_MSVA_c12_NA EF547113_MSVA_c12_NA EF547124_MSVA_c12_NA EU152257_MSVA_c12_NA EU152256_MSVA_c12_NA EF547087_MSVA_c12_NA EF547097_MSVA_c12_NA EF547089_MSVA_c12_NA EF547090_MSVA_c12_NA EF547107_MSVA_c12_NA EF547078_MSVA_c12_NA EF547105_MSVA_c12_NA EF547115_MSVA_c12_NA EF547086_MSVA_c12_NA EF547123_MSVA_c12_NA EF547119_MSVA_c12_NA EF547106_MSVA_c12_NA EF547093_MSVA_c12_NA EF547103_MSVA_c12_NA EF547117_MSVA_c12_NA EF547076_MSVA_c12_NA EF547109_MSVA_c12_NA EF547088_MSVA_c12_NA EF547116_MSVA_c12_NA EF547072_MSVA_c12_NA EF547077_MSVA_c12_NA EF547067_MSVA_c12_NA EF547104_MSVA_c12_NA EF547079_MSVA_c12_NA EF547095_MSVA_c12_NA EF547112_MSVA_c12_NA EF547094_MSVA_c12_NA EF547071_MSVA_c12_NA EF547110_MSVA_c12_NA EF547082_MSVA_c12_NA EF547100_MSVA_c12_NA EF547108_MSVA_c12_NA EF547065_MSVA_c12_NA EF547080_MSVA_c12_NA EF547092_MSVA_c12_NA EF547096_MSVA_c12_NA EF547101_MSVA_c12_NA EF547073_MSVA_c12_NA do not have temporal constraint, their dates will be infered.
+
+*RESULTS:
+- Dating results:
+ rate 0.000125797, tMRCA 704.349 , objective function 1.39097
+
+*********************************************************
+
+TOTAL ELAPSED TIME: 1.28887 seconds

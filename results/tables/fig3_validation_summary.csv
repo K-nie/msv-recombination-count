@@ -1,0 +1,17 @@
+criterion,series,subset,n,median_ratio,min_ratio,max_ratio
+signature_exact,raw distinct count,K<=12,5,1.0,0.42857142857142855,1.9
+signature_exact,raw distinct count,K>12,10,0.38994952819837614,0.28,0.7307692307692307
+signature_exact,Chao1,K<=12,5,1.0,0.42857142857142855,2.1
+signature_exact,Chao1,K>12,10,0.6295147893411508,0.39999999999999997,1.1585365853658536
+signature_exact,occupancy inversion (Dirichlet),K<=12,5,1.3875,0.5142857142857143,3.3600000000000003
+signature_exact,occupancy inversion (Dirichlet),K>12,10,1.0965779682038561,0.6548387096774194,1.3290322580645162
+signature_exact,inversion + spurious signatures,K<=12,4,1.775,0.8375,3.31
+signature_exact,inversion + spurious signatures,K>12,10,1.200626859328517,0.5580645161290323,1.3891156462585033
+bp_bin_50nt,raw distinct count,K<=12,5,0.7,0.42857142857142855,1.5
+bp_bin_50nt,raw distinct count,K>12,10,0.3143515470704411,0.22988505747126436,0.5483870967741935
+bp_bin_50nt,Chao1,K<=12,5,0.8,0.42857142857142855,1.58
+bp_bin_50nt,Chao1,K>12,10,0.4770408163265306,0.31666666666666665,0.6612903225806451
+bp_bin_50nt,occupancy inversion (Dirichlet),K<=12,5,1.29,0.6714285714285715,3.3
+bp_bin_50nt,occupancy inversion (Dirichlet),K>12,10,1.1624260355029585,0.6225806451612903,1.3462585034013606
+bp_bin_50nt,inversion + spurious signatures,K<=12,5,1.01,0.1875,3.2700000000000005
+bp_bin_50nt,inversion + spurious signatures,K>12,10,1.2262700444684005,0.5258064516129033,1.5068027210884354

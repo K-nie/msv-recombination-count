@@ -1,0 +1,6 @@
+"site","kind","z","exp_transitions","nsim","p_sim"
+"MP_21","candidate",3.26,8.7,200,0.09
+"CP_88","candidate",3.36,5.6,200,0.04
+"RepA_243","candidate",3.22,22.3,200,0.09
+"ctrl_CP_176","control",2.3,11.6,200,0.295
+"ctrl_CP_19","control",0.43,20,200,0.97

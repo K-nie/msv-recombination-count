@@ -1,0 +1,3 @@
+quantity,observed,null_min,null_2.5pct,null_median,null_97.5pct,null_max,permutations,at_or_below_observed
+distinct_combinations,27,45,50,55,62,65,2000,0
+largest_combination_share,0.787,,,0.641,0.651,,500,

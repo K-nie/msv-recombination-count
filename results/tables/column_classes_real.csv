@@ -1,0 +1,2 @@
+set,file,sequences,columns,variable,singleton,informative,mean_pairwise_divergence
+real,msv_935.aln.fasta,933,2778,1806,513,1293,0.06619

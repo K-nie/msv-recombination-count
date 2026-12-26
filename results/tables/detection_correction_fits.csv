@@ -1,0 +1,11 @@
+criterion,model,params,nll,aic_up_to_constant,pearson_dispersion,n_replicates
+bp_bin_50nt,linear,s=0.212,-14455.74,-28909.47,18.41,156
+bp_bin_50nt,power,a=2.432;b=0.5677,-15140.73,-30277.46,2.68,156
+bp_bin_50nt,uniform,s=0.5704,-15164.9,-30327.8,3.22,156
+bp_bin_50nt,dirichlet,s=0.9228;log_alpha=-1.346,-15246.2,-30488.4,1.93,156
+bp_bin_50nt,dirichlet_fp,s=1.07;log_alpha=-2.042;log_c=-3.612,-15298.1,-30590.2,0.93,156
+signature_exact,linear,s=0.2604,-19117.58,-38233.16,23.49,156
+signature_exact,power,a=2.917;b=0.5722,-19936.46,-39868.92,4.08,156
+signature_exact,uniform,s=0.7005,-20062.16,-40122.32,3.62,156
+signature_exact,dirichlet,s=1.071;log_alpha=-1.168,-20153.24,-40302.49,2.13,156
+signature_exact,dirichlet_fp,s=1.18;log_alpha=-1.796;log_c=-3.365,-20223.67,-40441.35,0.78,156

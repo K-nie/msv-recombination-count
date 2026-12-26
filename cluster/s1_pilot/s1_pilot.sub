@@ -1,0 +1,16 @@
+# S1 pilot: can any prior setting reach the real alignment's variation?
+# Simulation only (no 3SEQ), so no AVX2 requirement and no p-value table.
+universe                = vanilla
+executable              = s1_pilot.sh
+should_transfer_files   = YES
+when_to_transfer_output = ON_EXIT
+transfer_input_files    = s1_pilot.py,90_abc_reference_sim.py,86_validity_sweep_sim.py,22_sim_recomb_truth.py
+transfer_output_files   = s1_pilot_variation.csv
+output                  = logs/s1_pilot.out
+error                   = logs/s1_pilot.err
+log                     = logs/condor.log
+request_cpus            = 1
+request_memory          = 4GB
+request_disk            = 4GB
+requirements            = (OpSys == "LINUX") && (Arch == "X86_64")
+queue

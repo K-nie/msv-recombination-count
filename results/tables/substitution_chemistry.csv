@@ -1,0 +1,10 @@
+protein,site,outgroup,msv_a,change,class_change,d_charge,d_hydropathy,d_volume,pka_outgroup,pka_msv_a
+CP,30,K,R,K>R,basic>basic,0,-0.6,4.8,10.5,12.5
+CP,100,K,R,K>R,basic>basic,0,-0.6,4.8,10.5,12.5
+RepA,40,G,V,G>V,small>hydrophobic,0,4.6,79.9,,
+RepA,74,T,S,T>S,polar>polar,0,-0.1,-27.1,,
+RepA,96,K,R,K>R,basic>basic,0,-0.6,4.8,10.5,12.5
+RepA,188,I,T,I>T,hydrophobic>polar,0,-5.2,-50.6,,
+RepA,205,K,N,K>N,basic>polar,-1,0.4,-54.5,10.5,
+RepA,243,L,V,L>V,hydrophobic>hydrophobic,0,0.4,-26.7,,
+RepA,246,Q,H,Q>H,polar>basic,0.1,0.3,9.4,,6.0

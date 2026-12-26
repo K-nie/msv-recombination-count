@@ -1,0 +1,4 @@
+# ABC reference run: simulate on the cluster, then screen every accepted draw.
+JOB simulate simulate.sub
+JOB screen recomb.sub
+PARENT simulate CHILD screen

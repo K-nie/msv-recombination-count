@@ -1,0 +1,17 @@
+# RDP5CL on the 40 known-truth alignments under hyphen-free file names (section K of
+# results/RDP5_run_note.txt). Same settings as rdp_batch.sub (batch 155199), which ran
+# the real alignment: run_rdp5cl.sh, fresh Wine prefix and RDP5.93 install per job,
+# `wine RDP5CL.exe -f<file>` with no other flag and no RDP5.ini. Only the limit
+# differs: 7200 s (2 h), for the 7 r3em05 runs that hit 1800 s in batch 157085.
+universe              = vanilla
+executable            = run_rdp5cl.sh
+arguments             = $(tag) $(fasta) 7200
+should_transfer_files = NO
+output                = logs/$(tag).rdp2h.out
+error                 = logs/$(tag).rdp2h.err
+log                   = logs/rdp_batch_r3em05_2h.condor.log
+request_cpus          = 1
+request_memory        = 8GB
+request_disk          = 12GB
+max_retries           = 2
+queue tag,fasta from rdp_jobs_r3em05_2h.txt

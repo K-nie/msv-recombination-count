@@ -1,0 +1,14 @@
+                                     check     got   table    ok
+0   replicates with K > 0 equal fits table  156.00  156.00  True
+1                held-out n=300 replicates   40.00   40.00  True
+2                    held-out RMSE, linear   19.47   19.47  True
+3                    held-out bias, linear  -14.04  -14.05  True
+4                     held-out RMSE, power   29.85   29.83  True
+5                     held-out bias, power  -18.98  -18.97  True
+6                   held-out RMSE, uniform   20.63   20.64  True
+7                   held-out bias, uniform   10.25   10.25  True
+8                 held-out RMSE, dirichlet   14.16   14.17  True
+9                 held-out bias, dirichlet    6.03    6.04  True
+10             held-out RMSE, dirichlet_fp   10.75   10.74  True
+11             held-out bias, dirichlet_fp    6.23    6.22  True
+versions: numpy 2.4.6 pandas 2.3.3 matplotlib 3.11.2

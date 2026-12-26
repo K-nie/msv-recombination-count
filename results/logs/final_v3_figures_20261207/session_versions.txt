@@ -1,0 +1,14 @@
+- The project is out-of-sync -- use `renv::status()` for details.
+R version 4.4.2 (2024-10-31) 
+ ./renv/library/macos/R-4.4/x86_64-apple-darwin20 
+ggplot2 3.5.2 
+ggtree 3.14.0 
+treeio 1.30.0 
+ape 5.8.1 
+ggtreeExtra 1.16.0 
+gggenes 0.7.0 
+ggfittext 0.10.4 
+patchwork 1.3.2 
+dplyr 1.2.1 
+scales 1.4.0 
+ggrepel 0.9.8 

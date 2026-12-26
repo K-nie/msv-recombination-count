@@ -1,0 +1,5 @@
+check,value,ok
+"growing-pool curve reproduces table predictions (max abs dev), signature_exact",0.08192082928000133,True
+"growing-pool Pearson chi2 matches notes/22, signature_exact",1.1752420704158113,True
+"growing-pool curve reproduces table predictions (max abs dev), bp_bin_50nt",0.04320398199426023,True
+"growing-pool Pearson chi2 matches notes/22, bp_bin_50nt",0.8810951090891356,True

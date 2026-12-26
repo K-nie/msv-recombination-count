@@ -1,0 +1,47 @@
+host: a worker node  start: 2026-12-15T17:49:33-06:00
+3.12.16 1.4.5 1.0.4 2.5.5
+draw   1 fold     1.0 shape   0.2 div 0.0427 variable   567 (any   567) K 132
+draw   2 fold     1.0 shape   0.5 div 0.0509 variable   732 (any   732) K 137
+draw   3 fold     1.0 shape   2.0 div 0.0564 variable   717 (any   717) K 130
+draw   4 fold     1.0 shape  50.0 div 0.0610 variable   804 (any   804) K 171
+draw   5 fold    10.0 shape   0.2 div 0.0431 variable   578 (any   578) K 216
+draw   6 fold    10.0 shape   0.5 div 0.0509 variable   763 (any   763) K 230
+draw   7 fold    10.0 shape   2.0 div 0.0583 variable   980 (any   980) K 211
+draw   8 fold    10.0 shape  50.0 div 0.0581 variable   942 (any   942) K 241
+draw   9 fold   100.0 shape   0.2 div 0.0446 variable   790 (any   790) K 424
+draw  10 fold   100.0 shape   0.5 div 0.0511 variable  1236 (any  1236) K 485
+draw  11 fold   100.0 shape   2.0 div 0.0547 variable  1248 (any  1248) K 497
+draw  12 fold   100.0 shape  50.0 div 0.0557 variable  1371 (any  1371) K 454
+draw  13 fold  1000.0 shape   0.2 div 0.0466 variable   892 (any   892) K 698
+draw  14 fold  1000.0 shape   0.5 div 0.0494 variable  1113 (any  1113) K 714
+draw  15 fold  1000.0 shape   2.0 div 0.0578 variable  1778 (any  1778) K 683
+draw  16 fold  1000.0 shape  50.0 div 0.0590 variable  1970 (any  1970) K 701
+draw  17 fold     1.0 shape   0.2 div 0.0379 variable   746 (any   746) K 138
+draw  18 fold     1.0 shape   0.5 div 0.0478 variable   614 (any   614) K 134
+draw  19 fold     1.0 shape   2.0 div 0.0584 variable  1163 (any  1163) K 164
+draw  20 fold     1.0 shape  50.0 div 0.0579 variable  1192 (any  1192) K 121
+draw  21 fold    10.0 shape   0.2 div 0.0507 variable   609 (any   609) K 233
+draw  22 fold    10.0 shape   0.5 div 0.0544 variable   859 (any   859) K 233
+draw  23 fold    10.0 shape   2.0 div 0.0579 variable  1031 (any  1031) K 223
+draw  24 fold    10.0 shape  50.0 div 0.0640 variable  1148 (any  1148) K 231
+draw  25 fold   100.0 shape   0.2 div 0.0427 variable   681 (any   681) K 465
+draw  26 fold   100.0 shape   0.5 div 0.0514 variable   948 (any   948) K 447
+draw  27 fold   100.0 shape   2.0 div 0.0574 variable  1297 (any  1297) K 482
+draw  28 fold   100.0 shape  50.0 div 0.0623 variable  1324 (any  1324) K 461
+draw  29 fold  1000.0 shape   0.2 div 0.0469 variable   845 (any   845) K 712
+draw  30 fold  1000.0 shape   0.5 div 0.0517 variable  1077 (any  1077) K 747
+draw  31 fold  1000.0 shape   2.0 div 0.0569 variable  1609 (any  1609) K 733
+draw  32 fold  1000.0 shape  50.0 div 0.0582 variable  1663 (any  1663) K 682
+draw  33 fold    10.0 shape   1.0 div 0.0560 variable   860 (any   860) K 236
+draw  34 fold    10.0 shape   1.0 div 0.0588 variable   825 (any   825) K 226
+draw  35 fold    10.0 shape   1.0 div 0.0555 variable   711 (any   711) K 197
+draw  36 fold    10.0 shape   1.0 div 0.0552 variable   720 (any   720) K 224
+draw  37 fold    10.0 shape   1.0 div 0.0561 variable   755 (any   755) K 237
+draw  38 fold    10.0 shape   1.0 div 0.0509 variable   674 (any   674) K 261
+draw  39 fold    10.0 shape   1.0 div 0.0547 variable   814 (any   814) K 252
+draw  40 fold    10.0 shape   1.0 div 0.0595 variable   862 (any   862) K 254
+
+highest variable-column count reached: 1970   real alignment: 1806
+reaches the real point: False
+wrote s1_pilot_variation.csv
+end: 2026-12-15T17:59:24-06:00

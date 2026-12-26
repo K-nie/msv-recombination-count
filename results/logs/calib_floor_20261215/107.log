@@ -1,0 +1,5 @@
+{'variant': 'published (Gaussian, phi as fitted)', 'phi_used': 0.853, 'K_hat': 108.0, 'lo': 79.9, 'hi': 140.9, 'width': 61.0, 'grid_edge_touched': False}
+{'variant': 'floored (Gaussian, phi >= 1)', 'phi_used': 1.0, 'K_hat': 108.0, 'lo': 78.4, 'hi': 143.9, 'width': 65.5, 'grid_edge_touched': False}
+{'variant': 'count-based (NB/Poisson, phi >= 1)', 'phi_used': 1.0, 'K_hat': 108.0, 'lo': 76.4, 'hi': 144.4, 'width': 68.0, 'grid_edge_touched': False}
+fitted phi at n = 933: 0.853
+wrote results/tables/calib_interval_dispersion_floor.csv

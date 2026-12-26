@@ -1,0 +1,6 @@
+msv_repA_site,wdv_site,wdv_residue,min_dist_DNA_A,min_dist_Mn_A,pct_closer_DNA
+31,30,ALA,14.37,14.0,77.3
+40,39,ASN,17.62,24.14,93.3
+58,57,SER,2.8,6.92,0.8
+74,73,THR,7.65,14.75,40.3
+96,102,GLN,3.39,10.66,14.3

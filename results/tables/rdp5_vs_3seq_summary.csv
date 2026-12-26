@@ -1,0 +1,6 @@
+rho_per_site,replicates,true_events_mean,seq3_signatures_mean,rdp_events_mean,rdp_two_method_mean,seq3_over_true,rdp_over_true,rdp_two_method_over_true,rdp_seconds_max
+1e-07,8,2.6,5.1,1.5,1.5,1.688,0.487,0.487,53.0
+5e-07,8,14.8,19,9.8,9.2,1.31,0.655,0.625,99.0
+2e-06,8,55,38.4,35.2,34.1,0.711,0.631,0.609,179.0
+8e-06,8,225.1,116,146.1,139.8,0.515,0.648,0.62,556.0
+3e-05,8,778.1,283.8,411.4,393.4,0.365,0.526,0.504,3955.0

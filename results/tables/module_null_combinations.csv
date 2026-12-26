@@ -1,0 +1,6 @@
+statistic,observed,null_min,null_2.5pct,null_median,null_97.5pct,null_max,permutations,p_one_sided,direction_tested,note
+distinct_combinations_genome_perm,20,44.0,52.0,58.0,64.0,70.0,10000,9.999000099990002e-05,low,
+ari_genome_perm,0.5863136815298198,-0.07672786534540235,-0.039992480898081176,2.9167467186611504e-05,0.04290538295203201,0.08551855417009926,10000,9.999000099990002e-05,high,
+cramers_v_genome_perm,0.900757257180666,0.061958509271535955,0.0848147508753466,0.12009980058122185,0.2112174064812251,0.3943097677709261,10000,9.999000099990002e-05,high,
+distinct_combinations_rarefied,20.0,,,44.0,,,40000,0.004975124378109453,low,"medians over 200 rarefied sets of 187 genomes, one per near-identical group at 99% whole-genome identity; observed ranged 20-20, largest p 0.00498"
+ari_rarefied,0.8275602502602808,,,-0.0011312484888910774,,,40000,0.004975124378109453,high,"medians over 200 rarefied sets; ARI ranged 0.828-0.828, largest p 0.00498"

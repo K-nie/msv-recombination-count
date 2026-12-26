@@ -1,0 +1,7 @@
+"stratum","genomes","variables","covariate","r_gen_season","p_gen_season","r_gen_season_given_cov","p_gen_season_given_cov","r_cov_season","r_season_geo"
+"all genomes with season variables",799,"site normal","geographic distance",0.2552,0.005,0.2263,0.005,0.212,0.212
+"within strain A",648,"site normal","geographic distance",0.0732,0.005,0.0411,0.025,0.1272,0.1272
+"within strain B",55,"site normal","geographic distance",0.4064,0.005,-0.3072,1,0.7895,0.7895
+"all genomes with season variables",690,"sampling-year anomaly","difference in collection year",0.084,0.01,0.077,0.01,0.0607,0.0132
+"within strain A",591,"sampling-year anomaly","difference in collection year",0.0465,0.02,0.0337,0.085,0.0608,0.0216
+"within strain B",39,"sampling-year anomaly","difference in collection year",0.2397,0.005,0.1538,0.02,0.4707,0.3849

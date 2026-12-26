@@ -1,0 +1,2800 @@
+recipient,criterion,event_key
+OR258402_MSVG_c9_grass,strain_pair,MSVA|MSVF
+OR258402_MSVG_c9_grass,strain_pair_bp,"MSVA|MSVF@1150,2000"
+OR258402_MSVG_c9_grass,signature_exact,MSVA|MSVF@1169-1216 & 2016-2016
+OR258401_MSVG_c9_grass,strain_pair,MSVA|MSVF
+OR258401_MSVG_c9_grass,strain_pair_bp,"MSVA|MSVF@1150,2000"
+OR258401_MSVG_c9_grass,signature_exact,MSVA|MSVF@1169-1169 & 2016-2018
+OR258400_MSVG_c9_grass,strain_pair,MSVA|MSVF
+OR258400_MSVG_c9_grass,strain_pair_bp,"MSVA|MSVF@1150,2000"
+OR258400_MSVG_c9_grass,signature_exact,MSVA|MSVF@1169-1169 & 2016-2018
+OR258399_MSVA_c12_grass,strain_pair,MSVA|MSVK
+OR258399_MSVA_c12_grass,strain_pair_bp,"MSVA|MSVK@250,300"
+OR258399_MSVA_c12_grass,signature_exact,MSVA|MSVK@259-303 & 339-351
+OR258398_MSVG_c9_grass,strain_pair,MSVA|MSVF
+OR258398_MSVG_c9_grass,strain_pair_bp,"MSVA|MSVF@1150,2000"
+OR258398_MSVG_c9_grass,signature_exact,MSVA|MSVF@1169-1169 & 2016-2018
+OR258397_MSVA_c12_grass,strain_pair,MSVA|MSVC
+OR258397_MSVA_c12_grass,strain_pair_bp,"MSVA|MSVC@250,300"
+OR258397_MSVA_c12_grass,signature_exact,MSVA|MSVC@259-303 & 339-342
+OR258396_MSVA_c12_grass,strain_pair,MSVA|MSVC
+OR258396_MSVA_c12_grass,strain_pair_bp,"MSVA|MSVC@250,300"
+OR258396_MSVA_c12_grass,signature_exact,MSVA|MSVC@259-303 & 339-342
+OR258395_MSVA_c12_grass,strain_pair,MSVA|MSVC
+OR258395_MSVA_c12_grass,strain_pair_bp,"MSVA|MSVC@250,300"
+OR258395_MSVA_c12_grass,signature_exact,MSVA|MSVC@259-303 & 339-342
+OR258394_MSVA_c12_grass,strain_pair,MSVA|MSVC
+OR258394_MSVA_c12_grass,strain_pair_bp,"MSVA|MSVC@250,300"
+OR258394_MSVA_c12_grass,signature_exact,MSVA|MSVC@259-303 & 339-342
+OR258393_MSVA_c12_grass,strain_pair,MSVA|MSVC
+OR258393_MSVA_c12_grass,strain_pair_bp,"MSVA|MSVC@250,300"
+OR258393_MSVA_c12_grass,signature_exact,MSVA|MSVC@259-303 & 339-342
+OR258392_MSVA_c12_grass,strain_pair,MSVA|MSVC
+OR258392_MSVA_c12_grass,strain_pair_bp,"MSVA|MSVC@250,300"
+OR258392_MSVA_c12_grass,signature_exact,MSVA|MSVC@259-303 & 339-342
+OR258391_MSVA_c12_grass,strain_pair,MSVA|MSVC
+OR258391_MSVA_c12_grass,strain_pair_bp,"MSVA|MSVC@250,300"
+OR258391_MSVA_c12_grass,signature_exact,MSVA|MSVC@259-303 & 339-342
+OR258390_MSVA_c12_grass,strain_pair,MSVA|MSVC
+OR258390_MSVA_c12_grass,strain_pair_bp,"MSVA|MSVC@250,300"
+OR258390_MSVA_c12_grass,signature_exact,MSVA|MSVC@259-303 & 339-342
+OR258389_MSVA_c12_grass,strain_pair,MSVA|MSVC
+OR258389_MSVA_c12_grass,strain_pair_bp,"MSVA|MSVC@250,300"
+OR258389_MSVA_c12_grass,signature_exact,MSVA|MSVC@259-303 & 339-342
+OR258388_MSVA_c12_maize,strain_pair,MSVA|MSVC
+OR258388_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+OR258388_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+OR258387_MSVA_c12_maize,strain_pair,MSVA|MSVC
+OR258387_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+OR258387_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+OR258386_MSVA_c12_grass,strain_pair,MSVA|MSVC
+OR258386_MSVA_c12_grass,strain_pair_bp,"MSVA|MSVC@250,300"
+OR258386_MSVA_c12_grass,signature_exact,MSVA|MSVC@259-303 & 339-342
+NC_075135_MSVA_c13_NA,strain_pair,MSVB|MSVG
+NC_075135_MSVA_c13_NA,strain_pair_bp,"MSVB|MSVG@200,1200"
+NC_075135_MSVA_c13_NA,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+ON193630_MSVA_c12_maize,strain_pair,MSVA|MSVC
+ON193630_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+ON193630_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+ON193629_MSVA_c12_maize,strain_pair,MSVA|MSVK
+ON193629_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+ON193629_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+ON193628_MSVA_c12_maize,strain_pair,MSVA|MSVC
+ON193628_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+ON193628_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+ON193627_MSVA_c12_maize,strain_pair,MSVA|MSVC
+ON193627_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+ON193627_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+ON193626_MSVA_c12_maize,strain_pair,MSVA|MSVC
+ON193626_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+ON193626_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+ON193625_MSVA_c12_maize,strain_pair,MSVA|MSVC
+ON193625_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+ON193625_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+ON193624_MSVA_c12_maize,strain_pair,MSVA|MSVC
+ON193624_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+ON193624_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+ON193623_MSVA_c12_maize,strain_pair,MSVA|MSVC
+ON193623_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+ON193623_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+ON193622_MSVA_c12_maize,strain_pair,MSVA|MSVC
+ON193622_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+ON193622_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+ON193621_MSVA_c12_maize,strain_pair,MSVA|MSVC
+ON193621_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+ON193621_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+ON193620_MSVA_c12_maize,strain_pair,MSVA|MSVK
+ON193620_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+ON193620_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+ON193619_MSVA_c12_maize,strain_pair,MSVA|MSVC
+ON193619_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+ON193619_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+ON193618_MSVA_c12_maize,strain_pair,MSVA|MSVK
+ON193618_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+ON193618_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+ON193617_MSVA_c12_maize,strain_pair,MSVA|MSVK
+ON193617_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+ON193617_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+ON193616_MSVA_c12_maize,strain_pair,MSVA|MSVK
+ON193616_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+ON193616_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+ON193615_MSVA_c12_maize,strain_pair,MSVA|MSVK
+ON193615_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+ON193615_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+ON193614_MSVA_c12_maize,strain_pair,MSVA|MSVK
+ON193614_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+ON193614_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+ON193613_MSVA_c12_maize,strain_pair,MSVA|MSVK
+ON193613_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+ON193613_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+ON193612_MSVA_c12_maize,strain_pair,MSVA|MSVK
+ON193612_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+ON193612_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+ON193611_MSVA_c12_maize,strain_pair,MSVA|MSVK
+ON193611_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+ON193611_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+ON193610_MSVA_c12_maize,strain_pair,MSVA|MSVK
+ON193610_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+ON193610_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+ON193609_MSVA_c12_maize,strain_pair,MSVA|MSVK
+ON193609_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+ON193609_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+ON193608_MSVA_c12_maize,strain_pair,MSVA|MSVK
+ON193608_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+ON193608_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+ON193607_MSVA_c12_maize,strain_pair,MSVA|MSVK
+ON193607_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+ON193607_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+ON193606_MSVA_c12_maize,strain_pair,MSVA|MSVC
+ON193606_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+ON193606_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+ON193605_MSVA_c12_maize,strain_pair,MSVA|MSVC
+ON193605_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+ON193605_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+ON193604_MSVA_c12_maize,strain_pair,MSVA|MSVK
+ON193604_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+ON193604_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+ON193603_MSVA_c12_maize,strain_pair,MSVA|MSVC
+ON193603_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+ON193603_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+ON193602_MSVA_c12_maize,strain_pair,MSVA|MSVC
+ON193602_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+ON193602_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+ON193601_MSVA_c12_maize,strain_pair,MSVA|MSVC
+ON193601_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+ON193601_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+ON193600_MSVA_c12_maize,strain_pair,MSVA|MSVC
+ON193600_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+ON193600_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+ON193599_MSVA_c12_maize,strain_pair,MSVA|MSVC
+ON193599_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+ON193599_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+ON193598_MSVA_c12_maize,strain_pair,MSVA|MSVC
+ON193598_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+ON193598_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+ON193597_MSVA_c12_maize,strain_pair,MSVA|MSVC
+ON193597_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+ON193597_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+ON193596_MSVA_c12_maize,strain_pair,MSVA|MSVC
+ON193596_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+ON193596_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+ON193595_MSVA_c12_maize,strain_pair,MSVA|MSVC
+ON193595_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+ON193595_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+ON193594_MSVA_c12_maize,strain_pair,MSVA|MSVC
+ON193594_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+ON193594_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+ON193593_MSVA_c12_maize,strain_pair,MSVA|MSVC
+ON193593_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+ON193593_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+ON193592_MSVA_c12_maize,strain_pair,MSVA|MSVC
+ON193592_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+ON193592_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+ON193591_MSVA_c12_maize,strain_pair,MSVA|MSVC
+ON193591_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+ON193591_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+ON193590_MSVA_c12_maize,strain_pair,MSVA|MSVC
+ON193590_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+ON193590_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+ON193589_MSVA_c12_maize,strain_pair,MSVA|MSVC
+ON193589_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+ON193589_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+ON193588_MSVA_c12_maize,strain_pair,MSVA|MSVC
+ON193588_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+ON193588_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+ON193587_MSVA_c12_maize,strain_pair,MSVA|MSVK
+ON193587_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+ON193587_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+ON193586_MSVA_c12_maize,strain_pair,MSVA|MSVC
+ON193586_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+ON193586_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+ON193585_MSVA_c12_maize,strain_pair,MSVA|MSVK
+ON193585_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+ON193585_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+ON193584_MSVA_c12_maize,strain_pair,MSVA|MSVK
+ON193584_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+ON193584_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+ON193583_MSVA_c12_maize,strain_pair,MSVA|MSVC
+ON193583_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+ON193583_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+ON193582_MSVA_c12_maize,strain_pair,MSVA|MSVC
+ON193582_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+ON193582_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+ON193581_MSVA_c12_maize,strain_pair,MSVA|MSVC
+ON193581_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+ON193581_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+ON193580_MSVA_c12_maize,strain_pair,MSVA|MSVK
+ON193580_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+ON193580_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+ON193579_MSVA_c12_maize,strain_pair,MSVA|MSVC
+ON193579_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+ON193579_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+ON193578_MSVA_c12_maize,strain_pair,MSVA|MSVC
+ON193578_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+ON193578_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+ON193577_MSVA_c12_maize,strain_pair,MSVA|MSVK
+ON193577_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+ON193577_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+ON193576_MSVA_c12_maize,strain_pair,MSVB|MSVG
+ON193576_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+ON193576_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+ON193575_MSVA_c12_maize,strain_pair,MSVA|MSVC
+ON193575_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+ON193575_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+ON193574_MSVA_c12_maize,strain_pair,MSVA|MSVC
+ON193574_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+ON193574_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+ON193573_MSVA_c12_maize,strain_pair,MSVA|MSVE
+ON193573_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVE@250,300"
+ON193573_MSVA_c12_maize,signature_exact,MSVA|MSVE@259-303 & 339-342
+ON193572_MSVA_c12_maize,strain_pair,MSVA|MSVE
+ON193572_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVE@250,300"
+ON193572_MSVA_c12_maize,signature_exact,MSVA|MSVE@259-303 & 339-342
+ON193571_MSVA_c12_maize,strain_pair,MSVA|MSVC
+ON193571_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+ON193571_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+KY618120_MSVA_c13_maize,strain_pair,MSVB|MSVG
+KY618120_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY618120_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+KY618119_MSVA_c13_maize,strain_pair,MSVB|MSVG
+KY618119_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY618119_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1205-1290
+KY618118_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY618118_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY618118_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1205-1290
+KY618117_MSVA_c13_maize,strain_pair,MSVB|MSVG
+KY618117_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY618117_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+KY618116_MSVA_c13_maize,strain_pair,MSVB|MSVG
+KY618116_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY618116_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+KY618115_MSVA_c13_maize,strain_pair,MSVB|MSVG
+KY618115_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY618115_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+KY618114_MSVA_c13_maize,strain_pair,MSVB|MSVG
+KY618114_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY618114_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+KY618113_MSVA_c13_maize,strain_pair,MSVB|MSVG
+KY618113_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY618113_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+KY618112_MSVA_c13_maize,strain_pair,MSVB|MSVG
+KY618112_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY618112_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+KY618111_MSVA_c13_maize,strain_pair,MSVB|MSVG
+KY618111_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY618111_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+KY618110_MSVA_c13_maize,strain_pair,MSVB|MSVG
+KY618110_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY618110_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+KY618109_MSVA_c13_maize,strain_pair,MSVB|MSVG
+KY618109_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY618109_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+KY618108_MSVA_c13_maize,strain_pair,MSVB|MSVG
+KY618108_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY618108_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+KY618107_MSVA_c13_maize,strain_pair,MSVB|MSVG
+KY618107_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY618107_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+KY618106_MSVA_c13_maize,strain_pair,MSVB|MSVG
+KY618106_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY618106_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+KY618105_MSVA_c13_maize,strain_pair,MSVB|MSVG
+KY618105_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY618105_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+KY618104_MSVA_c13_maize,strain_pair,MSVB|MSVG
+KY618104_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY618104_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+KY618103_MSVA_c13_maize,strain_pair,MSVB|MSVG
+KY618103_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY618103_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+KY618102_MSVA_c12_maize,strain_pair,MSVA|MSVC
+KY618102_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+KY618102_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+KY618101_MSVA_c12_maize,strain_pair,MSVA|MSVC
+KY618101_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+KY618101_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+KY618100_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY618100_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY618100_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY618099_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY618099_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY618099_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY618098_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY618098_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY618098_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY618097_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY618097_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY618097_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY618096_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY618096_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY618096_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY618095_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY618095_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY618095_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY618094_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY618094_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY618094_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY618093_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY618093_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY618093_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+KY618092_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY618092_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY618092_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY618091_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY618091_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY618091_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY618090_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY618090_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY618090_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY618089_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY618089_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY618089_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY618088_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY618088_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY618088_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+KY618087_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY618087_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY618087_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+KY618086_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY618086_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY618086_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY618085_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY618085_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY618085_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+HQ693474_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693474_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693474_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+HQ693473_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693473_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693473_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+HQ693472_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693472_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1100"
+HQ693472_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1127-1139
+HQ693471_MSVA_c12_maize,strain_pair,MSVA|MSVK
+HQ693471_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+HQ693471_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+HQ693470_MSVA_c12_maize,strain_pair,MSVA|MSVC
+HQ693470_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+HQ693470_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+HQ693469_MSVA_c13_grass,strain_pair,MSVB|MSVG
+HQ693469_MSVA_c13_grass,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693469_MSVA_c13_grass,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+HQ693468_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693468_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693468_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+HQ693467_MSVA_c12_maize,strain_pair,MSVA|MSVC
+HQ693467_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+HQ693467_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+HQ693466_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693466_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693466_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+HQ693465_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693465_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693465_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+HQ693464_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693464_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693464_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+HQ693463_MSVA_c12_maize,strain_pair,MSVA|MSVK
+HQ693463_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+HQ693463_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+HQ693462_MSVA_c12_maize,strain_pair,MSVA|MSVK
+HQ693462_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+HQ693462_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+HQ693461_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693461_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693461_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+HQ693460_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693460_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693460_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+HQ693459_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693459_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693459_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+HQ693458_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693458_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693458_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+HQ693457_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693457_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693457_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+HQ693456_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693456_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693456_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+HQ693455_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693455_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693455_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+HQ693454_MSVA_c12_maize,strain_pair,MSVA|MSVK
+HQ693454_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+HQ693454_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+HQ693453_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693453_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693453_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+HQ693452_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693452_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693452_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+HQ693451_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693451_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693451_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+HQ693450_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693450_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693450_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+HQ693449_MSVA_c13_grass,strain_pair,MSVB|MSVG
+HQ693449_MSVA_c13_grass,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693449_MSVA_c13_grass,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+HQ693448_MSVA_c13_grass,strain_pair,MSVB|MSVG
+HQ693448_MSVA_c13_grass,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693448_MSVA_c13_grass,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+HQ693447_MSVA_c13_grass,strain_pair,MSVB|MSVG
+HQ693447_MSVA_c13_grass,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693447_MSVA_c13_grass,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+HQ693446_MSVA_c13_grass,strain_pair,MSVB|MSVG
+HQ693446_MSVA_c13_grass,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693446_MSVA_c13_grass,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+HQ693445_MSVA_c13_grass,strain_pair,MSVB|MSVG
+HQ693445_MSVA_c13_grass,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693445_MSVA_c13_grass,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+HQ693444_MSVA_c13_grass,strain_pair,MSVB|MSVG
+HQ693444_MSVA_c13_grass,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693444_MSVA_c13_grass,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+HQ693443_MSVA_c13_grass,strain_pair,MSVB|MSVG
+HQ693443_MSVA_c13_grass,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693443_MSVA_c13_grass,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+HQ693442_MSVA_c13_grass,strain_pair,MSVB|MSVG
+HQ693442_MSVA_c13_grass,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693442_MSVA_c13_grass,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+HQ693441_MSVA_c13_grass,strain_pair,MSVB|MSVG
+HQ693441_MSVA_c13_grass,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693441_MSVA_c13_grass,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+HQ693440_MSVA_c13_grass,strain_pair,MSVB|MSVG
+HQ693440_MSVA_c13_grass,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693440_MSVA_c13_grass,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+HQ693439_MSVA_c13_grass,strain_pair,MSVB|MSVG
+HQ693439_MSVA_c13_grass,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693439_MSVA_c13_grass,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+HQ693438_MSVA_c12_maize,strain_pair,MSVA|MSVK
+HQ693438_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+HQ693438_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+HQ693437_MSVA_c12_maize,strain_pair,MSVA|MSVC
+HQ693437_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+HQ693437_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+HQ693436_MSVA_c13_grass,strain_pair,MSVB|MSVG
+HQ693436_MSVA_c13_grass,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693436_MSVA_c13_grass,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+HQ693435_MSVA_c13_grass,strain_pair,MSVB|MSVG
+HQ693435_MSVA_c13_grass,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693435_MSVA_c13_grass,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+HQ693434_MSVA_c13_grass,strain_pair,MSVB|MSVG
+HQ693434_MSVA_c13_grass,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693434_MSVA_c13_grass,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+HQ693433_MSVA_c13_grass,strain_pair,MSVB|MSVG
+HQ693433_MSVA_c13_grass,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693433_MSVA_c13_grass,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+HQ693432_MSVA_c13_grass,strain_pair,MSVB|MSVG
+HQ693432_MSVA_c13_grass,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693432_MSVA_c13_grass,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+HQ693431_MSVA_c12_maize,strain_pair,MSVA|MSVK
+HQ693431_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+HQ693431_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+HQ693430_MSVA_c12_maize,strain_pair,MSVA|MSVK
+HQ693430_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+HQ693430_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+HQ693429_MSVA_c13_maize,strain_pair,MSVB|MSVG
+HQ693429_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693429_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+HQ693428_MSVA_c13_maize,strain_pair,MSVB|MSVG
+HQ693428_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693428_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+HQ693427_MSVA_c13_maize,strain_pair,MSVB|MSVG
+HQ693427_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693427_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+HQ693426_MSVA_c13_grass,strain_pair,MSVB|MSVG
+HQ693426_MSVA_c13_grass,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693426_MSVA_c13_grass,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+HQ693425_MSVA_c13_grass,strain_pair,MSVB|MSVG
+HQ693425_MSVA_c13_grass,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693425_MSVA_c13_grass,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+HQ693424_MSVA_c13_grass,strain_pair,MSVB|MSVG
+HQ693424_MSVA_c13_grass,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693424_MSVA_c13_grass,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+HQ693423_MSVA_c13_grass,strain_pair,MSVB|MSVG
+HQ693423_MSVA_c13_grass,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693423_MSVA_c13_grass,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+HQ693422_MSVA_c13_grass,strain_pair,MSVB|MSVG
+HQ693422_MSVA_c13_grass,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693422_MSVA_c13_grass,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+HQ693421_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693421_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693421_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+HQ693420_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693420_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693420_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+HQ693419_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693419_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693419_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+HQ693418_MSVA_c13_maize,strain_pair,MSVB|MSVG
+HQ693418_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693418_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+HQ693417_MSVA_c13_maize,strain_pair,MSVB|MSVG
+HQ693417_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+HQ693417_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+HQ693416_MSVA_c12_maize,strain_pair,MSVA|MSVC
+HQ693416_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+HQ693416_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+HQ693415_MSVA_c13_maize,strain_pair,MSVB|MSVG
+HQ693415_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693415_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+HQ693414_MSVA_c13_maize,strain_pair,MSVB|MSVG
+HQ693414_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+HQ693414_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+HQ693413_MSVA_c13_maize,strain_pair,MSVB|MSVG
+HQ693413_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693413_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+HQ693412_MSVA_c13_maize,strain_pair,MSVB|MSVG
+HQ693412_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693412_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+HQ693411_MSVA_c13_grass,strain_pair,MSVB|MSVG
+HQ693411_MSVA_c13_grass,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693411_MSVA_c13_grass,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+HQ693410_MSVA_c13_grass,strain_pair,MSVB|MSVG
+HQ693410_MSVA_c13_grass,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693410_MSVA_c13_grass,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+HQ693409_MSVA_c13_grass,strain_pair,MSVB|MSVG
+HQ693409_MSVA_c13_grass,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693409_MSVA_c13_grass,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+HQ693408_MSVA_c13_grass,strain_pair,MSVB|MSVG
+HQ693408_MSVA_c13_grass,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693408_MSVA_c13_grass,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+HQ693407_MSVA_c13_maize,strain_pair,MSVB|MSVG
+HQ693407_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693407_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+HQ693406_MSVA_c13_maize,strain_pair,MSVB|MSVG
+HQ693406_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693406_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+HQ693405_MSVA_c13_maize,strain_pair,MSVB|MSVG
+HQ693405_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693405_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+HQ693404_MSVA_c13_maize,strain_pair,MSVB|MSVG
+HQ693404_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693404_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+HQ693403_MSVA_c13_maize,strain_pair,MSVB|MSVG
+HQ693403_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693403_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+HQ693402_MSVA_c13_maize,strain_pair,MSVB|MSVG
+HQ693402_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693402_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+HQ693401_MSVA_c13_maize,strain_pair,MSVB|MSVG
+HQ693401_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693401_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+HQ693400_MSVA_c13_maize,strain_pair,MSVB|MSVG
+HQ693400_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693400_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+HQ693399_MSVA_c13_maize,strain_pair,MSVB|MSVG
+HQ693399_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693399_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1205-1290
+HQ693398_MSVA_c13_maize,strain_pair,MSVB|MSVG
+HQ693398_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693398_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1205-1290
+HQ693397_MSVA_c13_maize,strain_pair,MSVB|MSVG
+HQ693397_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693397_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1205-1290
+HQ693396_MSVA_c13_maize,strain_pair,MSVB|MSVG
+HQ693396_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693396_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1205-1290
+HQ693395_MSVA_c13_maize,strain_pair,MSVB|MSVG
+HQ693395_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693395_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1205-1290
+HQ693394_MSVA_c13_maize,strain_pair,MSVB|MSVG
+HQ693394_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693394_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1205-1290
+HQ693393_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693393_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+HQ693393_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+HQ693392_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693392_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+HQ693392_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+HQ693391_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693391_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+HQ693391_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+HQ693390_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693390_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+HQ693390_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+HQ693389_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693389_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+HQ693389_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+HQ693388_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693388_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693388_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+HQ693387_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693387_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+HQ693387_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+HQ693386_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693386_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+HQ693386_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+HQ693385_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693385_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+HQ693385_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+HQ693384_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693384_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+HQ693384_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+HQ693383_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693383_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+HQ693383_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+HQ693382_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693382_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+HQ693382_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+HQ693381_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693381_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+HQ693381_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+HQ693380_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693380_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693380_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+HQ693379_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693379_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+HQ693379_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+HQ693378_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693378_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+HQ693378_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+HQ693377_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693377_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+HQ693377_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+HQ693376_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693376_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+HQ693376_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+HQ693375_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693375_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+HQ693375_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+HQ693374_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693374_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+HQ693374_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+HQ693373_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693373_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+HQ693373_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+HQ693372_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693372_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+HQ693372_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+HQ693371_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693371_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+HQ693371_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+HQ693370_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693370_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+HQ693370_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+HQ693369_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693369_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+HQ693369_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+HQ693368_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693368_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+HQ693368_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+HQ693367_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693367_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+HQ693367_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+HQ693366_MSVA_c12_maize,strain_pair,MSVA|MSVK
+HQ693366_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+HQ693366_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+HQ693365_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693365_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693365_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+HQ693364_MSVA_c12_maize,strain_pair,MSVA|MSVK
+HQ693364_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+HQ693364_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+HQ693363_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693363_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693363_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+HQ693362_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693362_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693362_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+HQ693361_MSVA_c12_maize,strain_pair,MSVA|MSVK
+HQ693361_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+HQ693361_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+HQ693360_MSVA_c12_maize,strain_pair,MSVA|MSVK
+HQ693360_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+HQ693360_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+HQ693359_MSVA_c12_maize,strain_pair,MSVA|MSVK
+HQ693359_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+HQ693359_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+HQ693358_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693358_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693358_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+HQ693357_MSVA_c12_maize,strain_pair,MSVA|MSVK
+HQ693357_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+HQ693357_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+HQ693356_MSVA_c12_maize,strain_pair,MSVA|MSVK
+HQ693356_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+HQ693356_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+HQ693355_MSVA_c12_maize,strain_pair,MSVA|MSVC
+HQ693355_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+HQ693355_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+HQ693354_MSVA_c12_maize,strain_pair,MSVA|MSVK
+HQ693354_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+HQ693354_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+HQ693353_MSVA_c12_maize,strain_pair,MSVA|MSVK
+HQ693353_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+HQ693353_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+HQ693352_MSVA_c12_maize,strain_pair,MSVA|MSVK
+HQ693352_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+HQ693352_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+HQ693351_MSVA_c12_maize,strain_pair,MSVA|MSVC
+HQ693351_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+HQ693351_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+HQ693350_MSVA_c12_maize,strain_pair,MSVA|MSVK
+HQ693350_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+HQ693350_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+HQ693349_MSVA_c12_maize,strain_pair,MSVA|MSVK
+HQ693349_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+HQ693349_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+HQ693348_MSVA_c12_maize,strain_pair,MSVA|MSVK
+HQ693348_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+HQ693348_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+HQ693347_MSVA_c12_maize,strain_pair,MSVA|MSVK
+HQ693347_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+HQ693347_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+HQ693346_MSVA_c12_maize,strain_pair,MSVA|MSVK
+HQ693346_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+HQ693346_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+HQ693345_MSVA_c12_maize,strain_pair,MSVA|MSVK
+HQ693345_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+HQ693345_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+HQ693344_MSVA_c12_maize,strain_pair,MSVA|MSVK
+HQ693344_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+HQ693344_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+HQ693343_MSVA_c12_maize,strain_pair,MSVA|MSVK
+HQ693343_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+HQ693343_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+HQ693342_MSVA_c12_maize,strain_pair,MSVA|MSVK
+HQ693342_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+HQ693342_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+HQ693341_MSVA_c12_maize,strain_pair,MSVA|MSVK
+HQ693341_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+HQ693341_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+HQ693340_MSVA_c12_maize,strain_pair,MSVA|MSVK
+HQ693340_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+HQ693340_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+HQ693339_MSVA_c12_maize,strain_pair,MSVA|MSVK
+HQ693339_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+HQ693339_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+HQ693338_MSVA_c12_maize,strain_pair,MSVA|MSVK
+HQ693338_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+HQ693338_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+HQ693337_MSVA_c12_maize,strain_pair,MSVA|MSVK
+HQ693337_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+HQ693337_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+HQ693336_MSVA_c12_maize,strain_pair,MSVA|MSVK
+HQ693336_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+HQ693336_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+HQ693335_MSVA_c12_maize,strain_pair,MSVA|MSVK
+HQ693335_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+HQ693335_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+HQ693334_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693334_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+HQ693334_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+HQ693333_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693333_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693333_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+HQ693332_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693332_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693332_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+HQ693331_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693331_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693331_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+HQ693330_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693330_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693330_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+HQ693329_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693329_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693329_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+HQ693328_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693328_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+HQ693328_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+HQ693327_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693327_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+HQ693327_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+HQ693326_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693326_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+HQ693326_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+HQ693325_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693325_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693325_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+HQ693324_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693324_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+HQ693324_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+HQ693323_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693323_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+HQ693323_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+HQ693322_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693322_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1150"
+HQ693322_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1216
+HQ693321_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693321_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+HQ693321_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+HQ693320_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693320_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1150"
+HQ693320_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1216
+HQ693319_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693319_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693319_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+HQ693318_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693318_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+HQ693318_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+HQ693317_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693317_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693317_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+HQ693316_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693316_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693316_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+HQ693315_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693315_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693315_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+HQ693314_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693314_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693314_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+HQ693313_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693313_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+HQ693313_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+HQ693312_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693312_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+HQ693312_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+HQ693311_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693311_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693311_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+HQ693310_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693310_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693310_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+HQ693309_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693309_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+HQ693309_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+HQ693308_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693308_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1150"
+HQ693308_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1216
+HQ693307_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693307_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693307_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+HQ693306_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693306_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+HQ693306_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+HQ693305_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693305_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+HQ693305_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+HQ693304_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693304_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+HQ693304_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+HQ693303_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693303_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693303_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+HQ693302_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693302_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+HQ693302_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+HQ693301_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693301_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693301_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+HQ693300_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693300_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693300_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+HQ693299_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693299_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693299_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+HQ693298_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693298_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+HQ693298_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+HQ693297_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693297_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693297_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+HQ693296_MSVA_c12_maize,strain_pair,MSVA|MSVC
+HQ693296_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+HQ693296_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+HQ693295_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693295_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693295_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+HQ693294_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693294_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693294_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+HQ693293_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693293_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693293_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+HQ693292_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693292_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693292_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+HQ693291_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693291_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+HQ693291_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+HQ693290_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693290_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+HQ693290_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+HQ693289_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693289_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693289_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+HQ693288_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693288_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693288_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+HQ693287_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693287_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+HQ693287_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+HQ693286_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693286_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+HQ693286_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+HQ693285_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693285_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+HQ693285_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+HQ693284_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693284_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@100,1200"
+HQ693284_MSVA_c12_maize,signature_exact,MSVB|MSVG@137-137 & 1150-1290
+HQ693283_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693283_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@100,1200"
+HQ693283_MSVA_c12_maize,signature_exact,MSVB|MSVG@137-137 & 1150-1290
+HQ693282_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693282_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+HQ693282_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+HQ693281_MSVA_c12_maize,strain_pair,MSVB|MSVG
+HQ693281_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+HQ693281_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+FJ882104_MSVA_c13_maize,strain_pair,MSVB|MSVG
+FJ882104_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+FJ882104_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1205-1290
+FJ882103_MSVA_c13_maize,strain_pair,MSVB|MSVG
+FJ882103_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+FJ882103_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1205-1290
+KJ437664_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ437664_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KJ437664_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+KJ437663_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ437663_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KJ437663_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+KJ437662_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ437662_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KJ437662_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+KJ437661_MSVA_c12_grass,strain_pair,MSVB|MSVG
+KJ437661_MSVA_c12_grass,strain_pair_bp,"MSVB|MSVG@200,1250"
+KJ437661_MSVA_c12_grass,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+KJ437660_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ437660_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KJ437660_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KJ437659_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ437659_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KJ437659_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KJ437658_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ437658_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KJ437658_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KJ437657_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ437657_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KJ437657_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KJ437656_MSVF_c10_grass,strain_pair,MSVB|MSVG
+KJ437656_MSVF_c10_grass,strain_pair_bp,"MSVB|MSVG@1200,2000"
+KJ437656_MSVF_c10_grass,signature_exact,MSVB|MSVG@1169-1290 & 2016-2044
+KJ437655_MSVF_c10_grass,strain_pair,MSVB|MSVG
+KJ437655_MSVF_c10_grass,strain_pair_bp,"MSVB|MSVG@1200,2000"
+KJ437655_MSVF_c10_grass,signature_exact,MSVB|MSVG@1169-1290 & 2016-2044
+KJ437654_MSVF_c10_grass,strain_pair,MSVB|MSVG
+KJ437654_MSVF_c10_grass,strain_pair_bp,"MSVB|MSVG@1200,2000"
+KJ437654_MSVF_c10_grass,signature_exact,MSVB|MSVG@1169-1290 & 2016-2044
+KJ699353_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ699353_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KJ699353_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+KJ699352_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ699352_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KJ699352_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+KJ699351_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ699351_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KJ699351_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+KJ699350_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ699350_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KJ699350_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+KJ699349_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ699349_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KJ699349_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+KJ699348_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ699348_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KJ699348_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+KJ699347_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ699347_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KJ699347_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+KJ699346_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ699346_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KJ699346_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KJ699345_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ699345_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KJ699345_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+KJ699344_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ699344_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KJ699344_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KJ699343_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ699343_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KJ699343_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KJ699342_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ699342_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KJ699342_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+KJ699341_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ699341_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KJ699341_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+KJ699340_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ699340_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KJ699340_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KJ699339_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ699339_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KJ699339_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+KJ699338_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ699338_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KJ699338_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+KJ699337_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ699337_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KJ699337_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KJ699336_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ699336_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KJ699336_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KJ699335_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ699335_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KJ699335_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+KJ699334_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ699334_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KJ699334_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KJ699333_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ699333_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KJ699333_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+KJ699332_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ699332_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KJ699332_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+KJ699331_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ699331_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KJ699331_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+KJ699330_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ699330_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KJ699330_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+KJ699329_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ699329_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KJ699329_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+KJ699328_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ699328_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KJ699328_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+KJ699327_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ699327_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KJ699327_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KJ699326_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ699326_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KJ699326_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+KJ699325_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ699325_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KJ699325_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+KJ699324_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ699324_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KJ699324_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KJ699323_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ699323_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KJ699323_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+KJ699322_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ699322_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KJ699322_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+KJ699321_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ699321_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KJ699321_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+KJ699320_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ699320_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KJ699320_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+KJ699319_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ699319_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KJ699319_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+KJ699318_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ699318_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KJ699318_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+KJ699317_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ699317_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KJ699317_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+KJ699316_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ699316_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KJ699316_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+KJ699315_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ699315_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KJ699315_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+KJ699314_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ699314_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KJ699314_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+KJ699313_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ699313_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KJ699313_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KJ699312_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ699312_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KJ699312_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+KJ699311_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ699311_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KJ699311_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KJ699310_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ699310_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KJ699310_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+KJ699309_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ699309_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KJ699309_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+KJ699308_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ699308_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KJ699308_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+KJ699307_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ699307_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KJ699307_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+KJ699306_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ699306_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KJ699306_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+KJ699305_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ699305_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KJ699305_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+KJ699304_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ699304_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KJ699304_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+KJ699303_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KJ699303_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KJ699303_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+EU628623_MSVE_c4_NA,strain_pair,MSVF|unassigned
+EU628623_MSVE_c4_NA,strain_pair_bp,"MSVF|unassigned@150,1400"
+EU628623_MSVE_c4_NA,signature_exact,MSVF|unassigned@171-185 & 1413-1413
+FJ882125_MSVA_c13_maize,strain_pair,MSVB|MSVG
+FJ882125_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+FJ882125_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+FJ882149_MSVA_c12_maize,strain_pair,MSVB|MSVG
+FJ882149_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+FJ882149_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+FJ882148_MSVA_c13_maize,strain_pair,MSVB|MSVG
+FJ882148_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+FJ882148_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+FJ882147_MSVA_c12_maize,strain_pair,MSVB|MSVG
+FJ882147_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+FJ882147_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+FJ882146_MSVA_c12_maize,strain_pair,MSVB|MSVG
+FJ882146_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+FJ882146_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+FJ882145_MSVA_c12_maize,strain_pair,MSVB|MSVG
+FJ882145_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+FJ882145_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+FJ882144_MSVA_c12_maize,strain_pair,MSVB|MSVG
+FJ882144_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+FJ882144_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+FJ882143_MSVA_c12_maize,strain_pair,MSVB|MSVG
+FJ882143_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+FJ882143_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+FJ882142_MSVA_c13_maize,strain_pair,MSVB|MSVG
+FJ882142_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+FJ882142_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+FJ882141_MSVA_c13_maize,strain_pair,MSVB|MSVG
+FJ882141_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+FJ882141_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+FJ882140_MSVA_c12_maize,strain_pair,MSVB|MSVG
+FJ882140_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+FJ882140_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+FJ882139_MSVA_c13_maize,strain_pair,MSVB|MSVG
+FJ882139_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+FJ882139_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+FJ882138_MSVA_c13_maize,strain_pair,MSVB|MSVG
+FJ882138_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+FJ882138_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+FJ882137_MSVA_c13_maize,strain_pair,MSVB|MSVG
+FJ882137_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+FJ882137_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+FJ882136_MSVA_c13_maize,strain_pair,MSVB|MSVG
+FJ882136_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+FJ882136_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+FJ882135_MSVA_c13_maize,strain_pair,MSVB|MSVG
+FJ882135_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+FJ882135_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+FJ882134_MSVA_c13_maize,strain_pair,MSVB|MSVG
+FJ882134_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+FJ882134_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+FJ882133_MSVA_c13_maize,strain_pair,MSVB|MSVG
+FJ882133_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+FJ882133_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+FJ882132_MSVA_c13_maize,strain_pair,MSVB|MSVG
+FJ882132_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+FJ882132_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+FJ882131_MSVA_c13_maize,strain_pair,MSVB|MSVG
+FJ882131_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+FJ882131_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+FJ882130_MSVA_c13_maize,strain_pair,MSVB|MSVG
+FJ882130_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+FJ882130_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+FJ882129_MSVA_c13_maize,strain_pair,MSVB|MSVG
+FJ882129_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+FJ882129_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+FJ882128_MSVA_c13_maize,strain_pair,MSVB|MSVG
+FJ882128_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+FJ882128_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+FJ882127_MSVA_c12_maize,strain_pair,MSVB|MSVG
+FJ882127_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+FJ882127_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+FJ882126_MSVA_c13_maize,strain_pair,MSVB|MSVG
+FJ882126_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+FJ882126_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+FJ882124_MSVA_c13_grass,strain_pair,MSVB|MSVG
+FJ882124_MSVA_c13_grass,strain_pair_bp,"MSVB|MSVG@200,1250"
+FJ882124_MSVA_c13_grass,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+FJ882123_MSVA_c13_maize,strain_pair,MSVB|MSVG
+FJ882123_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+FJ882123_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+FJ882122_MSVA_c13_maize,strain_pair,MSVB|MSVG
+FJ882122_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+FJ882122_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+FJ882121_MSVA_c13_maize,strain_pair,MSVB|MSVG
+FJ882121_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+FJ882121_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+FJ882120_MSVA_c13_maize,strain_pair,MSVB|MSVG
+FJ882120_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+FJ882120_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+FJ882119_MSVA_c13_maize,strain_pair,MSVB|MSVG
+FJ882119_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+FJ882119_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+FJ882118_MSVA_c13_maize,strain_pair,MSVB|MSVG
+FJ882118_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+FJ882118_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+FJ882117_MSVA_c13_maize,strain_pair,MSVB|MSVG
+FJ882117_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+FJ882117_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+FJ882116_MSVA_c13_maize,strain_pair,MSVB|MSVG
+FJ882116_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+FJ882116_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+FJ882115_MSVA_c13_maize,strain_pair,MSVB|MSVG
+FJ882115_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+FJ882115_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+FJ882114_MSVA_c13_maize,strain_pair,MSVB|MSVG
+FJ882114_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+FJ882114_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+FJ882113_MSVA_c12_maize,strain_pair,MSVB|MSVG
+FJ882113_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+FJ882113_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+FJ882112_MSVA_c12_maize,strain_pair,MSVA|MSVK
+FJ882112_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+FJ882112_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+FJ882111_MSVA_c13_maize,strain_pair,MSVB|MSVG
+FJ882111_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+FJ882111_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+FJ882110_MSVA_c13_maize,strain_pair,MSVB|MSVG
+FJ882110_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+FJ882110_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+FJ882109_MSVA_c13_maize,strain_pair,MSVB|MSVG
+FJ882109_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+FJ882109_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+FJ882108_MSVA_c13_maize,strain_pair,MSVB|MSVG
+FJ882108_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+FJ882108_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+FJ882107_MSVA_c12_maize,strain_pair,MSVB|MSVG
+FJ882107_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+FJ882107_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+FJ882106_MSVA_c12_maize,strain_pair,MSVB|MSVG
+FJ882106_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+FJ882106_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+FJ882105_MSVA_c13_maize,strain_pair,MSVB|MSVG
+FJ882105_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+FJ882105_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1205-1290
+FJ882102_MSVA_c12_maize,strain_pair,MSVB|MSVG
+FJ882102_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+FJ882102_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+FJ882101_MSVA_c12_maize,strain_pair,MSVA|MSVC
+FJ882101_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+FJ882101_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+FJ882100_MSVA_c12_maize,strain_pair,MSVB|MSVG
+FJ882100_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+FJ882100_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+FJ882099_MSVA_c12_maize,strain_pair,MSVB|MSVG
+FJ882099_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+FJ882099_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+FJ882098_MSVA_c12_maize,strain_pair,MSVA|MSVK
+FJ882098_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+FJ882098_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+FJ882097_MSVA_c13_maize,strain_pair,MSVB|MSVG
+FJ882097_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+FJ882097_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+FJ882096_MSVA_c13_maize,strain_pair,MSVB|MSVG
+FJ882096_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+FJ882096_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+FJ882095_MSVA_c13_maize,strain_pair,MSVB|MSVG
+FJ882095_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+FJ882095_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+FJ882094_MSVA_c12_maize,strain_pair,MSVB|MSVG
+FJ882094_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+FJ882094_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+FJ882093_MSVA_c12_maize,strain_pair,MSVB|MSVG
+FJ882093_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+FJ882093_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+FJ882092_MSVA_c12_maize,strain_pair,MSVB|MSVG
+FJ882092_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+FJ882092_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+FJ882091_MSVA_c12_maize,strain_pair,MSVB|MSVG
+FJ882091_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+FJ882091_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+FJ882090_MSVA_c12_maize,strain_pair,MSVB|MSVG
+FJ882090_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+FJ882090_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+FJ882089_MSVA_c12_maize,strain_pair,MSVB|MSVG
+FJ882089_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+FJ882089_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+AF395891_MSVA_c12_NA,strain_pair,MSVB|MSVG
+AF395891_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1200"
+AF395891_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+EU628645_MSVB_c16_NA,strain_pair,MSVA|MSVB
+EU628645_MSVB_c16_NA,strain_pair_bp,"MSVA|MSVB@1150,1350"
+EU628645_MSVB_c16_NA,signature_exact,MSVA|MSVB@1175-1216 & 1386-1390
+EU628644_MSVK_c6_grass,strain_pair,MSVF|unassigned
+EU628644_MSVK_c6_grass,strain_pair_bp,"MSVF|unassigned@0,2350"
+EU628644_MSVK_c6_grass,signature_exact,MSVF|unassigned@17-21 & 2375-2381
+EU628643_MSVK_c6_grass,strain_pair,MSVF|unassigned
+EU628643_MSVK_c6_grass,strain_pair_bp,"MSVF|unassigned@0,2350"
+EU628643_MSVK_c6_grass,signature_exact,MSVF|unassigned@17-21 & 2375-2380
+EU628642_MSVK_c6_grass,strain_pair,MSVF|unassigned
+EU628642_MSVK_c6_grass,strain_pair_bp,"MSVF|unassigned@0,2350"
+EU628642_MSVK_c6_grass,signature_exact,MSVF|unassigned@17-21 & 2375-2381
+EU628641_MSVJ_c2_grass,strain_pair,MSVE|MSVK
+EU628641_MSVJ_c2_grass,strain_pair_bp,"MSVE|MSVK@2100,2700"
+EU628641_MSVJ_c2_grass,signature_exact,MSVE|MSVK@2130-2134 & 2735-2735
+EU628640_MSVI_c3_grass,strain_pair,MSVF|unassigned
+EU628640_MSVI_c3_grass,strain_pair_bp,"MSVF|unassigned@150,1400"
+EU628640_MSVI_c3_grass,signature_exact,MSVF|unassigned@181-185 & 1413-1413
+EU628639_MSVI_c3_grass,strain_pair,MSVF|unassigned
+EU628639_MSVI_c3_grass,strain_pair_bp,"MSVF|unassigned@150,1400"
+EU628639_MSVI_c3_grass,signature_exact,MSVF|unassigned@181-185 & 1413-1413
+EU628638_MSVH_c18_grass,strain_pair,MSVE|unassigned
+EU628638_MSVH_c18_grass,strain_pair_bp,"MSVE|unassigned@1200,1400"
+EU628638_MSVH_c18_grass,signature_exact,MSVE|unassigned@1243-1244 & 1423-1444
+EU628637_MSVG_c9_grass,strain_pair,MSVA|MSVF
+EU628637_MSVG_c9_grass,strain_pair_bp,"MSVA|MSVF@1150,2000"
+EU628637_MSVG_c9_grass,signature_exact,MSVA|MSVF@1169-1169 & 2016-2018
+EU628636_MSVG_c9_grass,strain_pair,MSVA|MSVF
+EU628636_MSVG_c9_grass,strain_pair_bp,"MSVA|MSVF@1150,2000"
+EU628636_MSVG_c9_grass,signature_exact,MSVA|MSVF@1169-1169 & 2016-2018
+EU628635_MSVG_c9_grass,strain_pair,MSVA|MSVF
+EU628635_MSVG_c9_grass,strain_pair_bp,"MSVA|MSVF@1150,2000"
+EU628635_MSVG_c9_grass,signature_exact,MSVA|MSVF@1169-1169 & 2016-2018
+EU628634_MSVG_c9_grass,strain_pair,MSVA|MSVF
+EU628634_MSVG_c9_grass,strain_pair_bp,"MSVA|MSVF@1150,2000"
+EU628634_MSVG_c9_grass,signature_exact,MSVA|MSVF@1169-1177 & 2016-2018
+EU628633_MSVG_c9_grass,strain_pair,MSVA|MSVF
+EU628633_MSVG_c9_grass,strain_pair_bp,"MSVA|MSVF@1150,2000"
+EU628633_MSVG_c9_grass,signature_exact,MSVA|MSVF@1169-1169 & 2016-2018
+EU628632_MSVG_c9_grass,strain_pair,MSVA|MSVF
+EU628632_MSVG_c9_grass,strain_pair_bp,"MSVA|MSVF@1150,2000"
+EU628632_MSVG_c9_grass,signature_exact,MSVA|MSVF@1169-1177 & 2016-2018
+EU628631_MSVG_c9_grass,strain_pair,MSVA|MSVF
+EU628631_MSVG_c9_grass,strain_pair_bp,"MSVA|MSVF@1150,2000"
+EU628631_MSVG_c9_grass,signature_exact,MSVA|MSVF@1169-1169 & 2016-2018
+EU628630_MSVF_c10_grass,strain_pair,MSVB|MSVF
+EU628630_MSVF_c10_grass,strain_pair_bp,"MSVB|MSVF@1250,1400"
+EU628630_MSVF_c10_grass,signature_exact,MSVB|MSVF@1228-1290 & 1441-1456
+EU628629_MSVF_c10_grass,strain_pair,MSVB|MSVG
+EU628629_MSVF_c10_grass,strain_pair_bp,"MSVB|MSVG@1200,2000"
+EU628629_MSVF_c10_grass,signature_exact,MSVB|MSVG@1169-1290 & 2016-2044
+EU628628_MSVF_c10_grass,strain_pair,MSVB|MSVG
+EU628628_MSVF_c10_grass,strain_pair_bp,"MSVB|MSVG@1200,2000"
+EU628628_MSVF_c10_grass,signature_exact,MSVB|MSVG@1169-1290 & 2016-2044
+EU628627_MSVF_c11_NA,strain_pair,MSVF|unassigned
+EU628627_MSVF_c11_NA,strain_pair_bp,"MSVF|unassigned@0,2050"
+EU628627_MSVF_c11_NA,signature_exact,MSVF|unassigned@0-24 & 2093-2095
+EU628626_MSVE_c4_grass,strain_pair,MSVF|unassigned
+EU628626_MSVE_c4_grass,strain_pair_bp,"MSVF|unassigned@150,1400"
+EU628626_MSVE_c4_grass,signature_exact,MSVF|unassigned@170-170 & 1413-1413
+EU628625_MSVE_c4_NA,strain_pair,MSVF|unassigned
+EU628625_MSVE_c4_NA,strain_pair_bp,"MSVF|unassigned@150,1400"
+EU628625_MSVE_c4_NA,signature_exact,MSVF|unassigned@171-185 & 1413-1413
+EU628624_MSVE_c4_grass,strain_pair,MSVF|unassigned
+EU628624_MSVE_c4_grass,strain_pair_bp,"MSVF|unassigned@150,1400"
+EU628624_MSVE_c4_grass,signature_exact,MSVF|unassigned@171-185 & 1413-1413
+EU628622_MSVC_c5_NA,strain_pair,MSVK|unassigned
+EU628622_MSVC_c5_NA,strain_pair_bp,"MSVK|unassigned@100,1800"
+EU628622_MSVC_c5_NA,signature_exact,MSVK|unassigned@137-155 & 1787-1819
+EU628621_MSVB_c14_grass,strain_pair,MSVA|MSVF
+EU628621_MSVB_c14_grass,strain_pair_bp,"MSVA|MSVF@200,1250"
+EU628621_MSVB_c14_grass,signature_exact,MSVA|MSVF@199-219 & 1217-1290
+EU628620_MSVB_c14_grass,strain_pair,MSVB|MSVF
+EU628620_MSVB_c14_grass,strain_pair_bp,"MSVB|MSVF@50,1200"
+EU628620_MSVB_c14_grass,signature_exact,MSVB|MSVF@77-77 & 1184-1227
+EU628619_MSVB_c14_grass,strain_pair,MSVB|MSVF
+EU628619_MSVB_c14_grass,strain_pair_bp,"MSVB|MSVF@50,1200"
+EU628619_MSVB_c14_grass,signature_exact,MSVB|MSVF@77-77 & 1184-1227
+EU628618_MSVB_c14_grass,strain_pair,MSVA|MSVF
+EU628618_MSVB_c14_grass,strain_pair_bp,"MSVA|MSVF@200,1250"
+EU628618_MSVB_c14_grass,signature_exact,MSVA|MSVF@199-219 & 1217-1290
+EU628617_MSVB_c14_grass,strain_pair,MSVB|MSVF
+EU628617_MSVB_c14_grass,strain_pair_bp,"MSVB|MSVF@50,1200"
+EU628617_MSVB_c14_grass,signature_exact,MSVB|MSVF@77-77 & 1184-1227
+EU628616_MSVB_c14_grass,strain_pair,MSVB|MSVF
+EU628616_MSVB_c14_grass,strain_pair_bp,"MSVB|MSVF@50,1200"
+EU628616_MSVB_c14_grass,signature_exact,MSVB|MSVF@77-77 & 1184-1227
+EU628615_MSVB_c14_grass,strain_pair,MSVB|MSVF
+EU628615_MSVB_c14_grass,strain_pair_bp,"MSVB|MSVF@50,1200"
+EU628615_MSVB_c14_grass,signature_exact,MSVB|MSVF@77-77 & 1184-1227
+EU628614_MSVB_c14_grass,strain_pair,MSVB|MSVF
+EU628614_MSVB_c14_grass,strain_pair_bp,"MSVB|MSVF@50,1200"
+EU628614_MSVB_c14_grass,signature_exact,MSVB|MSVF@77-77 & 1184-1227
+EU628613_MSVB_c15_grass,strain_pair,MSVA|MSVF
+EU628613_MSVB_c15_grass,strain_pair_bp,"MSVA|MSVF@350,1350"
+EU628613_MSVB_c15_grass,signature_exact,MSVA|MSVF@355-360 & 1394-1396
+EU628612_MSVB_c15_grass,strain_pair,MSVA|MSVF
+EU628612_MSVB_c15_grass,strain_pair_bp,"MSVA|MSVF@50,1350"
+EU628612_MSVB_c15_grass,signature_exact,MSVA|MSVF@74-77 & 1372-1373
+EU628611_MSVB_c15_grass,strain_pair,MSVA|MSVF
+EU628611_MSVB_c15_grass,strain_pair_bp,"MSVA|MSVF@50,1350"
+EU628611_MSVB_c15_grass,signature_exact,MSVA|MSVF@74-77 & 1372-1373
+EU628610_MSVB_c15_grass,strain_pair,MSVA|MSVF
+EU628610_MSVB_c15_grass,strain_pair_bp,"MSVA|MSVF@50,1350"
+EU628610_MSVB_c15_grass,signature_exact,MSVA|MSVF@74-77 & 1372-1373
+EU628609_MSVB_c16_grass,strain_pair,MSVA|MSVF
+EU628609_MSVB_c16_grass,strain_pair_bp,"MSVA|MSVF@300,1400"
+EU628609_MSVB_c16_grass,signature_exact,MSVA|MSVF@339-351 & 1413-1414
+EU628608_MSVB_c16_NA,strain_pair,MSVB|MSVI
+EU628608_MSVB_c16_NA,strain_pair_bp,"MSVB|MSVI@1350,1750"
+EU628608_MSVB_c16_NA,signature_exact,MSVB|MSVI@1343-1357 & 1787-1792
+EU628607_MSVB_c16_NA,strain_pair,MSVA|MSVF
+EU628607_MSVB_c16_NA,strain_pair_bp,"MSVA|MSVF@200,1400"
+EU628607_MSVB_c16_NA,signature_exact,MSVA|MSVF@199-219 & 1413-1414
+EU628606_MSVB_c16_grass,strain_pair,MSVA|MSVB
+EU628606_MSVB_c16_grass,strain_pair_bp,"MSVA|MSVB@1150,1400"
+EU628606_MSVB_c16_grass,signature_exact,MSVA|MSVB@1169-1216 & 1404-1414
+EU628605_MSVB_c16_grass,strain_pair,MSVA|MSVF
+EU628605_MSVB_c16_grass,strain_pair_bp,"MSVA|MSVF@300,1400"
+EU628605_MSVB_c16_grass,signature_exact,MSVA|MSVF@339-351 & 1413-1414
+EU628604_MSVB_c16_NA,strain_pair,MSVA|MSVF
+EU628604_MSVB_c16_NA,strain_pair_bp,"MSVA|MSVF@200,1300"
+EU628604_MSVB_c16_NA,signature_exact,MSVA|MSVF@199-219 & 1313-1331
+EU628603_MSVB_c16_NA,strain_pair,MSVA|MSVB
+EU628603_MSVB_c16_NA,strain_pair_bp,"MSVA|MSVB@1200,1400"
+EU628603_MSVB_c16_NA,signature_exact,MSVA|MSVB@1217-1241 & 1404-1414
+EU628602_MSVB_c16_NA,strain_pair,MSVB|MSVF
+EU628602_MSVB_c16_NA,strain_pair_bp,"MSVB|MSVF@1300,1700"
+EU628602_MSVB_c16_NA,signature_exact,MSVB|MSVF@1329-1330 & 1681-1747
+EU628601_MSVB_c16_NA,strain_pair,MSVA|MSVF
+EU628601_MSVB_c16_NA,strain_pair_bp,"MSVA|MSVF@300,1400"
+EU628601_MSVB_c16_NA,signature_exact,MSVA|MSVF@339-351 & 1413-1414
+EU628600_MSVB_c16_NA,strain_pair,MSVA|MSVF
+EU628600_MSVB_c16_NA,strain_pair_bp,"MSVA|MSVF@300,1300"
+EU628600_MSVB_c16_NA,signature_exact,MSVA|MSVF@339-351 & 1313-1331
+EU628599_MSVB_c16_NA,strain_pair,MSVA|MSVF
+EU628599_MSVB_c16_NA,strain_pair_bp,"MSVA|MSVF@300,1300"
+EU628599_MSVB_c16_NA,signature_exact,MSVA|MSVF@339-351 & 1313-1331
+EU628598_MSVB_c16_NA,strain_pair,MSVA|MSVF
+EU628598_MSVB_c16_NA,strain_pair_bp,"MSVA|MSVF@300,1300"
+EU628598_MSVB_c16_NA,signature_exact,MSVA|MSVF@339-351 & 1313-1331
+EU628597_MSVB_c16_NA,strain_pair,MSVA|MSVF
+EU628597_MSVB_c16_NA,strain_pair_bp,"MSVA|MSVF@300,1300"
+EU628597_MSVB_c16_NA,signature_exact,MSVA|MSVF@339-351 & 1313-1331
+EU628596_MSVB_c16_NA,strain_pair,MSVA|MSVF
+EU628596_MSVB_c16_NA,strain_pair_bp,"MSVA|MSVF@200,1300"
+EU628596_MSVB_c16_NA,signature_exact,MSVA|MSVF@199-219 & 1313-1331
+EU628595_MSVB_c16_grass,strain_pair,MSVA|MSVF
+EU628595_MSVB_c16_grass,strain_pair_bp,"MSVA|MSVF@300,1300"
+EU628595_MSVB_c16_grass,signature_exact,MSVA|MSVF@339-351 & 1313-1331
+EU628594_MSVB_c16_grass,strain_pair,MSVA|MSVF
+EU628594_MSVB_c16_grass,strain_pair_bp,"MSVA|MSVF@1300,2700"
+EU628594_MSVB_c16_grass,signature_exact,MSVA|MSVF@1313-1331 & 2708-2714
+EU628593_MSVB_c16_NA,strain_pair,MSVA|MSVF
+EU628593_MSVB_c16_NA,strain_pair_bp,"MSVA|MSVF@300,1400"
+EU628593_MSVB_c16_NA,signature_exact,MSVA|MSVF@339-351 & 1413-1414
+EU628592_MSVB_c16_grass,strain_pair,MSVA|MSVF
+EU628592_MSVB_c16_grass,strain_pair_bp,"MSVA|MSVF@1450,2700"
+EU628592_MSVB_c16_grass,signature_exact,MSVA|MSVF@1457-1470 & 2708-2714
+EU628591_MSVB_c16_grass,strain_pair,MSVA|MSVF
+EU628591_MSVB_c16_grass,strain_pair_bp,"MSVA|MSVF@1300,2700"
+EU628591_MSVB_c16_grass,signature_exact,MSVA|MSVF@1313-1331 & 2708-2714
+EU628590_MSVB_c16_NA,strain_pair,MSVA|MSVF
+EU628590_MSVB_c16_NA,strain_pair_bp,"MSVA|MSVF@300,1400"
+EU628590_MSVB_c16_NA,signature_exact,MSVA|MSVF@339-351 & 1413-1414
+EU628589_MSVB_c16_grass,strain_pair,MSVA|MSVB
+EU628589_MSVB_c16_grass,strain_pair_bp,"MSVA|MSVB@1200,1400"
+EU628589_MSVB_c16_grass,signature_exact,MSVA|MSVB@1217-1241 & 1404-1414
+EU628588_MSVB_c16_grass,strain_pair,MSVA|MSVF
+EU628588_MSVB_c16_grass,strain_pair_bp,"MSVA|MSVF@300,1400"
+EU628588_MSVB_c16_grass,signature_exact,MSVA|MSVF@339-351 & 1413-1414
+EU628587_MSVB_c16_grass,strain_pair,MSVA|MSVF
+EU628587_MSVB_c16_grass,strain_pair_bp,"MSVA|MSVF@200,1550"
+EU628587_MSVB_c16_grass,signature_exact,MSVA|MSVF@199-219 & 1570-1585
+EU628586_MSVB_c16_NA,strain_pair,MSVA|MSVF
+EU628586_MSVB_c16_NA,strain_pair_bp,"MSVA|MSVF@300,1400"
+EU628586_MSVB_c16_NA,signature_exact,MSVA|MSVF@339-351 & 1413-1414
+EU628585_MSVB_c16_grass,strain_pair,MSVA|MSVF
+EU628585_MSVB_c16_grass,strain_pair_bp,"MSVA|MSVF@200,1300"
+EU628585_MSVB_c16_grass,signature_exact,MSVA|MSVF@199-219 & 1313-1331
+EU628584_MSVB_c16_grass,strain_pair,MSVB|MSVF
+EU628584_MSVB_c16_grass,strain_pair_bp,"MSVB|MSVF@1300,1700"
+EU628584_MSVB_c16_grass,signature_exact,MSVB|MSVF@1329-1330 & 1721-1747
+EU628583_MSVB_c16_grass,strain_pair,MSVA|MSVF
+EU628583_MSVB_c16_grass,strain_pair_bp,"MSVA|MSVF@1300,2700"
+EU628583_MSVB_c16_grass,signature_exact,MSVA|MSVF@1313-1331 & 2708-2714
+EU628582_MSVB_c16_NA,strain_pair,MSVA|MSVF
+EU628582_MSVB_c16_NA,strain_pair_bp,"MSVA|MSVF@200,1300"
+EU628582_MSVB_c16_NA,signature_exact,MSVA|MSVF@199-219 & 1313-1331
+EU628581_MSVB_c16_grass,strain_pair,MSVB|MSVF
+EU628581_MSVB_c16_grass,strain_pair_bp,"MSVB|MSVF@1300,1850"
+EU628581_MSVB_c16_grass,signature_exact,MSVB|MSVF@1329-1330 & 1885-1887
+EU628580_MSVB_c16_grass,strain_pair,MSVA|MSVF
+EU628580_MSVB_c16_grass,strain_pair_bp,"MSVA|MSVF@300,1300"
+EU628580_MSVB_c16_grass,signature_exact,MSVA|MSVF@339-351 & 1313-1331
+EU628579_MSVB_c16_grass,strain_pair,MSVB|MSVF
+EU628579_MSVB_c16_grass,strain_pair_bp,"MSVB|MSVF@1300,1850"
+EU628579_MSVB_c16_grass,signature_exact,MSVB|MSVF@1329-1330 & 1885-1887
+EU628578_MSVB_c16_grass,strain_pair,MSVA|MSVF
+EU628578_MSVB_c16_grass,strain_pair_bp,"MSVA|MSVF@200,1300"
+EU628578_MSVB_c16_grass,signature_exact,MSVA|MSVF@199-219 & 1313-1331
+EU628577_MSVB_c16_grass,strain_pair,MSVA|MSVF
+EU628577_MSVB_c16_grass,strain_pair_bp,"MSVA|MSVF@300,1400"
+EU628577_MSVB_c16_grass,signature_exact,MSVA|MSVF@339-351 & 1413-1414
+EU628576_MSVA_c13_grass,strain_pair,MSVB|MSVG
+EU628576_MSVA_c13_grass,strain_pair_bp,"MSVB|MSVG@200,1200"
+EU628576_MSVA_c13_grass,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+EU628575_MSVA_c13_grass,strain_pair,MSVB|MSVG
+EU628575_MSVA_c13_grass,strain_pair_bp,"MSVB|MSVG@200,1200"
+EU628575_MSVA_c13_grass,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+EU628574_MSVA_c13_grass,strain_pair,MSVB|MSVG
+EU628574_MSVA_c13_grass,strain_pair_bp,"MSVB|MSVG@200,1200"
+EU628574_MSVA_c13_grass,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+EU628573_MSVA_c13_NA,strain_pair,MSVA|MSVA
+EU628573_MSVA_c13_NA,strain_pair_bp,"MSVA|MSVA@0,1850"
+EU628573_MSVA_c13_NA,signature_exact,MSVA|MSVA@0-43 & 1857-1869
+EU628572_MSVA_c13_grass,strain_pair,MSVB|MSVG
+EU628572_MSVA_c13_grass,strain_pair_bp,"MSVB|MSVG@200,1200"
+EU628572_MSVA_c13_grass,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+EU628571_MSVA_c13_NA,strain_pair,MSVB|MSVG
+EU628571_MSVA_c13_NA,strain_pair_bp,"MSVB|MSVG@200,1200"
+EU628571_MSVA_c13_NA,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+EU628570_MSVA_c13_NA,strain_pair,MSVB|MSVG
+EU628570_MSVA_c13_NA,strain_pair_bp,"MSVB|MSVG@200,1200"
+EU628570_MSVA_c13_NA,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+EU628569_MSVA_c12_NA,strain_pair,MSVA|MSVC
+EU628569_MSVA_c12_NA,strain_pair_bp,"MSVA|MSVC@250,300"
+EU628569_MSVA_c12_NA,signature_exact,MSVA|MSVC@259-303 & 339-342
+EU628568_MSVA_c12_grass,strain_pair,MSVA|MSVK
+EU628568_MSVA_c12_grass,strain_pair_bp,"MSVA|MSVK@250,300"
+EU628568_MSVA_c12_grass,signature_exact,MSVA|MSVK@259-303 & 339-351
+EU628567_MSVA_c12_grass,strain_pair,MSVB|MSVG
+EU628567_MSVA_c12_grass,strain_pair_bp,"MSVB|MSVG@200,1200"
+EU628567_MSVA_c12_grass,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+EU628566_MSVA_c12_grass,strain_pair,MSVB|MSVG
+EU628566_MSVA_c12_grass,strain_pair_bp,"MSVB|MSVG@200,1250"
+EU628566_MSVA_c12_grass,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+EU628565_MSVA_c12_grass,strain_pair,MSVA|MSVK
+EU628565_MSVA_c12_grass,strain_pair_bp,"MSVA|MSVK@250,300"
+EU628565_MSVA_c12_grass,signature_exact,MSVA|MSVK@259-303 & 339-351
+EU628564_MSVA_c12_grass,strain_pair,MSVA|MSVK
+EU628564_MSVA_c12_grass,strain_pair_bp,"MSVA|MSVK@250,300"
+EU628564_MSVA_c12_grass,signature_exact,MSVA|MSVK@259-303 & 339-351
+Y00514_MSVA_c13_NA,strain_pair,MSVB|MSVG
+Y00514_MSVA_c13_NA,strain_pair_bp,"MSVB|MSVG@200,1200"
+Y00514_MSVA_c13_NA,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+X01089_MSVA_c12_NA,strain_pair,MSVB|MSVG
+X01089_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1250"
+X01089_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+X01633_MSVA_c12_NA,strain_pair,MSVB|MSVG
+X01633_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1200"
+X01633_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+MN428869_MSVA_c12_maize,strain_pair,MSVB|MSVG
+MN428869_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+MN428869_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+MN428866_MSVA_c12_maize,strain_pair,MSVB|MSVG
+MN428866_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+MN428866_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+MN428865_MSVA_c12_maize,strain_pair,MSVB|MSVG
+MN428865_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+MN428865_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+MN428864_MSVA_c12_maize,strain_pair,MSVA|MSVK
+MN428864_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+MN428864_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+MN428861_MSVA_c12_maize,strain_pair,MSVA|MSVK
+MN428861_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+MN428861_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+MN428860_MSVA_c12_maize,strain_pair,MSVB|MSVG
+MN428860_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+MN428860_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+MN428859_MSVA_c12_maize,strain_pair,MSVB|MSVG
+MN428859_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+MN428859_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+MN428858_MSVA_c12_maize,strain_pair,MSVA|MSVK
+MN428858_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+MN428858_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+MN428855_MSVA_c12_maize,strain_pair,MSVB|MSVG
+MN428855_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+MN428855_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+MN428852_MSVA_c12_maize,strain_pair,MSVA|MSVC
+MN428852_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+MN428852_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+MN428850_MSVA_c12_maize,strain_pair,MSVB|MSVG
+MN428850_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+MN428850_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+MN428849_MSVA_c12_maize,strain_pair,MSVB|MSVG
+MN428849_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+MN428849_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+MN428848_MSVA_c12_maize,strain_pair,MSVB|MSVG
+MN428848_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+MN428848_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+MN428841_MSVA_c12_maize,strain_pair,MSVA|MSVC
+MN428841_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+MN428841_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+MN428840_MSVA_c12_maize,strain_pair,MSVB|MSVG
+MN428840_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+MN428840_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY304992_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304992_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304992_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304991_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304991_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304991_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY304990_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304990_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304990_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY304989_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304989_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304989_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY304988_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304988_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304988_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304987_MSVA_c12_maize,strain_pair,MSVA|MSVG
+KY304987_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVG@1600,1800"
+KY304987_MSVA_c12_maize,signature_exact,MSVA|MSVG@1636-1646 & 1802-1842
+KY304986_MSVA_c12_maize,strain_pair,MSVA|MSVG
+KY304986_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVG@1600,1800"
+KY304986_MSVA_c12_maize,signature_exact,MSVA|MSVG@1636-1646 & 1802-1842
+KY304985_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304985_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304985_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY304984_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304984_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304984_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY304983_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304983_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304983_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+KY304982_MSVA_c12_maize,strain_pair,MSVA|MSVC
+KY304982_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+KY304982_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+KY304981_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304981_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304981_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY304980_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304980_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304980_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304979_MSVA_c12_maize,strain_pair,MSVA|MSVK
+KY304979_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+KY304979_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+KY304978_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304978_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304978_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY304977_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304977_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304977_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY304976_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304976_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304976_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304975_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304975_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304975_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY304974_MSVA_c12_grass,strain_pair,MSVB|MSVG
+KY304974_MSVA_c12_grass,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304974_MSVA_c12_grass,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY304973_MSVA_c12_grass,strain_pair,MSVB|MSVG
+KY304973_MSVA_c12_grass,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304973_MSVA_c12_grass,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY304972_MSVA_c12_maize,strain_pair,MSVA|MSVK
+KY304972_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+KY304972_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+KY304971_MSVA_c12_maize,strain_pair,MSVA|MSVK
+KY304971_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+KY304971_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+KY304970_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304970_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304970_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY304969_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304969_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304969_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY304968_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304968_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304968_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304967_MSVA_c12_grass,strain_pair,MSVA|MSVC
+KY304967_MSVA_c12_grass,strain_pair_bp,"MSVA|MSVC@250,300"
+KY304967_MSVA_c12_grass,signature_exact,MSVA|MSVC@259-303 & 339-342
+KY304966_MSVA_c12_maize,strain_pair,MSVA|MSVC
+KY304966_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+KY304966_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+KY304965_MSVA_c12_maize,strain_pair,MSVA|MSVK
+KY304965_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+KY304965_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+KY304964_MSVA_c12_maize,strain_pair,MSVA|MSVK
+KY304964_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+KY304964_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+KY304963_MSVA_c12_maize,strain_pair,MSVA|MSVC
+KY304963_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+KY304963_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+KY304962_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304962_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304962_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY304961_MSVA_c12_grass,strain_pair,MSVB|MSVG
+KY304961_MSVA_c12_grass,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304961_MSVA_c12_grass,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY304960_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304960_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304960_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304959_MSVA_c12_maize,strain_pair,MSVA|MSVK
+KY304959_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+KY304959_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+KY304958_MSVA_c12_maize,strain_pair,MSVA|MSVK
+KY304958_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+KY304958_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+KY304957_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304957_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304957_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304956_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304956_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304956_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304955_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304955_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304955_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304954_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304954_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304954_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304953_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304953_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304953_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304952_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304952_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304952_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304951_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304951_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304951_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304950_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304950_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304950_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304949_MSVA_c12_maize,strain_pair,MSVA|MSVC
+KY304949_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+KY304949_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+KY304948_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304948_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304948_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304947_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304947_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304947_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304946_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304946_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304946_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304945_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304945_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304945_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304944_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304944_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304944_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304943_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304943_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304943_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304942_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304942_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304942_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304941_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304941_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304941_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304940_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304940_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304940_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304939_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304939_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304939_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+KY304938_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304938_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304938_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304937_MSVA_c12_grass,strain_pair,MSVB|MSVG
+KY304937_MSVA_c12_grass,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304937_MSVA_c12_grass,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304936_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304936_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304936_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304935_MSVA_c12_grass,strain_pair,MSVA|MSVC
+KY304935_MSVA_c12_grass,strain_pair_bp,"MSVA|MSVC@250,300"
+KY304935_MSVA_c12_grass,signature_exact,MSVA|MSVC@259-303 & 339-342
+KY304934_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304934_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304934_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304933_MSVA_c12_maize,strain_pair,MSVA|MSVC
+KY304933_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+KY304933_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+KY304932_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304932_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304932_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304931_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304931_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304931_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304930_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304930_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304930_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304929_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304929_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304929_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304928_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304928_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304928_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304927_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304927_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304927_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304926_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304926_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304926_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304925_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304925_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304925_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY304924_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304924_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304924_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304923_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304923_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304923_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304922_MSVA_c12_maize,strain_pair,MSVA|MSVK
+KY304922_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+KY304922_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+KY304921_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304921_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304921_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304920_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304920_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304920_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304919_MSVA_c12_grass,strain_pair,MSVB|MSVG
+KY304919_MSVA_c12_grass,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304919_MSVA_c12_grass,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY304918_MSVA_c12_maize,strain_pair,MSVA|MSVC
+KY304918_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+KY304918_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+KY304917_MSVA_c12_maize,strain_pair,MSVA|MSVK
+KY304917_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+KY304917_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+KY304916_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304916_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304916_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+KY304915_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304915_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304915_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304914_MSVA_c12_maize,strain_pair,MSVA|MSVC
+KY304914_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+KY304914_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+KY304913_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304913_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304913_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY304912_MSVA_c12_grass,strain_pair,MSVB|MSVG
+KY304912_MSVA_c12_grass,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304912_MSVA_c12_grass,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY304911_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304911_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304911_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304910_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304910_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304910_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304909_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304909_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304909_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY304908_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304908_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304908_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY304907_MSVA_c12_grass,strain_pair,MSVB|MSVG
+KY304907_MSVA_c12_grass,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304907_MSVA_c12_grass,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304906_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304906_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304906_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY304905_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304905_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304905_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY304904_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304904_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304904_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY304903_MSVA_c12_maize,strain_pair,MSVA|MSVC
+KY304903_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+KY304903_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+KY304902_MSVA_c12_grass,strain_pair,MSVB|MSVG
+KY304902_MSVA_c12_grass,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304902_MSVA_c12_grass,signature_exact,MSVB|MSVG@226-229 & 1217-1290
+KY304901_MSVA_c12_maize,strain_pair,MSVA|MSVK
+KY304901_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+KY304901_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+KY304900_MSVA_c12_maize,strain_pair,MSVA|MSVC
+KY304900_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+KY304900_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+KY304899_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304899_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304899_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY304898_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304898_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304898_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304897_MSVA_c12_maize,strain_pair,MSVA|MSVC
+KY304897_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+KY304897_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+KY304896_MSVA_c12_maize,strain_pair,MSVA|MSVC
+KY304896_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+KY304896_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+KY304895_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304895_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304895_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY304894_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304894_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304894_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY304893_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304893_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304893_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304892_MSVA_c12_grass,strain_pair,MSVA|MSVK
+KY304892_MSVA_c12_grass,strain_pair_bp,"MSVA|MSVK@250,300"
+KY304892_MSVA_c12_grass,signature_exact,MSVA|MSVK@259-303 & 339-351
+KY304891_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304891_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304891_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY304890_MSVA_c12_grass,strain_pair,MSVB|MSVG
+KY304890_MSVA_c12_grass,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304890_MSVA_c12_grass,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY304889_MSVA_c12_maize,strain_pair,MSVA|MSVK
+KY304889_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+KY304889_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+KY304888_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304888_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304888_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304887_MSVA_c12_maize,strain_pair,MSVA|MSVC
+KY304887_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+KY304887_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+KY304886_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304886_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304886_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304885_MSVA_c12_maize,strain_pair,MSVA|MSVC
+KY304885_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+KY304885_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+KY304884_MSVA_c12_maize,strain_pair,MSVA|MSVK
+KY304884_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+KY304884_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+KY304883_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304883_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304883_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY304882_MSVA_c12_maize,strain_pair,MSVA|MSVC
+KY304882_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+KY304882_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+KY304881_MSVA_c12_grass,strain_pair,MSVB|MSVG
+KY304881_MSVA_c12_grass,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304881_MSVA_c12_grass,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304880_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304880_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304880_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304879_MSVA_c12_NA,strain_pair,MSVB|MSVG
+KY304879_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304879_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304878_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304878_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304878_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304877_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304877_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304877_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304876_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304876_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304876_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY304875_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304875_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304875_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY304874_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304874_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304874_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY304873_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304873_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304873_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304872_MSVA_c12_maize,strain_pair,MSVA|MSVK
+KY304872_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+KY304872_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+KY304871_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304871_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304871_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY304870_MSVA_c12_maize,strain_pair,MSVA|MSVC
+KY304870_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+KY304870_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+KY304869_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304869_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304869_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304868_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304868_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304868_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304867_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304867_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304867_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304866_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304866_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304866_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY304865_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304865_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304865_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304864_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304864_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304864_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY304863_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304863_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304863_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY304862_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304862_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304862_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY304861_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304861_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304861_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY304860_MSVA_c12_grass,strain_pair,MSVB|MSVG
+KY304860_MSVA_c12_grass,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304860_MSVA_c12_grass,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY304859_MSVA_c12_grass,strain_pair,MSVB|MSVG
+KY304859_MSVA_c12_grass,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304859_MSVA_c12_grass,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY304858_MSVA_c12_grass,strain_pair,MSVB|MSVG
+KY304858_MSVA_c12_grass,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304858_MSVA_c12_grass,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY304857_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304857_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304857_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304856_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304856_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304856_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304855_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304855_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304855_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304854_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304854_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304854_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304853_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304853_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304853_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY304852_MSVA_c12_maize,strain_pair,MSVA|MSVC
+KY304852_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+KY304852_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+KY304851_MSVA_c12_maize,strain_pair,MSVA|MSVC
+KY304851_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+KY304851_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+KY304850_MSVA_c12_grass,strain_pair,MSVB|MSVG
+KY304850_MSVA_c12_grass,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304850_MSVA_c12_grass,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY304849_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304849_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304849_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY304848_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304848_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304848_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY304847_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304847_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304847_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304846_MSVA_c12_grass,strain_pair,MSVA|MSVI
+KY304846_MSVA_c12_grass,strain_pair_bp,"MSVA|MSVI@1600,1700"
+KY304846_MSVA_c12_grass,signature_exact,MSVA|MSVI@1636-1646 & 1739-1747
+KY304845_MSVA_c12_maize,strain_pair,MSVA|MSVK
+KY304845_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+KY304845_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+KY304844_MSVA_c12_maize,strain_pair,MSVA|MSVK
+KY304844_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+KY304844_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+KY304843_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304843_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304843_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304842_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304842_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304842_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY304841_MSVA_c12_maize,strain_pair,MSVA|MSVK
+KY304841_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+KY304841_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+KY304840_MSVA_c12_grass,strain_pair,MSVB|MSVG
+KY304840_MSVA_c12_grass,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304840_MSVA_c12_grass,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+KY304839_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304839_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304839_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304838_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304838_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY304838_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY304837_MSVA_c12_maize,strain_pair,MSVA|MSVK
+KY304837_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVK@250,300"
+KY304837_MSVA_c12_maize,signature_exact,MSVA|MSVK@259-303 & 339-351
+KY304836_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304836_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304836_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY304835_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304835_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304835_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY304834_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304834_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304834_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY304833_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304833_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304833_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+KY304832_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304832_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304832_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY304831_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY304831_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY304831_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY290457_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY290457_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY290457_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY290456_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY290456_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY290456_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+KY290455_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY290455_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY290455_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+KY290454_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY290454_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY290454_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY311968_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY311968_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@150,1200"
+KY311968_MSVA_c12_maize,signature_exact,MSVB|MSVG@172-219 & 1150-1290
+KY311967_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY311967_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY311967_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY311966_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY311966_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY311966_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-220 & 1150-1290
+KY311965_MSVA_c12_maize,strain_pair,MSVA|MSVC
+KY311965_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+KY311965_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+KY311964_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY311964_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY311964_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY311963_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY311963_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY311963_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY311962_MSVA_c12_maize,strain_pair,MSVA|MSVC
+KY311962_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+KY311962_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+KY311961_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY311961_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY311961_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY311960_MSVA_c12_maize,strain_pair,MSVA|MSVC
+KY311960_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+KY311960_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+KY311959_MSVA_c12_maize,strain_pair,MSVA|MSVC
+KY311959_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+KY311959_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+KY311958_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY311958_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY311958_MSVA_c12_maize,signature_exact,MSVB|MSVG@205-219 & 1150-1290
+KY311957_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY311957_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY311957_MSVA_c12_maize,signature_exact,MSVB|MSVG@205-219 & 1150-1290
+KY311956_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY311956_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY311956_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY311955_MSVA_c12_maize,strain_pair,MSVA|MSVC
+KY311955_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+KY311955_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+KY311954_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY311954_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY311954_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY311953_MSVA_c12_maize,strain_pair,MSVA|MSVC
+KY311953_MSVA_c12_maize,strain_pair_bp,"MSVA|MSVC@250,300"
+KY311953_MSVA_c12_maize,signature_exact,MSVA|MSVC@259-303 & 339-342
+KY311952_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY311952_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY311952_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY311951_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY311951_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY311951_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY311950_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY311950_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY311950_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY311949_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY311949_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY311949_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY311948_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY311948_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY311948_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY311947_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY311947_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY311947_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY311946_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY311946_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY311946_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY311945_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY311945_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY311945_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY311944_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY311944_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY311944_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY311943_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY311943_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY311943_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY311942_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY311942_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY311942_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY311941_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY311941_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY311941_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY311940_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY311940_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY311940_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY311939_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY311939_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY311939_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY311938_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY311938_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY311938_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY311937_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY311937_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY311937_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY311936_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY311936_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY311936_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY311935_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY311935_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY311935_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY311934_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY311934_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY311934_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY311933_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY311933_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY311933_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY311932_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY311932_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY311932_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY311931_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY311931_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY311931_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY311930_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY311930_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY311930_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY311929_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY311929_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY311929_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY311928_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY311928_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY311928_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY311927_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY311927_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY311927_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY311926_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY311926_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY311926_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY311925_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY311925_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY311925_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY311924_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY311924_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY311924_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY311923_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY311923_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY311923_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY311922_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY311922_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY311922_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY311921_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY311921_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY311921_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY311920_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY311920_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY311920_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+KY311919_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY311919_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY311919_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY311918_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY311918_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY311918_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY311917_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY311917_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY311917_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY311916_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY311916_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY311916_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY311915_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY311915_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY311915_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY311914_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY311914_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY311914_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY311913_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY311913_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY311913_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+KY311912_MSVA_c12_maize,strain_pair,MSVB|MSVG
+KY311912_MSVA_c12_maize,strain_pair_bp,"MSVB|MSVG@200,1250"
+KY311912_MSVA_c12_maize,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+KY311911_MSVA_c13_maize,strain_pair,MSVB|MSVG
+KY311911_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+KY311911_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+KM230030_MSVB_c15_grass,strain_pair,MSVA|MSVF
+KM230030_MSVB_c15_grass,strain_pair_bp,"MSVA|MSVF@50,1350"
+KM230030_MSVB_c15_grass,signature_exact,MSVA|MSVF@74-77 & 1372-1373
+KM230029_MSVB_c14_grass,strain_pair,MSVB|MSVF
+KM230029_MSVB_c14_grass,strain_pair_bp,"MSVB|MSVF@50,1200"
+KM230029_MSVB_c14_grass,signature_exact,MSVB|MSVF@77-77 & 1184-1227
+KM230028_MSVB_c14_grass,strain_pair,MSVA|MSVF
+KM230028_MSVB_c14_grass,strain_pair_bp,"MSVA|MSVF@200,1250"
+KM230028_MSVB_c14_grass,signature_exact,MSVA|MSVF@199-219 & 1217-1290
+KM230027_MSVB_c14_grass,strain_pair,MSVB|MSVF
+KM230027_MSVB_c14_grass,strain_pair_bp,"MSVB|MSVF@50,1200"
+KM230027_MSVB_c14_grass,signature_exact,MSVB|MSVF@77-77 & 1184-1227
+KM230026_MSVB_c14_grass,strain_pair,MSVB|MSVF
+KM230026_MSVB_c14_grass,strain_pair_bp,"MSVB|MSVF@50,1200"
+KM230026_MSVB_c14_grass,signature_exact,MSVB|MSVF@77-77 & 1184-1227
+KM230025_MSVB_c14_grass,strain_pair,MSVB|MSVF
+KM230025_MSVB_c14_grass,strain_pair_bp,"MSVB|MSVF@450,2600"
+KM230025_MSVB_c14_grass,signature_exact,MSVB|MSVF@450-459 & 2603-2647
+KM230024_MSVB_c14_grass,strain_pair,MSVB|MSVF
+KM230024_MSVB_c14_grass,strain_pair_bp,"MSVB|MSVF@450,2600"
+KM230024_MSVB_c14_grass,signature_exact,MSVB|MSVF@450-459 & 2603-2647
+KM230023_MSVB_c14_grass,strain_pair,MSVA|MSVF
+KM230023_MSVB_c14_grass,strain_pair_bp,"MSVA|MSVF@200,1200"
+KM230023_MSVB_c14_grass,signature_exact,MSVA|MSVF@199-219 & 1184-1216
+KM230022_MSVB_c14_grass,strain_pair,MSVA|MSVF
+KM230022_MSVB_c14_grass,strain_pair_bp,"MSVA|MSVF@200,1250"
+KM230022_MSVB_c14_grass,signature_exact,MSVA|MSVF@199-219 & 1217-1290
+KM230021_MSVB_c14_grass,strain_pair,MSVB|MSVF
+KM230021_MSVB_c14_grass,strain_pair_bp,"MSVB|MSVF@50,1200"
+KM230021_MSVB_c14_grass,signature_exact,MSVB|MSVF@77-77 & 1184-1227
+KM230020_MSVB_c16_grass,strain_pair,MSVA|MSVF
+KM230020_MSVB_c16_grass,strain_pair_bp,"MSVA|MSVF@300,1400"
+KM230020_MSVB_c16_grass,signature_exact,MSVA|MSVF@339-351 & 1397-1403
+KM230019_MSVB_c14_grass,strain_pair,MSVB|MSVF
+KM230019_MSVB_c14_grass,strain_pair_bp,"MSVB|MSVF@50,1200"
+KM230019_MSVB_c14_grass,signature_exact,MSVB|MSVF@77-77 & 1184-1227
+KM230018_MSVB_c14_grass,strain_pair,MSVB|MSVF
+KM230018_MSVB_c14_grass,strain_pair_bp,"MSVB|MSVF@50,1200"
+KM230018_MSVB_c14_grass,signature_exact,MSVB|MSVF@77-77 & 1184-1227
+KM230017_MSVB_c16_grass,strain_pair,MSVA|MSVF
+KM230017_MSVB_c16_grass,strain_pair_bp,"MSVA|MSVF@200,1300"
+KM230017_MSVB_c16_grass,signature_exact,MSVA|MSVF@199-219 & 1313-1331
+KM230016_MSVB_c16_grass,strain_pair,MSVA|MSVF
+KM230016_MSVB_c16_grass,strain_pair_bp,"MSVA|MSVF@200,1300"
+KM230016_MSVB_c16_grass,signature_exact,MSVA|MSVF@199-219 & 1313-1331
+KM230015_MSVB_c16_grass,strain_pair,MSVA|MSVF
+KM230015_MSVB_c16_grass,strain_pair_bp,"MSVA|MSVF@200,1300"
+KM230015_MSVB_c16_grass,signature_exact,MSVA|MSVF@199-219 & 1313-1331
+KM230014_MSVB_c16_grass,strain_pair,MSVA|MSVF
+KM230014_MSVB_c16_grass,strain_pair_bp,"MSVA|MSVF@200,1300"
+KM230014_MSVB_c16_grass,signature_exact,MSVA|MSVF@199-219 & 1313-1331
+KM230013_MSVB_c16_grass,strain_pair,MSVA|MSVF
+KM230013_MSVB_c16_grass,strain_pair_bp,"MSVA|MSVF@1300,2700"
+KM230013_MSVB_c16_grass,signature_exact,MSVA|MSVF@1313-1331 & 2708-2714
+KM230012_unassigned_c8_grass,strain_pair,MSVC|unassigned
+KM230012_unassigned_c8_grass,strain_pair_bp,"MSVC|unassigned@200,1450"
+KM230012_unassigned_c8_grass,signature_exact,MSVC|unassigned@202-204 & 1472-1474
+KM230011_unassigned_c8_maize,strain_pair,MSVC|unassigned
+KM230011_unassigned_c8_maize,strain_pair_bp,"MSVC|unassigned@200,1450"
+KM230011_unassigned_c8_maize,signature_exact,MSVC|unassigned@202-204 & 1472-1474
+KM230010_unassigned_c8_maize,strain_pair,MSVC|unassigned
+KM230010_unassigned_c8_maize,strain_pair_bp,"MSVC|unassigned@200,1450"
+KM230010_unassigned_c8_maize,signature_exact,MSVC|unassigned@202-204 & 1472-1474
+KM230009_unassigned_c8_maize,strain_pair,MSVC|unassigned
+KM230009_unassigned_c8_maize,strain_pair_bp,"MSVC|unassigned@200,1450"
+KM230009_unassigned_c8_maize,signature_exact,MSVC|unassigned@202-204 & 1472-1474
+KM230008_unassigned_c8_maize,strain_pair,MSVC|unassigned
+KM230008_unassigned_c8_maize,strain_pair_bp,"MSVC|unassigned@200,1450"
+KM230008_unassigned_c8_maize,signature_exact,MSVC|unassigned@202-204 & 1472-1474
+KM230007_unassigned_c8_maize,strain_pair,MSVC|unassigned
+KM230007_unassigned_c8_maize,strain_pair_bp,"MSVC|unassigned@200,1450"
+KM230007_unassigned_c8_maize,signature_exact,MSVC|unassigned@202-204 & 1472-1474
+KM230006_unassigned_c8_grass,strain_pair,MSVC|unassigned
+KM230006_unassigned_c8_grass,strain_pair_bp,"MSVC|unassigned@200,1450"
+KM230006_unassigned_c8_grass,signature_exact,MSVC|unassigned@202-204 & 1472-1474
+KM230005_unassigned_c8_maize,strain_pair,MSVC|unassigned
+KM230005_unassigned_c8_maize,strain_pair_bp,"MSVC|unassigned@200,1450"
+KM230005_unassigned_c8_maize,signature_exact,MSVC|unassigned@202-204 & 1472-1474
+KM230004_unassigned_c8_maize,strain_pair,MSVC|unassigned
+KM230004_unassigned_c8_maize,strain_pair_bp,"MSVC|unassigned@200,1450"
+KM230004_unassigned_c8_maize,signature_exact,MSVC|unassigned@202-204 & 1472-1474
+KM230003_unassigned_c8_grass,strain_pair,MSVC|unassigned
+KM230003_unassigned_c8_grass,strain_pair_bp,"MSVC|unassigned@200,1450"
+KM230003_unassigned_c8_grass,signature_exact,MSVC|unassigned@202-204 & 1472-1474
+KM230002_unassigned_c8_grass,strain_pair,MSVC|unassigned
+KM230002_unassigned_c8_grass,strain_pair_bp,"MSVC|unassigned@200,1450"
+KM230002_unassigned_c8_grass,signature_exact,MSVC|unassigned@202-204 & 1472-1474
+KM230001_unassigned_c8_grass,strain_pair,MSVC|unassigned
+KM230001_unassigned_c8_grass,strain_pair_bp,"MSVC|unassigned@200,1450"
+KM230001_unassigned_c8_grass,signature_exact,MSVC|unassigned@202-204 & 1472-1474
+KM230000_unassigned_c8_grass,strain_pair,MSVC|unassigned
+KM230000_unassigned_c8_grass,strain_pair_bp,"MSVC|unassigned@200,1450"
+KM230000_unassigned_c8_grass,signature_exact,MSVC|unassigned@202-204 & 1472-1474
+KM229999_unassigned_c8_maize,strain_pair,MSVC|unassigned
+KM229999_unassigned_c8_maize,strain_pair_bp,"MSVC|unassigned@200,1450"
+KM229999_unassigned_c8_maize,signature_exact,MSVC|unassigned@202-204 & 1472-1474
+KM229998_unassigned_c8_grass,strain_pair,MSVC|unassigned
+KM229998_unassigned_c8_grass,strain_pair_bp,"MSVC|unassigned@200,1450"
+KM229998_unassigned_c8_grass,signature_exact,MSVC|unassigned@202-204 & 1472-1474
+KM229997_unassigned_c8_maize,strain_pair,MSVC|unassigned
+KM229997_unassigned_c8_maize,strain_pair_bp,"MSVC|unassigned@200,1450"
+KM229997_unassigned_c8_maize,signature_exact,MSVC|unassigned@202-204 & 1472-1474
+KM229996_unassigned_c8_maize,strain_pair,MSVC|unassigned
+KM229996_unassigned_c8_maize,strain_pair_bp,"MSVC|unassigned@200,1450"
+KM229996_unassigned_c8_maize,signature_exact,MSVC|unassigned@202-204 & 1472-1474
+KM229995_unassigned_c8_maize,strain_pair,MSVC|unassigned
+KM229995_unassigned_c8_maize,strain_pair_bp,"MSVC|unassigned@200,1450"
+KM229995_unassigned_c8_maize,signature_exact,MSVC|unassigned@202-204 & 1472-1474
+KM229994_unassigned_c8_grass,strain_pair,MSVC|unassigned
+KM229994_unassigned_c8_grass,strain_pair_bp,"MSVC|unassigned@200,1450"
+KM229994_unassigned_c8_grass,signature_exact,MSVC|unassigned@202-204 & 1472-1474
+KM229993_unassigned_c8_grass,strain_pair,MSVC|unassigned
+KM229993_unassigned_c8_grass,strain_pair_bp,"MSVC|unassigned@200,1450"
+KM229993_unassigned_c8_grass,signature_exact,MSVC|unassigned@202-204 & 1472-1474
+KM229992_unassigned_c8_grass,strain_pair,MSVC|unassigned
+KM229992_unassigned_c8_grass,strain_pair_bp,"MSVC|unassigned@200,1450"
+KM229992_unassigned_c8_grass,signature_exact,MSVC|unassigned@202-204 & 1472-1474
+KM229991_unassigned_c8_grass,strain_pair,MSVC|unassigned
+KM229991_unassigned_c8_grass,strain_pair_bp,"MSVC|unassigned@200,1450"
+KM229991_unassigned_c8_grass,signature_exact,MSVC|unassigned@202-204 & 1472-1474
+KM229990_unassigned_c8_maize,strain_pair,MSVC|unassigned
+KM229990_unassigned_c8_maize,strain_pair_bp,"MSVC|unassigned@200,1450"
+KM229990_unassigned_c8_maize,signature_exact,MSVC|unassigned@202-204 & 1472-1474
+KM229989_unassigned_c8_grass,strain_pair,MSVC|unassigned
+KM229989_unassigned_c8_grass,strain_pair_bp,"MSVC|unassigned@200,1450"
+KM229989_unassigned_c8_grass,signature_exact,MSVC|unassigned@202-204 & 1472-1474
+KM229988_unassigned_c8_grass,strain_pair,MSVC|unassigned
+KM229988_unassigned_c8_grass,strain_pair_bp,"MSVC|unassigned@200,1450"
+KM229988_unassigned_c8_grass,signature_exact,MSVC|unassigned@202-204 & 1472-1474
+KM229987_unassigned_c8_grass,strain_pair,MSVC|unassigned
+KM229987_unassigned_c8_grass,strain_pair_bp,"MSVC|unassigned@200,1450"
+KM229987_unassigned_c8_grass,signature_exact,MSVC|unassigned@202-204 & 1472-1474
+KM229986_unassigned_c8_grass,strain_pair,MSVC|unassigned
+KM229986_unassigned_c8_grass,strain_pair_bp,"MSVC|unassigned@200,1450"
+KM229986_unassigned_c8_grass,signature_exact,MSVC|unassigned@202-204 & 1472-1474
+KM229985_unassigned_c8_grass,strain_pair,MSVC|unassigned
+KM229985_unassigned_c8_grass,strain_pair_bp,"MSVC|unassigned@200,1450"
+KM229985_unassigned_c8_grass,signature_exact,MSVC|unassigned@202-204 & 1472-1474
+KM229984_unassigned_c8_grass,strain_pair,MSVC|unassigned
+KM229984_unassigned_c8_grass,strain_pair_bp,"MSVC|unassigned@200,1450"
+KM229984_unassigned_c8_grass,signature_exact,MSVC|unassigned@202-204 & 1472-1474
+KM229983_unassigned_c8_grass,strain_pair,MSVC|unassigned
+KM229983_unassigned_c8_grass,strain_pair_bp,"MSVC|unassigned@200,1450"
+KM229983_unassigned_c8_grass,signature_exact,MSVC|unassigned@202-204 & 1472-1474
+KM229982_unassigned_c7_grass,strain_pair,MSVB|unassigned
+KM229982_unassigned_c7_grass,strain_pair_bp,"MSVB|unassigned@0,2600"
+KM229982_unassigned_c7_grass,signature_exact,MSVB|unassigned@17-21 & 2609-2609
+KM229981_unassigned_c7_grass,strain_pair,MSVB|unassigned
+KM229981_unassigned_c7_grass,strain_pair_bp,"MSVB|unassigned@0,2600"
+KM229981_unassigned_c7_grass,signature_exact,MSVB|unassigned@17-21 & 2609-2609
+KM229980_unassigned_c7_grass,strain_pair,MSVB|unassigned
+KM229980_unassigned_c7_grass,strain_pair_bp,"MSVB|unassigned@0,2600"
+KM229980_unassigned_c7_grass,signature_exact,MSVB|unassigned@17-21 & 2609-2609
+KM229979_unassigned_c7_grass,strain_pair,MSVB|unassigned
+KM229979_unassigned_c7_grass,strain_pair_bp,"MSVB|unassigned@0,2600"
+KM229979_unassigned_c7_grass,signature_exact,MSVB|unassigned@17-21 & 2609-2609
+KM229978_unassigned_c8_grass,strain_pair,MSVC|unassigned
+KM229978_unassigned_c8_grass,strain_pair_bp,"MSVC|unassigned@200,1450"
+KM229978_unassigned_c8_grass,signature_exact,MSVC|unassigned@202-204 & 1472-1474
+KM229977_MSVE_c4_grass,strain_pair,MSVF|unassigned
+KM229977_MSVE_c4_grass,strain_pair_bp,"MSVF|unassigned@150,1400"
+KM229977_MSVE_c4_grass,signature_exact,MSVF|unassigned@171-185 & 1413-1413
+KM229976_MSVE_c4_grass,strain_pair,MSVF|unassigned
+KM229976_MSVE_c4_grass,strain_pair_bp,"MSVF|unassigned@150,1400"
+KM229976_MSVE_c4_grass,signature_exact,MSVF|unassigned@171-185 & 1413-1413
+KM229975_MSVE_c4_grass,strain_pair,MSVF|unassigned
+KM229975_MSVE_c4_grass,strain_pair_bp,"MSVF|unassigned@150,1400"
+KM229975_MSVE_c4_grass,signature_exact,MSVF|unassigned@171-185 & 1413-1413
+KM229974_MSVF_c10_grass,strain_pair,MSVB|MSVG
+KM229974_MSVF_c10_grass,strain_pair_bp,"MSVB|MSVG@1200,2000"
+KM229974_MSVF_c10_grass,signature_exact,MSVB|MSVG@1169-1290 & 2016-2044
+KM229973_MSVF_c10_grass,strain_pair,MSVB|MSVG
+KM229973_MSVF_c10_grass,strain_pair_bp,"MSVB|MSVG@1150,2000"
+KM229973_MSVF_c10_grass,signature_exact,MSVB|MSVG@1169-1204 & 2016-2044
+KM229972_MSVF_c10_grass,strain_pair,MSVB|MSVF
+KM229972_MSVF_c10_grass,strain_pair_bp,"MSVB|MSVF@1200,1400"
+KM229972_MSVF_c10_grass,signature_exact,MSVB|MSVF@1217-1227 & 1441-1456
+KM229971_MSVF_c10_grass,strain_pair,MSVB|MSVF
+KM229971_MSVF_c10_grass,strain_pair_bp,"MSVB|MSVF@1200,1400"
+KM229971_MSVF_c10_grass,signature_exact,MSVB|MSVF@1217-1227 & 1441-1456
+KM229970_MSVF_c10_grass,strain_pair,MSVB|MSVF
+KM229970_MSVF_c10_grass,strain_pair_bp,"MSVB|MSVF@1250,1400"
+KM229970_MSVF_c10_grass,signature_exact,MSVB|MSVF@1228-1290 & 1441-1456
+KM229969_MSVF_c10_grass,strain_pair,MSVB|MSVF
+KM229969_MSVF_c10_grass,strain_pair_bp,"MSVB|MSVF@1200,2150"
+KM229969_MSVF_c10_grass,signature_exact,MSVB|MSVF@1217-1227 & 2194-2202
+KM229968_MSVF_c10_grass,strain_pair,MSVB|MSVF
+KM229968_MSVF_c10_grass,strain_pair_bp,"MSVB|MSVF@1150,2150"
+KM229968_MSVF_c10_grass,signature_exact,MSVB|MSVF@1178-1216 & 2194-2202
+KM229967_MSVF_c10_grass,strain_pair,MSVB|MSVF
+KM229967_MSVF_c10_grass,strain_pair_bp,"MSVB|MSVF@1200,2150"
+KM229967_MSVF_c10_grass,signature_exact,MSVB|MSVF@1217-1227 & 2194-2202
+KM229966_MSVF_c10_grass,strain_pair,MSVB|MSVF
+KM229966_MSVF_c10_grass,strain_pair_bp,"MSVB|MSVF@1200,2150"
+KM229966_MSVF_c10_grass,signature_exact,MSVB|MSVF@1217-1227 & 2194-2202
+KM229965_MSVF_c10_grass,strain_pair,MSVB|MSVF
+KM229965_MSVF_c10_grass,strain_pair_bp,"MSVB|MSVF@1200,2150"
+KM229965_MSVF_c10_grass,signature_exact,MSVB|MSVF@1217-1227 & 2194-2202
+KM229964_MSVF_c10_grass,strain_pair,MSVB|MSVF
+KM229964_MSVF_c10_grass,strain_pair_bp,"MSVB|MSVF@1200,2150"
+KM229964_MSVF_c10_grass,signature_exact,MSVB|MSVF@1217-1227 & 2194-2197
+KM229963_MSVF_c10_grass,strain_pair,MSVB|MSVF
+KM229963_MSVF_c10_grass,strain_pair_bp,"MSVB|MSVF@1200,2150"
+KM229963_MSVF_c10_grass,signature_exact,MSVB|MSVF@1217-1227 & 2194-2197
+KM229962_MSVF_c10_grass,strain_pair,MSVB|MSVF
+KM229962_MSVF_c10_grass,strain_pair_bp,"MSVB|MSVF@1150,2150"
+KM229962_MSVF_c10_grass,signature_exact,MSVB|MSVF@1178-1216 & 2194-2202
+KM229961_MSVF_c10_grass,strain_pair,MSVB|MSVF
+KM229961_MSVF_c10_grass,strain_pair_bp,"MSVB|MSVF@1200,2150"
+KM229961_MSVF_c10_grass,signature_exact,MSVB|MSVF@1217-1227 & 2194-2197
+KM229960_MSVF_c10_grass,strain_pair,MSVB|MSVF
+KM229960_MSVF_c10_grass,strain_pair_bp,"MSVB|MSVF@1200,2150"
+KM229960_MSVF_c10_grass,signature_exact,MSVB|MSVF@1217-1227 & 2194-2202
+KM229959_MSVF_c10_grass,strain_pair,MSVB|MSVF
+KM229959_MSVF_c10_grass,strain_pair_bp,"MSVB|MSVF@1200,2150"
+KM229959_MSVF_c10_grass,signature_exact,MSVB|MSVF@1217-1227 & 2194-2202
+KM229958_MSVF_c10_grass,strain_pair,MSVB|MSVF
+KM229958_MSVF_c10_grass,strain_pair_bp,"MSVB|MSVF@1200,2150"
+KM229958_MSVF_c10_grass,signature_exact,MSVB|MSVF@1217-1227 & 2194-2202
+KM229957_MSVF_c10_grass,strain_pair,MSVB|MSVF
+KM229957_MSVF_c10_grass,strain_pair_bp,"MSVB|MSVF@1200,2750"
+KM229957_MSVF_c10_grass,signature_exact,MSVB|MSVF@1217-1227 & 2778-2778
+KM229956_MSVF_c10_grass,strain_pair,MSVB|MSVF
+KM229956_MSVF_c10_grass,strain_pair_bp,"MSVB|MSVF@1200,2150"
+KM229956_MSVF_c10_grass,signature_exact,MSVB|MSVF@1217-1227 & 2194-2197
+KM229955_MSVF_c10_grass,strain_pair,MSVB|MSVF
+KM229955_MSVF_c10_grass,strain_pair_bp,"MSVB|MSVF@1200,2150"
+KM229955_MSVF_c10_grass,signature_exact,MSVB|MSVF@1217-1227 & 2194-2197
+KM229954_MSVF_c10_grass,strain_pair,MSVB|MSVF
+KM229954_MSVF_c10_grass,strain_pair_bp,"MSVB|MSVF@1200,2150"
+KM229954_MSVF_c10_grass,signature_exact,MSVB|MSVF@1217-1227 & 2194-2197
+KM229953_MSVF_c10_grass,strain_pair,MSVB|MSVF
+KM229953_MSVF_c10_grass,strain_pair_bp,"MSVB|MSVF@1200,2150"
+KM229953_MSVF_c10_grass,signature_exact,MSVB|MSVF@1217-1227 & 2194-2197
+KM229952_MSVF_c10_grass,strain_pair,MSVB|MSVF
+KM229952_MSVF_c10_grass,strain_pair_bp,"MSVB|MSVF@1200,2150"
+KM229952_MSVF_c10_grass,signature_exact,MSVB|MSVF@1217-1227 & 2194-2197
+KM229951_MSVF_c10_grass,strain_pair,MSVB|MSVF
+KM229951_MSVF_c10_grass,strain_pair_bp,"MSVB|MSVF@1200,2150"
+KM229951_MSVF_c10_grass,signature_exact,MSVB|MSVF@1217-1227 & 2194-2197
+KM229950_MSVF_c10_grass,strain_pair,MSVB|MSVF
+KM229950_MSVF_c10_grass,strain_pair_bp,"MSVB|MSVF@1200,2150"
+KM229950_MSVF_c10_grass,signature_exact,MSVB|MSVF@1217-1227 & 2194-2202
+KM229949_MSVF_c10_grass,strain_pair,MSVB|MSVF
+KM229949_MSVF_c10_grass,strain_pair_bp,"MSVB|MSVF@1200,2150"
+KM229949_MSVF_c10_grass,signature_exact,MSVB|MSVF@1217-1227 & 2194-2197
+KM229948_MSVF_c10_grass,strain_pair,MSVB|MSVF
+KM229948_MSVF_c10_grass,strain_pair_bp,"MSVB|MSVF@1200,2150"
+KM229948_MSVF_c10_grass,signature_exact,MSVB|MSVF@1217-1227 & 2194-2197
+KM229947_MSVF_c10_grass,strain_pair,MSVB|MSVF
+KM229947_MSVF_c10_grass,strain_pair_bp,"MSVB|MSVF@1200,2150"
+KM229947_MSVF_c10_grass,signature_exact,MSVB|MSVF@1217-1227 & 2194-2197
+KM229946_MSVF_c10_grass,strain_pair,MSVB|MSVF
+KM229946_MSVF_c10_grass,strain_pair_bp,"MSVB|MSVF@1200,2150"
+KM229946_MSVF_c10_grass,signature_exact,MSVB|MSVF@1217-1227 & 2194-2202
+KM229945_MSVF_c10_grass,strain_pair,MSVB|MSVF
+KM229945_MSVF_c10_grass,strain_pair_bp,"MSVB|MSVF@1200,2150"
+KM229945_MSVF_c10_grass,signature_exact,MSVB|MSVF@1217-1227 & 2194-2197
+KM229944_MSVF_c10_grass,strain_pair,MSVB|MSVF
+KM229944_MSVF_c10_grass,strain_pair_bp,"MSVB|MSVF@1200,1400"
+KM229944_MSVF_c10_grass,signature_exact,MSVB|MSVF@1217-1227 & 1441-1456
+KM229943_MSVG_c9_grass,strain_pair,MSVA|MSVF
+KM229943_MSVG_c9_grass,strain_pair_bp,"MSVA|MSVF@1100,2050"
+KM229943_MSVG_c9_grass,signature_exact,MSVA|MSVF@1127-1129 & 2024-2085
+KM229942_MSVJ_c2_grass,strain_pair,MSVE|MSVK
+KM229942_MSVJ_c2_grass,strain_pair_bp,"MSVE|MSVK@2050,2700"
+KM229942_MSVJ_c2_grass,signature_exact,MSVE|MSVK@2052-2053 & 2735-2735
+KM229941_MSVK_c6_grass,strain_pair,MSVF|unassigned
+KM229941_MSVK_c6_grass,strain_pair_bp,"MSVF|unassigned@0,2350"
+KM229941_MSVK_c6_grass,signature_exact,MSVF|unassigned@17-21 & 2375-2381
+KM229940_MSVK_c6_grass,strain_pair,MSVF|unassigned
+KM229940_MSVK_c6_grass,strain_pair_bp,"MSVF|unassigned@0,2350"
+KM229940_MSVK_c6_grass,signature_exact,MSVF|unassigned@17-21 & 2375-2381
+KM229939_unassigned_c17_grass,strain_pair,MSVA|MSVF
+KM229939_unassigned_c17_grass,strain_pair_bp,"MSVA|MSVF@200,1250"
+KM229939_unassigned_c17_grass,signature_exact,MSVA|MSVF@199-219 & 1228-1291
+KM229938_MSVC_c5_grass,strain_pair,MSVK|unassigned
+KM229938_MSVC_c5_grass,strain_pair_bp,"MSVK|unassigned@150,1800"
+KM229938_MSVC_c5_grass,signature_exact,MSVK|unassigned@190-204 & 1787-1819
+KM229937_MSVC_c5_grass,strain_pair,MSVK|unassigned
+KM229937_MSVC_c5_grass,strain_pair_bp,"MSVK|unassigned@150,1800"
+KM229937_MSVC_c5_grass,signature_exact,MSVK|unassigned@190-204 & 1787-1819
+KM229936_MSVC_c5_grass,strain_pair,MSVK|unassigned
+KM229936_MSVC_c5_grass,strain_pair_bp,"MSVK|unassigned@100,1800"
+KM229936_MSVC_c5_grass,signature_exact,MSVK|unassigned@137-155 & 1787-1819
+EU152255_MSVA_c13_NA,strain_pair,MSVB|MSVG
+EU152255_MSVA_c13_NA,strain_pair_bp,"MSVB|MSVG@200,1200"
+EU152255_MSVA_c13_NA,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+EU152254_MSVA_c13_NA,strain_pair,MSVB|MSVG
+EU152254_MSVA_c13_NA,strain_pair_bp,"MSVB|MSVG@200,1200"
+EU152254_MSVA_c13_NA,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+EU152261_MSVB_c16_NA,strain_pair,MSVA|MSVB
+EU152261_MSVB_c16_NA,strain_pair_bp,"MSVA|MSVB@1200,1400"
+EU152261_MSVB_c16_NA,signature_exact,MSVA|MSVB@1217-1241 & 1404-1414
+EU152260_MSVB_c16_NA,strain_pair,MSVA|MSVF
+EU152260_MSVB_c16_NA,strain_pair_bp,"MSVA|MSVF@300,1400"
+EU152260_MSVB_c16_NA,signature_exact,MSVA|MSVF@339-351 & 1413-1414
+EU152259_MSVA_c13_NA,strain_pair,MSVB|MSVG
+EU152259_MSVA_c13_NA,strain_pair_bp,"MSVB|MSVG@200,1200"
+EU152259_MSVA_c13_NA,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+EU152258_MSVA_c13_NA,strain_pair,MSVB|MSVG
+EU152258_MSVA_c13_NA,strain_pair_bp,"MSVB|MSVG@200,1200"
+EU152258_MSVA_c13_NA,signature_exact,MSVB|MSVG@192-219 & 1169-1290
+EU152257_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EU152257_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1200"
+EU152257_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+EU152256_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EU152256_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1200"
+EU152256_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+EF547124_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547124_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1200"
+EF547124_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+EF547123_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547123_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1250"
+EF547123_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+EF547122_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547122_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1200"
+EF547122_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+EF547121_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547121_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1200"
+EF547121_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+EF547120_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547120_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1250"
+EF547120_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1217-1290
+EF547119_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547119_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1250"
+EF547119_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+EF547118_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547118_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1200"
+EF547118_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+EF547117_MSVA_c12_NA,strain_pair,MSVA|MSVC
+EF547117_MSVA_c12_NA,strain_pair_bp,"MSVA|MSVC@250,300"
+EF547117_MSVA_c12_NA,signature_exact,MSVA|MSVC@259-303 & 339-342
+EF547116_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547116_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1250"
+EF547116_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+EF547115_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547115_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1250"
+EF547115_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+EF547114_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547114_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1200"
+EF547114_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+EF547113_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547113_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1250"
+EF547113_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+EF547112_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547112_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1200"
+EF547112_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+EF547111_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547111_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1200"
+EF547111_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+EF547110_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547110_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1200"
+EF547110_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+EF547109_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547109_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1250"
+EF547109_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+EF547108_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547108_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1250"
+EF547108_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+EF547107_MSVA_c12_NA,strain_pair,MSVA|MSVK
+EF547107_MSVA_c12_NA,strain_pair_bp,"MSVA|MSVK@250,300"
+EF547107_MSVA_c12_NA,signature_exact,MSVA|MSVK@259-303 & 339-351
+EF547106_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547106_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1250"
+EF547106_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+EF547105_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547105_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1250"
+EF547105_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+EF547104_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547104_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1250"
+EF547104_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+EF547103_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547103_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1200"
+EF547103_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+EF547102_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547102_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1200"
+EF547102_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+EF547101_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547101_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1200"
+EF547101_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1205-1244
+EF547100_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547100_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1250"
+EF547100_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+EF547099_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547099_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1200"
+EF547099_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+EF547098_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547098_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1200"
+EF547098_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+EF547097_MSVA_c12_NA,strain_pair,MSVA|MSVK
+EF547097_MSVA_c12_NA,strain_pair_bp,"MSVA|MSVK@250,300"
+EF547097_MSVA_c12_NA,signature_exact,MSVA|MSVK@259-303 & 339-351
+EF547096_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547096_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1250"
+EF547096_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+EF547095_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547095_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1250"
+EF547095_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+EF547094_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547094_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1250"
+EF547094_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+EF547093_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547093_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1250"
+EF547093_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+EF547092_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547092_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1250"
+EF547092_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+EF547091_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547091_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1200"
+EF547091_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+EF547090_MSVA_c12_NA,strain_pair,MSVA|MSVE
+EF547090_MSVA_c12_NA,strain_pair_bp,"MSVA|MSVE@250,300"
+EF547090_MSVA_c12_NA,signature_exact,MSVA|MSVE@259-303 & 339-342
+EF547089_MSVA_c12_NA,strain_pair,MSVA|MSVE
+EF547089_MSVA_c12_NA,strain_pair_bp,"MSVA|MSVE@250,300"
+EF547089_MSVA_c12_NA,signature_exact,MSVA|MSVE@259-303 & 339-342
+EF547088_MSVA_c12_NA,strain_pair,MSVA|MSVC
+EF547088_MSVA_c12_NA,strain_pair_bp,"MSVA|MSVC@250,300"
+EF547088_MSVA_c12_NA,signature_exact,MSVA|MSVC@259-303 & 339-342
+EF547087_MSVA_c12_NA,strain_pair,MSVA|MSVK
+EF547087_MSVA_c12_NA,strain_pair_bp,"MSVA|MSVK@250,300"
+EF547087_MSVA_c12_NA,signature_exact,MSVA|MSVK@259-303 & 339-351
+EF547086_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547086_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1200"
+EF547086_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+EF547085_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547085_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1200"
+EF547085_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+EF547084_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547084_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1200"
+EF547084_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+EF547083_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547083_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1200"
+EF547083_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+EF547081_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547081_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1200"
+EF547081_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+EF547082_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547082_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1200"
+EF547082_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+EF547080_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547080_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1250"
+EF547080_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+EF547079_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547079_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1250"
+EF547079_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+EF547078_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547078_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1250"
+EF547078_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+EF547077_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547077_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1250"
+EF547077_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+EF547076_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547076_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1250"
+EF547076_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+EF547075_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547075_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1200"
+EF547075_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+EF547074_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547074_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1200"
+EF547074_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+EF547073_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547073_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1200"
+EF547073_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+EF547072_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547072_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1250"
+EF547072_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+EF547071_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547071_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1250"
+EF547071_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+EF547070_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547070_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1200"
+EF547070_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+EF547069_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547069_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1200"
+EF547069_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+EF547068_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547068_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1200"
+EF547068_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+EF547067_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547067_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1250"
+EF547067_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+EF547066_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547066_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1200"
+EF547066_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+EF547065_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547065_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1250"
+EF547065_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1245-1290
+EF547064_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547064_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1200"
+EF547064_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+EF547063_MSVA_c12_NA,strain_pair,MSVB|MSVG
+EF547063_MSVA_c12_NA,strain_pair_bp,"MSVB|MSVG@200,1200"
+EF547063_MSVA_c12_NA,signature_exact,MSVB|MSVG@192-219 & 1150-1290
+AJ225011_MSVA_c13_NA,strain_pair,MSVB|MSVG
+AJ225011_MSVA_c13_NA,strain_pair_bp,"MSVB|MSVG@200,1200"
+AJ225011_MSVA_c13_NA,signature_exact,MSVB|MSVG@192-219 & 1205-1290
+AJ225010_MSVA_c13_NA,strain_pair,MSVB|MSVG
+AJ225010_MSVA_c13_NA,strain_pair_bp,"MSVB|MSVG@200,1200"
+AJ225010_MSVA_c13_NA,signature_exact,MSVB|MSVG@192-219 & 1205-1290
+AJ224504_MSVA_c13_NA,strain_pair,MSVB|MSVG
+AJ224504_MSVA_c13_NA,strain_pair_bp,"MSVB|MSVG@200,1200"
+AJ224504_MSVA_c13_NA,signature_exact,MSVB|MSVG@192-219 & 1205-1290
+AJ224506_MSVA_c13_NA,strain_pair,MSVB|MSVG
+AJ224506_MSVA_c13_NA,strain_pair_bp,"MSVB|MSVG@200,1200"
+AJ224506_MSVA_c13_NA,signature_exact,MSVB|MSVG@192-219 & 1205-1290
+X94330_MSVA_c13_maize,strain_pair,MSVB|MSVG
+X94330_MSVA_c13_maize,strain_pair_bp,"MSVB|MSVG@200,1200"
+X94330_MSVA_c13_maize,signature_exact,MSVB|MSVG@192-219 & 1205-1290
+AJ225009_MSVA_c13_NA,strain_pair,MSVB|MSVG
+AJ225009_MSVA_c13_NA,strain_pair_bp,"MSVB|MSVG@200,1200"
+AJ225009_MSVA_c13_NA,signature_exact,MSVB|MSVG@192-219 & 1205-1290
+AJ225008_MSVA_c13_NA,strain_pair,MSVB|MSVG
+AJ225008_MSVA_c13_NA,strain_pair_bp,"MSVB|MSVG@200,1200"
+AJ225008_MSVA_c13_NA,signature_exact,MSVB|MSVG@192-219 & 1205-1290
+AJ225007_MSVA_c13_NA,strain_pair,MSVB|MSVG
+AJ225007_MSVA_c13_NA,strain_pair_bp,"MSVB|MSVG@200,1200"
+AJ225007_MSVA_c13_NA,signature_exact,MSVB|MSVG@192-219 & 1205-1290
+AJ225006_MSVA_c13_NA,strain_pair,MSVB|MSVG
+AJ225006_MSVA_c13_NA,strain_pair_bp,"MSVB|MSVG@200,1200"
+AJ225006_MSVA_c13_NA,signature_exact,MSVB|MSVG@192-219 & 1205-1290
+AJ224508_MSVA_c13_NA,strain_pair,MSVB|MSVG
+AJ224508_MSVA_c13_NA,strain_pair_bp,"MSVB|MSVG@200,1200"
+AJ224508_MSVA_c13_NA,signature_exact,MSVB|MSVG@192-219 & 1205-1290
+AJ224507_MSVA_c13_NA,strain_pair,MSVB|MSVG
+AJ224507_MSVA_c13_NA,strain_pair_bp,"MSVB|MSVG@200,1200"
+AJ224507_MSVA_c13_NA,signature_exact,MSVB|MSVG@192-219 & 1205-1290
+AJ224505_MSVA_c13_NA,strain_pair,MSVB|MSVG
+AJ224505_MSVA_c13_NA,strain_pair_bp,"MSVB|MSVG@200,1200"
+AJ224505_MSVA_c13_NA,signature_exact,MSVB|MSVG@192-219 & 1205-1290

@@ -1,0 +1,2 @@
+tag,rdp_events,rdp_events_two_or_more_methods,rdp_events_one_method,rdp_events_no_method,rdp_events_flagged_misidentified,rdp_events_wrapping_origin,rdp_recombinant_sequences,rdp_methods_median,rdp_seconds,rdp_exit,rdp_log,seq3_flagged_sequences,seq3_signature_exact_with_parent_pair,seq3_strain_pair_bp
+msv933,49,37,10,2,37,10,46,3,445.0,0,msv933.rdp.out,933,66,50

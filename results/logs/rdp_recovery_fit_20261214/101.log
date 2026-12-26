@@ -1,0 +1,4 @@
+{'method': 'RDP5CL', 'replicates_fitted': 38, 'replicates_zero': 2, 'slope': np.float64(0.978), 'fraction_exp_intercept': 0.664, 'residual_sd_log': 0.22, 'inverted_at': 49.0, 'K_hat': 81.5, 'K_lo95': 52.3, 'K_hi95': 127.4}
+{'method': '3SEQ exact signatures', 'replicates_fitted': 38, 'replicates_zero': 2, 'slope': np.float64(0.7), 'fraction_exp_intercept': 2.61, 'residual_sd_log': 0.299, 'inverted_at': '', 'K_hat': '', 'K_lo95': '', 'K_hi95': ''}
+wrote results/tables/rdp_recovery_fit.csv
+wrote results/tables/rdp_recovery_by_rate.csv

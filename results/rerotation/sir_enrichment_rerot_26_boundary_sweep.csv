@@ -1,0 +1,11 @@
+delta_nt,sir_nt,unit,sir_breakpoints,n_breakpoints,sir_fold,boot_lo,boot_hi
+-25,223,strain_pair_bp,29.0,106,3.408,2.468,4.348
+-25,223,signature_exact,45.0,146,3.84,3.072,4.608
+-10,193,strain_pair_bp,25.0,106,3.395,2.444,4.481
+-10,193,signature_exact,39.0,146,3.845,3.056,4.732
+0,173,strain_pair_bp,17.0,106,2.575,1.515,3.636
+0,173,signature_exact,25.0,146,2.75,1.87,3.63
+10,153,strain_pair_bp,13.0,106,2.227,1.199,3.255
+10,153,signature_exact,20.0,146,2.487,1.617,3.482
+25,123,strain_pair_bp,9.0,106,1.918,0.852,3.196
+25,123,signature_exact,13.0,146,2.011,1.083,3.094

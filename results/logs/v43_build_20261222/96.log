@@ -1,0 +1,16 @@
+Pillow 12.2.0 littlecms 2.18
+fig1_phylogeny_final_srgb.jpg  figures/final_v3/fig1_phylogeny_final_srgb.png  2880x3200 -> 1600x1778  profile: sRGB built-in  md5 f0b9724d0b9e87be911f8f0ad05591e4
+fig2_occupancy_bp_bin_50nt_final_srgb.jpg  figures/final_v3/fig2_occupancy_bp_bin_50nt_final_srgb.png  2880x2240 -> 1600x1244  profile: sRGB built-in  md5 6d0f4fa4348c46349240a4646bf5730d
+fig2_occupancy_signature_exact_final_srgb.jpg  figures/final_v3/fig2_occupancy_signature_exact_final_srgb.png  2880x2240 -> 1600x1244  profile: sRGB built-in  md5 b19ec886e6485971b9f91b650ac60f2f
+fig3_validation_final_srgb.jpg  figures/final_v3/fig3_validation_final_srgb.png  2880x2240 -> 1600x1244  profile: sRGB built-in  md5 6c82d8d51e36d614be29dc143a15f936
+fig4_redetection_final_srgb.jpg  figures/final_v3/fig4_redetection_final_srgb.png  2880x1320 -> 1600x733  profile: sRGB built-in  md5 f2b229b078e4766bdd327047a216aa20
+fig5_breakpoints_bp_bin_50nt_final_srgb.jpg  figures/final_v3/fig5_breakpoints_bp_bin_50nt_final_srgb.png  2880x1440 -> 1600x800  profile: sRGB built-in  md5 a8ce88e615c34bb065d4368dbaceab66
+fig5_breakpoints_signature_exact_final_srgb.jpg  figures/final_v3/fig5_breakpoints_signature_exact_final_srgb.png  2880x1440 -> 1600x800  profile: sRGB built-in  md5 9cf7e6f78dc2140b0ed42c5abbd8929c
+fig6_threshold_depth_final_srgb.jpg  figures/final_v3/fig6_threshold_depth_final_srgb.png  2880x2640 -> 1600x1467  profile: sRGB built-in  md5 6b053dcf34f7b70a19be98631c5a7379
+fig9_rdp_vs_3seq_srgb.jpg  results/figures/fig9_rdp_vs_3seq.png  2161x1122 -> 1600x831  profile: Generic RGB Profile  md5 96b97da91105e563cc2ffed099c14ef9
+figA_occupancy_schematic_final_srgb.jpg  figures/final_v3/figA_occupancy_schematic_final_srgb.png  2880x2160 -> 1600x1200  profile: sRGB built-in  md5 4523e1cd1c85b6dc843502cd614334af
+figD_extrapolation_bp_bin_50nt_final_srgb.jpg  figures/final_v3/figD_extrapolation_bp_bin_50nt_final_srgb.png  1839x2000 -> 1600x1740  profile: sRGB built-in  md5 9958c4471d8e843e0b40f10db4abc6b7
+figD_extrapolation_signature_exact_final_srgb.jpg  figures/final_v3/figD_extrapolation_signature_exact_final_srgb.png  1839x2000 -> 1600x1740  profile: sRGB built-in  md5 3f824078441df10fe0837b02689de77a
+fig_calib933_bp_bin_50nt_srgb.jpg  figures/final_v3/fig7_calibration_n933_bp_bin_50nt_final.png  2240x2400 -> 1493x1600  profile: Generic RGB Profile  md5 3a5aeb33c434f70454886e2a72a4f318
+fig_calib933_signature_exact_srgb.jpg  figures/final_v3/fig7_calibration_n933_signature_exact_final.png  2240x3360 -> 1067x1600  profile: Generic RGB Profile  md5 61f41fcc961d692211109e424b31dd7f
+fig_workflow_srgb.jpg  figures/workflow/workflow_v5.png  1820x1538 -> 1600x1352  profile: none (treated as sRGB)  md5 a082b01c2e7ad37efd961ec16e9c7467

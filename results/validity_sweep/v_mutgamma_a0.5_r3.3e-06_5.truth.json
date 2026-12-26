@@ -1,0 +1,1 @@
+{"scenario": "mutgamma_a0.5", "kind": "mutgamma", "shape": 0.5, "weights": null, "n": 933, "rho_per_site": 3.3e-06, "mu_per_site": 4e-05, "replicate": 5, "seed": 20261589, "mean_pairwise_divergence": 0.0782, "segregating_sites": 921, "true_re_events": 191, "true_topology_changes": 122, "polymorphic_columns": 919}

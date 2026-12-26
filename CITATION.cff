@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "From counts of recombinant sequences to counts of recombination events"
+abstract: "Code, derived tables and pinned environments for a validated correction converting a recombination screen's count of recombinant sequences into a count of recombination events, applied to 933 maize streak virus genomes."
+license: MIT
+version: "1.0.0"
+authors:
+  - family-names: Narh-Madey
+    given-names: Benjamin
+  - family-names: Torkpo
+    given-names: Stephen K.
+  - family-names: Abu
+    given-names: Pearl
+  - family-names: Ankamah-Yeboah
+    given-names: Theresa
+  - family-names: Opoku Gyamfi
+    given-names: Muhammed
+  - family-names: Nelimor
+    given-names: Charles
+  - family-names: Sarkodie Mensah
+    given-names: Frederick
+  - family-names: Ifie
+    given-names: Beatrice Elohor
+  - family-names: Ehemba
+    given-names: Georgina Lala
+  - family-names: Narh Mensah
+    given-names: Deborah L.
+  - family-names: Forchibe
+    given-names: Ethelyn
+  - family-names: Osei Adu
+    given-names: Michael
+  - family-names: Agu Asare
+    given-names: Paul
+  - family-names: Tongoona
+    given-names: Pangirayi B.
+keywords:
+  - recombination detection
+  - event counts
+  - occupancy models
+  - 3SEQ
+  - maize streak virus

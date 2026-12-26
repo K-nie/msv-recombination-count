@@ -1,0 +1,203 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: MP.fna
+Type of analysis: tree reconstruction
+Random seed number: 790796
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 73 sequences with 303 nucleotide sites
+Number of constant sites: 190 (= 62.7063% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 190 (= 62.7063% of all sites)
+Number of parsimony informative sites: 86
+Number of distinct site patterns: 113
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: GTR+F+G4
+
+Rate parameter R:
+
+  A-C: 1.6728
+  A-G: 1.8801
+  A-T: 2.3543
+  C-G: 1.0439
+  C-T: 3.4910
+  G-T: 1.0000
+
+State frequencies: (empirical counts from alignment)
+
+  pi(A) = 0.2141
+  pi(C) = 0.2415
+  pi(G) = 0.2792
+  pi(T) = 0.2652
+
+Rate matrix Q:
+
+  A    -1.109    0.2883    0.3747    0.4456
+  C    0.2556    -1.124     0.208    0.6607
+  G    0.2873    0.1799   -0.6565    0.1893
+  T    0.3597    0.6017    0.1993    -1.161
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.3347
+
+ Category  Relative_rate  Proportion
+  1         0.008526       0.25
+  2         0.1316         0.25
+  3         0.6497         0.25
+  4         3.21           0.25
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -1828.0172 (s.e. 115.5049)
+Unconstrained log-likelihood (without tree): -986.5179
+Number of free parameters (#branches + #model parameters): 98
+Akaike information criterion (AIC) score: 3852.0344
+Corrected Akaike information criterion (AICc) score: 3947.1520
+Bayesian information criterion (BIC) score: 4215.9802
+
+Total tree length (sum of branch lengths): 0.9644
+Sum of internal branch lengths: 0.5707 (59.1759% of tree length)
+
+WARNING: 11 near-zero internal branches (<0.0033) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'KY618119_MSVA_c13_maize' is drawn at root
+
++--KY618119_MSVA_c13_maize
+|
+|        +--KY618118_MSVA_c12_maize
+|     +--|
+|     |  |  +--HQ693436_MSVA_c13_grass
+|     |  +--|
+|     |     +--EU628573_MSVA_c13_NA
+|  +**|
+|  |  +**KY618088_MSVA_c12_maize
++--|
+|  |     +**HQ693327_MSVA_c12_maize
+|  |  +**|
+|  |  |  |  +--FJ882101_MSVA_c12_maize
+|  |  |  +**|
+|  |  |     +--KY304848_MSVA_c12_maize
+|  +--|
+|     +--KY311935_MSVA_c12_maize
+|
+|                                                                 +**EU628623_MSVE_c4_NA
+|                                                              +**|
+|                                                              |  |     +**KM229977_MSVE_c4_grass
+|                                                              |  |  +**|
+|                                                              |  |  |  +--KM229975_MSVE_c4_grass
+|                                                              |  +--|
+|                                                              |     +--KM229976_MSVE_c4_grass
+|                                                           +--|
+|                                                           |  |  +**EU628626_MSVE_c4_grass
+|                                                           |  +--|
+|                                                           |     +--EU628625_MSVE_c4_NA
+|                                                        +--|
+|                                                        |  +--EU628641_MSVJ_c2_grass
+|                                                     +**|
+|                                                     |  +--EU628624_MSVE_c4_grass
+|                                               +-----|
+|                                               |     +--KM229942_MSVJ_c2_grass
+|                                            +--|
+|                                            |  |                 +--EU628644_MSVK_c6_grass
+|                                            |  |              +--|
+|                                            |  |              |  |     +**EU628622_MSVC_c5_NA
+|                                            |  |              |  |  +--|
+|                                            |  |              |  |  |  |  +**KM229938_MSVC_c5_grass
+|                                            |  |              |  |  |  +--|
+|                                            |  |              |  |  |     +**KM229937_MSVC_c5_grass
+|                                            |  |              |  +--|
+|                                            |  |              |     +--KM229936_MSVC_c5_grass
+|                                            |  |           +--|
+|                                            |  |           |  |  +--EU628642_MSVK_c6_grass
+|                                            |  |           |  +--|
+|                                            |  |           |     |  +**KM229941_MSVK_c6_grass
+|                                            |  |           |     +**|
+|                                            |  |           |        +**KM229940_MSVK_c6_grass
+|                                            |  |        +--|
+|                                            |  |        |  +--EU628643_MSVK_c6_grass
+|                                            |  +--------|
+|                                            |           |         +**KM230012_unassigned_c8_grass
+|                                            |           |      +**|
+|                                            |           |      |  +**KM230011_unassigned_c8_maize
+|                                            |           |   +**|
+|                                            |           |   |  +--KM229978_unassigned_c8_grass
+|                                            |           +---|
+|                                            |               +--KM229997_unassigned_c8_maize
+|                                  +---------|
+|                                  |         +--EU628639_MSVI_c3_grass
+|                 +----------------|
+|                 |                +--------------EU628638_MSVH_c18_grass
+|              +--|
+|              |  |  +**EU628612_MSVB_c15_grass
+|              |  +--|
+|              |     +--EU628610_MSVB_c15_grass
+|         +----|
+|         |    +--EU628613_MSVB_c15_grass
+|     +---|
+|     |   |        +**EU628608_MSVB_c16_NA
+|     |   |     +**|
+|     |   |     |  +--KM230013_MSVB_c16_grass
+|     |   |  +--|
+|     |   |  |  +--EU628592_MSVB_c16_grass
+|     |   +**|
+|     |      |        +--EU628605_MSVB_c16_grass
+|     |      |     +--|
+|     |      |     |  +--KM230020_MSVB_c16_grass
+|     |      |  +--|
+|     |      |  |  +--KM230014_MSVB_c16_grass
+|     |      +--|
+|     |         |  +--KM230027_MSVB_c14_grass
+|     |         +--|
+|     |            +---KM230023_MSVB_c14_grass
+|  +--|
+|  |  +--FJ882109_MSVA_c13_maize
++--|
+   +--KY304920_MSVA_c12_maize
+
+Tree in newick format:
+
+(KY618119_MSVA_c13_maize:0.0140403328,(((KY618118_MSVA_c12_maize:0.0067314709,(HQ693436_MSVA_c13_grass:0.0067675862,EU628573_MSVA_c13_NA:0.0101908208):0.0033630309):0.0033448653,KY618088_MSVA_c12_maize:0.0000010000):0.0031238869,((HQ693327_MSVA_c12_maize:0.0000010000,(FJ882101_MSVA_c12_maize:0.0033326203,KY304848_MSVA_c12_maize:0.0101220327):0.0000010000):0.0000010000,KY311935_MSVA_c12_maize:0.0033445819):0.0104323207):0.0174425879,(((((((((((((EU628623_MSVE_c4_NA:0.0000010000,((KM229977_MSVE_c4_grass:0.0000010000,KM229975_MSVE_c4_grass:0.0033531712):0.0000010000,KM229976_MSVE_c4_grass:0.0033635179):0.0033601824):0.0000010000,(EU628626_MSVE_c4_grass:0.0000010000,EU628625_MSVE_c4_NA:0.0033569141):0.0067585992):0.0069086377,EU628641_MSVJ_c2_grass:0.0067737189):0.0103682567,EU628624_MSVE_c4_grass:0.0035092005):0.0017062864,KM229942_MSVJ_c2_grass:0.0159781056):0.0393570795,((((EU628644_MSVK_c6_grass:0.0177112412,((EU628622_MSVC_c5_NA:0.0000010000,(KM229938_MSVC_c5_grass:0.0000010000,KM229937_MSVC_c5_grass:0.0000010000):0.0033814225):0.0034006412,KM229936_MSVC_c5_grass:0.0068085797):0.0065906677):0.0107176977,(EU628642_MSVK_c6_grass:0.0101500479,(KM229941_MSVK_c6_grass:0.0000010000,KM229940_MSVK_c6_grass:0.0000010000):0.0000010000):0.0135115662):0.0034164865,EU628643_MSVK_c6_grass:0.0035187313):0.0103152325,(((KM230012_unassigned_c8_grass:0.0000010000,KM230011_unassigned_c8_maize:0.0000010000):0.0000010000,KM229978_unassigned_c8_grass:0.0033487839):0.0000010000,KM229997_unassigned_c8_maize:0.0033564604):0.0295143216):0.0600801391):0.0252179800,EU628639_MSVI_c3_grass:0.0145553866):0.0704343679,EU628638_MSVH_c18_grass:0.1021857865):0.1092454720,(EU628612_MSVB_c15_grass:0.0015532783,EU628610_MSVB_c15_grass:0.0058194859):0.0062950861):0.0065315030,EU628613_MSVB_c15_grass:0.0102109160):0.0333198433,(((EU628608_MSVB_c16_NA:0.0000010000,KM230013_MSVB_c16_grass:0.0170355298):0.0000010000,EU628592_MSVB_c16_grass:0.0033302923):0.0099174717,(((EU628605_MSVB_c16_grass:0.0067659066,KM230020_MSVB_c16_grass:0.0068327403):0.0038219064,KM230014_MSVB_c16_grass:0.0165267491):0.0037198524,(KM230027_MSVB_c14_grass:0.0218893290,KM230023_MSVB_c14_grass:0.0280228981):0.0096021556):0.0103016869):0.0000010000):0.0280350701,FJ882109_MSVA_c13_maize:0.0094862453):0.0037821165,KY304920_MSVA_c12_maize:0.0103396351):0.0067500619);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t MP.treefile -m "GTR{1.67276,1.88013,2.35429,1.04388,3.49097}+F{0.214091,0.241498,0.279237,0.265174}+G4{0.334681}" --length 303
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s MP.fna --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s MP.fna --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Sat Dec  5 00:05:02 2026
+Total CPU time used: 19.6881 seconds (0h:0m:19s)
+Total wall-clock time used: 5.10778 seconds (0h:0m:5s)
+

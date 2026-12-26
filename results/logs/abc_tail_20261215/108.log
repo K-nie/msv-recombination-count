@@ -1,0 +1,11 @@
+- The project is out-of-sync -- use `renv::status()` for details.
+reference K range: 34 to 489 (acceptance rule was 30 to 500)
+accepted draws: 150 of 299; posterior median 138.9, 95% range 80.1-274.2
+adjusted draws span 65.0 to 353.8
+  threshold posterior_mass_above prior_mass_above
+1       274                0.029           0.2542
+2       300                0.024           0.2107
+3       400                0.000           0.0970
+4       500                0.000           0.0000
+5       600                0.000           0.0000
+wrote results/tables/abc_tail_mass.csv

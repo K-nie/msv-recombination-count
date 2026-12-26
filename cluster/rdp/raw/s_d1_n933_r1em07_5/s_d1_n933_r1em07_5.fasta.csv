@@ -1,0 +1,59 @@
+Table key:
+~            = It is possible that this apparent recombination signal could have been caused by an evolutionary
+               process other than recombination.
+*            = The actual breakpoint position is undetermined (it was most likely either overprinted by a subsequent 
+               recombination event or off the edges of the analysed sequence fragments).
+$            = This might not be breakpoint - it is likey the edge of a genome segment (possibly exchanged during reassortment)
+^            = The recombinant sequence may have been misidentified (one of the identified parents might be the recombinant)
+Minor Parent = Parent contributing the smaller fraction of sequence.
+Major Parent = Parent contributing the larger fraction of sequence.
+Unknown      = Only one parent and a recombinant need be in the alignment for a recombination event to be detectable.
+               The sequence listed as unknown was used to infer the existance of a missing parental sequence.
+NS           = No significant P-value was recorded for this recombination event using the particular method in question.
+
+,,,Breakpoint Positions
+,,In Alignment, ,In Recombinant Sequence, ,Relative to sim0000,,, , , , , , Detection Methods
+Recombination Event Number, Number In .RDP File, Begin, End,Begin, End,Begin, End, Recombinant Sequence(s), Minor Parental Sequence(s), Major Parental Sequence(s), RDP, GENECONV, Bootscan, Maxchi, Chimaera, SiSscan,PhylPro, LARD, 3Seq
+ 1 ,1, 2736, 1272, 2736, 1272, 2736, 1272,sim0395,sim0887,sim0916, 4.44843347553801E-08, 1.77304650561538E-05, 7.65263511586279E-07, 6.55714458719003E-10, 4.82191098423543E-09, 2.35772549154442E-10,NS,NS, 1.87804737162429E-12,
+ 1,,,,,,,,sim0052,sim0433,sim0008
+ 1,,,,,,,,sim0055,,sim0152
+ 1,,,,,,,,sim0120,,sim0168
+ 1,,,,,,,,sim0125,,sim0232
+ 1,,,,,,,,sim0142,,sim0262
+ 1,,,,,,,,sim0176,,sim0354
+ 1,,,,,,,,sim0189,,sim0427
+ 1,,,,,,,,sim0202,,sim0438
+ 1,,,,,,,,sim0274,,sim0511
+ 1,,,,,,,,sim0287,,sim0589
+ 1,,,,,,,,sim0355,,sim0617
+ 1,,,,,,,,sim0378,,sim0702
+ 1,,,,,,,,sim0379,,sim0749
+ 1,,,,,,,,sim0399,,sim0770
+ 1,,,,,,,,sim0437,,
+ 1,,,,,,,,sim0535,,
+ 1,,,,,,,,sim0580,,
+ 1,,,,,,,,sim0587,,
+ 1,,,,,,,,sim0594,,
+ 1,,,,,,,,sim0638,,
+ 1,,,,,,,,sim0679,,
+ 1,,,,,,,,sim0793,,
+ 1,,,,,,,,sim0802,,
+ 1,,,,,,,,sim0823,,
+ 1,,,,,,,,sim0833,,
+ 1,,,,,,,,sim0845,,
+ 1,,,,,,,,sim0857,,
+ 1,,,,,,,,sim0874,,
+ 1,,,,,,,,sim0876,,
+ 1,,,,,,,,sim0897,,
+
+~            = It is possible that this apparent recombination signal could have been caused by an evolutionary
+               process other than recombination.
+*            = The actual breakpoint position is undetermined (it was most likely either overprinted by a subsequent 
+               recombination event or off the edges of the analysed sequence fragments).
+$            = This might not be breakpoint - it is likey the edge of a genome segment (possibly exchanged during reassortment)
+^            = The recombinant sequence may have been misidentified (one of the identified parents might be the recombinant)
+Minor Parent = Parent contributing the smaller fraction of sequence.
+Major Parent = Parent contributing the larger fraction of sequence.
+Unknown      = Only one parent and a recombinant need be in the alignment for a recombination event to be detectable.
+               The sequence listed as unknown was used to infer the existance of a missing parental sequence.
+NS           = No significant P-value was recorded for this recombination event using the particular method in question.

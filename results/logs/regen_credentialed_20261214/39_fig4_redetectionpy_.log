@@ -1,0 +1,6 @@
+                                                                            check     value    ok
+0  growing-pool curve reproduces table predictions (max abs dev), signature_exact  0.081921  True
+1                     growing-pool Pearson chi2 matches notes/22, signature_exact  1.175242  True
+2      growing-pool curve reproduces table predictions (max abs dev), bp_bin_50nt  0.043204  True
+3                         growing-pool Pearson chi2 matches notes/22, bp_bin_50nt  0.881095  True
+versions: numpy 2.4.6 pandas 2.3.3 matplotlib 3.11.2

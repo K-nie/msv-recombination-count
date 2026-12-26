@@ -1,0 +1,10 @@
+"strain","tips","capsid_monophyletic","replication_monophyletic"
+"MSVA",760,TRUE,TRUE
+"MSVB",66,FALSE,FALSE
+"MSVC",4,TRUE,TRUE
+"MSVE",7,TRUE,TRUE
+"MSVF",38,TRUE,FALSE
+"MSVG",12,TRUE,TRUE
+"MSVI",2,TRUE,TRUE
+"MSVJ",2,TRUE,TRUE
+"MSVK",5,FALSE,TRUE

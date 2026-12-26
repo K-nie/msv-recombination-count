@@ -1,0 +1,57 @@
+free fit now: s=0.492443 log_alpha=14.0263 log_c=-4.36852  nll=-15188.4559749732  K_hat=108.0083
+committed table   nll=-15188.4558575897  K_hat=108.0053
+rerun 2026-12-14  nll=-15188.4559153198  K_hat=108.0294
+log_alpha  8.00  s 0.49247  log_c -4.36871  nll-free +2.002e-03  K_hat 108.007
+log_alpha  8.25  s 0.49246  log_c -4.36869  nll-free +1.568e-03  K_hat 108.008
+log_alpha  8.50  s 0.49245  log_c -4.36867  nll-free +1.230e-03  K_hat 108.010
+log_alpha  8.75  s 0.49245  log_c -4.36865  nll-free +9.665e-04  K_hat 108.011
+log_alpha  9.00  s 0.49244  log_c -4.36864  nll-free +7.614e-04  K_hat 108.011
+log_alpha  9.25  s 0.49244  log_c -4.36863  nll-free +6.018e-04  K_hat 108.012
+log_alpha  9.50  s 0.49244  log_c -4.36863  nll-free +4.773e-04  K_hat 108.012
+log_alpha  9.75  s 0.49243  log_c -4.36862  nll-free +3.803e-04  K_hat 108.013
+log_alpha 10.00  s 0.49243  log_c -4.36862  nll-free +3.052e-04  K_hat 108.013
+log_alpha 10.25  s 0.49243  log_c -4.36862  nll-free +2.471e-04  K_hat 108.013
+log_alpha 10.50  s 0.49243  log_c -4.36861  nll-free +2.014e-04  K_hat 108.013
+log_alpha 10.75  s 0.49243  log_c -4.36861  nll-free +1.639e-04  K_hat 108.014
+log_alpha 11.00  s 0.49243  log_c -4.36861  nll-free +1.373e-04  K_hat 108.014
+log_alpha 11.25  s 0.49243  log_c -4.36861  nll-free +1.154e-04  K_hat 108.014
+log_alpha 11.50  s 0.49243  log_c -4.36861  nll-free +9.923e-05  K_hat 108.014
+log_alpha 11.75  s 0.49243  log_c -4.36861  nll-free +8.648e-05  K_hat 108.014
+log_alpha 12.00  s 0.49243  log_c -4.36861  nll-free +7.289e-05  K_hat 108.014
+log_alpha 12.25  s 0.49243  log_c -4.36861  nll-free +7.116e-05  K_hat 108.014
+log_alpha 12.50  s 0.49243  log_c -4.36861  nll-free +6.402e-05  K_hat 108.014
+log_alpha 12.75  s 0.49243  log_c -4.36861  nll-free +6.098e-05  K_hat 108.014
+log_alpha 13.00  s 0.49243  log_c -4.36861  nll-free +5.767e-05  K_hat 108.014
+log_alpha 13.25  s 0.49243  log_c -4.36861  nll-free +6.437e-05  K_hat 108.014
+log_alpha 13.50  s 0.49243  log_c -4.36860  nll-free +6.691e-05  K_hat 108.014
+log_alpha 13.75  s 0.49243  log_c -4.36861  nll-free +3.065e-05  K_hat 108.014
+log_alpha 14.00  s 0.49243  log_c -4.36860  nll-free +3.037e-05  K_hat 108.014
+log_alpha 14.25  s 0.49243  log_c -4.36860  nll-free +5.050e-05  K_hat 108.014
+log_alpha 14.50  s 0.49243  log_c -4.36860  nll-free +4.145e-05  K_hat 108.014
+log_alpha 14.75  s 0.49243  log_c -4.36861  nll-free +1.179e-04  K_hat 108.014
+log_alpha 15.00  s 0.49243  log_c -4.36861  nll-free +8.544e-05  K_hat 108.014
+log_alpha 15.25  s 0.49243  log_c -4.36861  nll-free +7.172e-05  K_hat 108.014
+log_alpha 15.50  s 0.49243  log_c -4.36860  nll-free +8.767e-05  K_hat 108.014
+log_alpha 15.75  s 0.49243  log_c -4.36860  nll-free +1.555e-04  K_hat 108.014
+log_alpha 16.00  s 0.49243  log_c -4.36860  nll-free +3.159e-04  K_hat 108.014
+log_alpha 16.25  s 0.49243  log_c -4.36860  nll-free +1.295e-04  K_hat 108.014
+log_alpha 16.50  s 0.49243  log_c -4.36861  nll-free +2.506e-04  K_hat 108.014
+log_alpha 16.75  s 0.49242  log_c -4.36859  nll-free +1.709e-04  K_hat 108.014
+log_alpha 17.00  s 0.49243  log_c -4.36861  nll-free +5.001e-04  K_hat 108.014
+log_alpha 17.25  s 0.49243  log_c -4.36861  nll-free +1.117e-04  K_hat 108.014
+log_alpha 17.50  s 0.49243  log_c -4.36860  nll-free +5.540e-04  K_hat 108.014
+log_alpha 17.75  s 0.49243  log_c -4.36860  nll-free -3.398e-04  K_hat 108.014
+log_alpha 18.00  s 0.49244  log_c -4.36863  nll-free -8.669e-04  K_hat 108.013
+log_alpha 18.25  s 0.49243  log_c -4.36862  nll-free +6.706e-05  K_hat 108.013
+log_alpha 18.50  s 0.49245  log_c -4.36867  nll-free +8.849e-04  K_hat 108.010
+log_alpha 18.75  s 0.49245  log_c -4.36867  nll-free +6.844e-03  K_hat 108.010
+log_alpha 19.00  s 0.49243  log_c -4.36861  nll-free -3.942e-03  K_hat 108.014
+log_alpha 19.25  s 0.49249  log_c -4.36879  nll-free +4.923e-03  K_hat 108.004
+log_alpha 19.50  s 0.49243  log_c -4.36861  nll-free +7.700e-03  K_hat 108.013
+log_alpha 19.75  s 0.49244  log_c -4.36863  nll-free +1.385e-03  K_hat 108.013
+log_alpha 20.00  s 0.49260  log_c -4.36908  nll-free +7.201e-03  K_hat 107.988
+wrote results/tables/script70_log_alpha_profile.csv
+
+real	0m12.296s
+user	0m11.552s
+sys	0m0.255s

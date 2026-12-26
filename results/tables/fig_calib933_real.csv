@@ -1,0 +1,3 @@
+criterion,D_obs,K_hat,params,phi,nearest_sim_D,nearest_gap,sim_D_below_max,sim_D_above_min
+signature_exact,65.0,108.0,s=0.4924;log_alpha=14.29;log_c=-4.368,0.853,49.0,16.0,49.0,98.0
+bp_bin_50nt,43.0,93.5,s=0.4294;log_alpha=-0.3256;log_c=-4.694,0.703,40.0,3.0,40.0,73.0

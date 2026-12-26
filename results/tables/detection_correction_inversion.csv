@@ -1,0 +1,5 @@
+criterion,model,detected_933,m_933,K_hat,K_hat_lo95,K_hat_hi95,compression,model_ceiling_at_m,D_over_ceiling,relative_amplification,splitting_factor_s,alpha,spurious_signatures_at_m,asymptote_target_s_times_K
+bp_bin_50nt,dirichlet,50.0,933.0,86.6,81.0,92.8,1.73,860.9,0.058,1.19,0.923,0.2603,0.0,79.9
+bp_bin_50nt,dirichlet_fp,50.0,933.0,47.8,36.5,56.5,0.96,1022.7,0.049,2.38,1.07,0.1298,25.2,51.2
+signature_exact,dirichlet,66.0,933.0,92.4,88.1,97.7,1.4,999.0,0.066,1.18,1.071,0.3111,0.0,99.0
+signature_exact,dirichlet_fp,66.0,933.0,52.5,41.4,58.7,0.8,1132.4,0.058,2.3,1.18,0.1659,32.2,61.9

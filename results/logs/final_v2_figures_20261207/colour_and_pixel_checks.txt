@@ -1,0 +1,6 @@
+signature_exact CP pixels stored #366299: 19583 -> sRGB: [('#4477AA', np.int64(19583))]
+signature_exact #4477AA pixels in srgb copy: 19583
+bp_bin_50nt CP pixels stored #366299: 19583 -> sRGB: [('#4477AA', np.int64(19583))]
+bp_bin_50nt #4477AA pixels in srgb copy: 19583
+fig6_threshold_depth vs previous Mac render: same size True pixel-identical True diff px 0
+figA_occupancy_schematic vs previous Mac render: same size True pixel-identical True diff px 0

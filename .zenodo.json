@@ -1,0 +1,62 @@
+{
+ "title": "From counts of recombinant sequences to counts of recombination events: code and derived tables",
+ "description": "Code, derived tables and pinned environments for \"A validated correction from counts of recombinant sequences to counts of recombination events, applied to maize streak virus\". Holds the occupancy model that converts a recombination screen's count of recombinant sequences into a count of recombination events, its calibration against simulated histories with every event recorded, and its application to 933 complete maize streak virus genomes. The manuscript and its figures are not included.",
+ "upload_type": "software",
+ "license": "MIT",
+ "version": "1.0.0",
+ "language": "eng",
+ "keywords": [
+  "recombination detection",
+  "event counts",
+  "occupancy model",
+  "capture-recapture",
+  "3SEQ",
+  "maize streak virus",
+  "breakpoint hotspots"
+ ],
+ "creators": [
+  {
+   "name": "Narh-Madey, Benjamin",
+   "affiliation": "West Africa Centre for Crop Improvement (WACCI), University of Ghana, Legon, Accra, Ghana"
+  },
+  {
+   "name": "Torkpo, Stephen K."
+  },
+  {
+   "name": "Abu, Pearl"
+  },
+  {
+   "name": "Ankamah-Yeboah, Theresa"
+  },
+  {
+   "name": "Opoku Gyamfi, Muhammed"
+  },
+  {
+   "name": "Nelimor, Charles"
+  },
+  {
+   "name": "Sarkodie Mensah, Frederick"
+  },
+  {
+   "name": "Ifie, Beatrice Elohor"
+  },
+  {
+   "name": "Ehemba, Georgina Lala"
+  },
+  {
+   "name": "Narh Mensah, Deborah L."
+  },
+  {
+   "name": "Forchibe, Ethelyn"
+  },
+  {
+   "name": "Osei Adu, Michael"
+  },
+  {
+   "name": "Agu Asare, Paul"
+  },
+  {
+   "name": "Tongoona, Pangirayi B."
+  }
+ ]
+}

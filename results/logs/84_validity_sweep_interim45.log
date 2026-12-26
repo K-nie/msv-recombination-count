@@ -1,0 +1,84 @@
+primary fit on 38 replicates: s=0.4925;log_alpha=14.7;log_c=-4.369  phi=0.853
+check: D=65, m=933 -> K_hat = 108.0 (notes/26: 108.0)
+growth_g1 rho=7e-07   rep=0 K= 113 D= 18 m=  44 -> K_hat=  95.7 [ 29.4, 387.4] ratio 0.85 ok
+growth_g1 rho=7e-07   rep=5 K= 104 D=  2 m=   2 -> K_hat=19426.5 [4856.6, 77710.6] ratio 186.79 MISS
+hotspot_x20 rho=3.7e-06 rep=0 K= 102 D= 53 m= 933 -> K_hat=  83.6 [ 59.9, 113.9] ratio 0.82 ok
+hotspot_x20 rho=3.7e-06 rep=1 K=  94 D= 48 m= 933 -> K_hat=  73.5 [ 50.9, 102.9] ratio 0.78 ok
+hotspot_x20 rho=3.7e-06 rep=2 K=  95 D= 59 m= 933 -> K_hat=  95.8 [ 71.0, 128.0] ratio 1.01 ok
+hotspot_x20 rho=3.7e-06 rep=3 K= 101 D= 35 m= 933 -> K_hat=  47.1 [ 28.3,  72.8] ratio 0.47 MISS
+hotspot_x20 rho=3.7e-06 rep=4 K=  98 D= 74 m= 933 -> K_hat= 126.3 [ 98.1, 162.6] ratio 1.29 MISS
+hotspot_x20 rho=3.7e-06 rep=5 K= 117 D= 68 m= 933 -> K_hat= 114.1 [ 87.0, 148.5] ratio 0.97 ok
+hotspot_x5 rho=3.6e-06 rep=0 K= 108 D= 51 m= 933 -> K_hat=  79.6 [ 56.4, 109.4] ratio 0.74 ok
+hotspot_x5 rho=3.6e-06 rep=1 K= 104 D= 57 m= 933 -> K_hat=  91.8 [ 67.4, 123.4] ratio 0.88 ok
+hotspot_x5 rho=3.6e-06 rep=5 K= 103 D= 80 m= 933 -> K_hat= 138.6 [108.7, 176.2] ratio 1.35 MISS
+island_even rho=3.6e-06 rep=2 K=  94 D= 39 m= 933 -> K_hat=  55.2 [ 35.3,  81.8] ratio 0.59 MISS
+island_even rho=3.6e-06 rep=3 K= 112 D= 39 m= 933 -> K_hat=  55.2 [ 35.3,  81.8] ratio 0.49 MISS
+island_even rho=3.6e-06 rep=4 K= 106 D= 47 m= 933 -> K_hat=  71.4 [ 49.4, 100.4] ratio 0.67 MISS
+island_even rho=3.6e-06 rep=5 K= 111 D= 46 m= 933 -> K_hat=  69.4 [ 47.9,  98.4] ratio 0.62 MISS
+island_m5e-3 rho=4.5e-06 rep=0 K= 109 D= 45 m= 933 -> K_hat=  67.4 [ 45.8,  95.8] ratio 0.62 MISS
+island_m5e-3 rho=4.5e-06 rep=1 K= 117 D= 55 m= 933 -> K_hat=  87.7 [ 63.9, 118.4] ratio 0.75 ok
+island_m5e-3 rho=4.5e-06 rep=2 K=  98 D= 55 m= 933 -> K_hat=  87.7 [ 63.9, 118.9] ratio 0.90 ok
+island_m5e-3 rho=4.5e-06 rep=3 K=  98 D= 55 m= 933 -> K_hat=  87.7 [ 63.9, 118.9] ratio 0.90 ok
+island_m5e-3 rho=4.5e-06 rep=4 K= 114 D= 54 m= 933 -> K_hat=  85.7 [ 61.9, 116.4] ratio 0.75 ok
+island_m5e-3 rho=4.5e-06 rep=5 K= 100 D= 50 m= 933 -> K_hat=  77.5 [ 54.9, 107.4] ratio 0.78 ok
+island_skew98 rho=8e-06   rep=0 K=  91 D= 19 m= 933 -> K_hat=  14.6 [  3.6,  34.6] ratio 0.16 MISS
+island_skew98 rho=8e-06   rep=1 K=  86 D= 28 m= 933 -> K_hat=  32.9 [ 16.2,  56.2] ratio 0.38 MISS
+island_skew98 rho=8e-06   rep=3 K=  98 D= 21 m= 933 -> K_hat=  18.6 [  4.7,  39.7] ratio 0.19 MISS
+island_skew98 rho=8e-06   rep=4 K= 107 D= 27 m= 933 -> K_hat=  30.8 [ 14.7,  53.7] ratio 0.29 MISS
+island_skew98 rho=8e-06   rep=5 K= 106 D= 29 m= 933 -> K_hat=  34.9 [ 18.2,  58.2] ratio 0.33 MISS
+mutgamma_a0.2 rho=3.5e-06 rep=0 K= 117 D= 93 m= 933 -> K_hat= 165.4 [132.9, 206.4] ratio 1.41 MISS
+mutgamma_a0.2 rho=3.5e-06 rep=1 K=  84 D= 72 m= 933 -> K_hat= 122.3 [ 94.6, 157.6] ratio 1.46 MISS
+mutgamma_a0.2 rho=3.5e-06 rep=2 K= 134 D= 81 m= 933 -> K_hat= 140.7 [110.7, 178.2] ratio 1.05 ok
+mutgamma_a0.2 rho=3.5e-06 rep=3 K= 115 D= 91 m= 933 -> K_hat= 161.3 [129.3, 201.8] ratio 1.40 MISS
+mutgamma_a0.2 rho=3.5e-06 rep=4 K=  98 D= 83 m= 933 -> K_hat= 144.8 [114.2, 182.7] ratio 1.48 MISS
+mutgamma_a0.2 rho=3.5e-06 rep=5 K= 103 D= 83 m= 933 -> K_hat= 144.8 [114.2, 182.7] ratio 1.41 MISS
+mutgamma_a0.5 rho=3.3e-06 rep=0 K= 106 D= 72 m= 933 -> K_hat= 122.3 [ 94.6, 157.6] ratio 1.15 ok
+mutgamma_a0.5 rho=3.3e-06 rep=1 K= 113 D= 66 m= 933 -> K_hat= 110.0 [ 83.5, 143.5] ratio 0.97 ok
+mutgamma_a0.5 rho=3.3e-06 rep=2 K= 102 D= 84 m= 933 -> K_hat= 146.8 [116.2, 185.2] ratio 1.44 MISS
+loo_panmictic rho=2e-06   rep=0 K=  68 D= 45 m= 933 -> K_hat=  67.4 [ 45.8,  95.8] ratio 0.99 ok
+loo_panmictic rho=2e-06   rep=1 K=  64 D= 36 m= 933 -> K_hat=  48.7 [ 30.2,  74.7] ratio 0.76 ok
+loo_panmictic rho=2e-06   rep=2 K=  56 D= 41 m= 933 -> K_hat=  59.3 [ 38.8,  86.3] ratio 1.06 ok
+loo_panmictic rho=2e-06   rep=3 K=  44 D= 29 m= 933 -> K_hat=  34.5 [ 18.1,  58.6] ratio 0.79 ok
+loo_panmictic rho=2e-06   rep=4 K=  46 D= 30 m= 933 -> K_hat=  36.6 [ 19.6,  60.6] ratio 0.80 ok
+loo_panmictic rho=2e-06   rep=5 K=  39 D= 40 m= 933 -> K_hat=  57.9 [ 37.5,  84.5] ratio 1.49 ok
+loo_panmictic rho=2e-06   rep=6 K=  68 D= 49 m= 933 -> K_hat=  75.7 [ 52.9, 105.4] ratio 1.11 ok
+loo_panmictic rho=2e-06   rep=7 K=  55 D= 37 m= 920 -> K_hat=  51.3 [ 32.3,  77.3] ratio 0.93 ok
+loo_panmictic rho=8e-06   rep=0 K= 215 D=114 m= 933 -> K_hat= 209.8 [172.4, 257.4] ratio 0.98 ok
+loo_panmictic rho=8e-06   rep=1 K= 231 D=110 m= 933 -> K_hat= 200.5 [164.6, 247.1] ratio 0.87 ok
+loo_panmictic rho=8e-06   rep=2 K= 229 D= 98 m= 933 -> K_hat= 174.5 [142.1, 218.1] ratio 0.76 MISS
+loo_panmictic rho=8e-06   rep=3 K= 231 D=136 m= 933 -> K_hat= 260.3 [215.1, 315.6] ratio 1.13 ok
+loo_panmictic rho=8e-06   rep=4 K= 196 D= 98 m= 933 -> K_hat= 175.3 [141.8, 218.3] ratio 0.90 ok
+loo_panmictic rho=8e-06   rep=5 K= 219 D=125 m= 933 -> K_hat= 234.7 [193.7, 285.2] ratio 1.07 ok
+loo_panmictic rho=8e-06   rep=6 K= 232 D=111 m= 933 -> K_hat= 202.6 [166.6, 250.1] ratio 0.87 ok
+loo_panmictic rho=8e-06   rep=7 K= 248 D=136 m= 933 -> K_hat= 259.6 [214.9, 315.4] ratio 1.05 ok
+loo_panmictic rho=3e-05   rep=0 K= 763 D=276 m= 933 -> K_hat= 756.5 [608.6, 984.1] ratio 0.99 ok
+loo_panmictic rho=3e-05   rep=1 K= 797 D=283 m= 933 -> K_hat= 799.1 [639.8, 1048.3] ratio 1.00 ok
+loo_panmictic rho=3e-05   rep=2 K= 850 D=290 m= 933 -> K_hat= 843.7 [670.4, 1119.9] ratio 0.99 ok
+loo_panmictic rho=3e-05   rep=3 K= 743 D=283 m= 933 -> K_hat= 805.2 [639.3, 1049.8] ratio 1.08 ok
+loo_panmictic rho=3e-05   rep=4 K= 805 D=283 m= 933 -> K_hat= 798.7 [639.2, 1049.2] ratio 0.99 ok
+loo_panmictic rho=3e-05   rep=5 K= 777 D=286 m= 933 -> K_hat= 822.7 [653.7, 1079.7] ratio 1.06 ok
+loo_panmictic rho=3e-05   rep=6 K= 742 D=293 m= 933 -> K_hat= 879.5 [684.9, 1150.9] ratio 1.19 ok
+loo_panmictic rho=3e-05   rep=7 K= 748 D=276 m= 933 -> K_hat= 757.9 [609.0, 983.5] ratio 1.01 ok
+
+summary (geometric-mean K_hat/K, coverage of 95% interval)
+  growth_g1      rho=7e-07   n= 2 K= 108.5 K_hat=9761.1 ratio 12.58 (0.85-186.79) covered 1/2
+  growth_g1      rho=all     n= 2 K= 108.5 K_hat=9761.1 ratio 12.58 (0.85-186.79) covered 1/2
+  hotspot_x20    rho=3.7e-06 n= 6 K= 101.2 K_hat=  90.1 ratio 0.85 (0.47-1.29) covered 4/6
+  hotspot_x20    rho=all     n= 6 K= 101.2 K_hat=  90.1 ratio 0.85 (0.47-1.29) covered 4/6
+  hotspot_x5     rho=3.6e-06 n= 3 K= 105.0 K_hat= 103.3 ratio 0.96 (0.74-1.35) covered 2/3
+  hotspot_x5     rho=all     n= 3 K= 105.0 K_hat= 103.3 ratio 0.96 (0.74-1.35) covered 2/3
+  island_even    rho=3.6e-06 n= 4 K= 105.8 K_hat=  62.8 ratio 0.59 (0.49-0.67) covered 0/4
+  island_even    rho=all     n= 4 K= 105.8 K_hat=  62.8 ratio 0.59 (0.49-0.67) covered 0/4
+  island_m5e-3   rho=4.5e-06 n= 6 K= 106.0 K_hat=  82.3 ratio 0.77 (0.62-0.90) covered 5/6
+  island_m5e-3   rho=all     n= 6 K= 106.0 K_hat=  82.3 ratio 0.77 (0.62-0.90) covered 5/6
+  island_skew98  rho=8e-06   n= 5 K=  97.6 K_hat=  26.4 ratio 0.26 (0.16-0.38) covered 0/5
+  island_skew98  rho=all     n= 5 K=  97.6 K_hat=  26.4 ratio 0.26 (0.16-0.38) covered 0/5
+  loo_panmictic  rho=2e-06   n= 8 K=  55.0 K_hat=  53.9 ratio 0.97 (0.76-1.49) covered 8/8
+  loo_panmictic  rho=8e-06   n= 8 K= 225.1 K_hat= 214.7 ratio 0.94 (0.76-1.13) covered 7/8
+  loo_panmictic  rho=3e-05   n= 8 K= 778.1 K_hat= 807.9 ratio 1.04 (0.99-1.19) covered 8/8
+  loo_panmictic  rho=all     n=24 K= 352.8 K_hat= 358.8 ratio 0.98 (0.76-1.49) covered 23/24
+  mutgamma_a0.2  rho=3.5e-06 n= 6 K= 108.5 K_hat= 146.5 ratio 1.36 (1.05-1.48) covered 1/6
+  mutgamma_a0.2  rho=all     n= 6 K= 108.5 K_hat= 146.5 ratio 1.36 (1.05-1.48) covered 1/6
+  mutgamma_a0.5  rho=3.3e-06 n= 3 K= 107.0 K_hat= 126.4 ratio 1.17 (0.97-1.44) covered 2/3
+  mutgamma_a0.5  rho=all     n= 3 K= 107.0 K_hat= 126.4 ratio 1.17 (0.97-1.44) covered 2/3
+wrote results/tables/validity_sweep_interim45.csv and results/tables/validity_sweep_interim45_summary.csv

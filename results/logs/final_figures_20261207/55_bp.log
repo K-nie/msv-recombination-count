@@ -1,0 +1,12 @@
+- The project is out-of-sync -- use `renv::status()` for details.
+Warning message:
+package 'dplyr' was built under R version 4.4.3 
+Warning message:
+A numeric `legend.position` argument in `theme()` was deprecated in ggplot2
+3.5.0.
+i Please use the `legend.position.inside` argument of `theme()` instead. 
+         model K_hat_figure_933 K_hat_table lo95 hi95
+1    dirichlet         86.61023        86.6 81.0 92.8
+2 dirichlet_fp         47.81197        47.8 36.5 56.5
+R version 4.4.2 (2024-10-31) | ggplot2 3.5.2 
+55_bp exit 0

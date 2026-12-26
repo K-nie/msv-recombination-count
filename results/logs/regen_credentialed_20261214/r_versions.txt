@@ -1,0 +1,2 @@
+- The project is out-of-sync -- use `renv::status()` for details.
+R 4.4.2 | ggplot2 3.5.2 | ggtree 3.14.0 | ape 5.8.1 | phangorn 2.12.1 | libs: ./renv/library/macos/R-4.4/x86_64-apple-darwin20 ; CACHE/org.R-project.R/R/renv/sandbox/macos/R-4.4/x86_64-apple-darwin20/2edc1867 ; ./renv/library-audit 

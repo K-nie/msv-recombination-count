@@ -1,0 +1,8 @@
+host: a worker node  start: 2026-12-20T01:42:36-06:00
+python 3.11.18 numpy 2.4.6 scipy 1.17.1 dendropy 5.1.3
+591f196cc35fd9adb0c8cc0df79f4b88  34_threshold_depth_simulation.py
+59e88b714b0e6391086d4660cd4c9b5e  31_module_combination_theory.py
+413c535bea4a42c910640d57c045e25a  msv_timetree.nex
+4ead9fd67bbe0b320527c7f9dfb3ef23  msv_935.aln.fasta
+attempted 18000 retained 2014 batches 15
+end: 2026-12-20T04:05:28-06:00

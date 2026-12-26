@@ -1,0 +1,5 @@
+criterion,model,K_hat_grid_933,K_hat_table,rel_diff,spurious_grid,spurious_table,ok
+signature_exact,dirichlet,92.44,92.4,0.0004,0.0,0.0,True
+signature_exact,dirichlet_fp,52.43,52.5,0.0013,32.2,32.2,True
+bp_bin_50nt,dirichlet,86.61,86.6,0.0001,0.0,0.0,True
+bp_bin_50nt,dirichlet_fp,47.81,47.8,0.0003,25.2,25.2,True

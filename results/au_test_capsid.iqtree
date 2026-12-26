@@ -1,0 +1,293 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: part_cp.fasta
+Type of analysis: tree reconstruction
+Random seed number: 667686
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 96 sequences with 1227 nucleotide sites
+Number of constant sites: 702 (= 57.2127% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 702 (= 57.2127% of all sites)
+Number of parsimony informative sites: 430
+Number of distinct site patterns: 499
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: GTR+F+G4
+
+Rate parameter R:
+
+  A-C: 1.0810
+  A-G: 1.1564
+  A-T: 1.2696
+  C-G: 0.7479
+  C-T: 2.8449
+  G-T: 1.0000
+
+State frequencies: (empirical counts from alignment)
+
+  pi(A) = 0.2396
+  pi(C) = 0.2557
+  pi(G) = 0.2753
+  pi(T) = 0.2293
+
+Rate matrix Q:
+
+  A   -0.8951    0.2793    0.3217    0.2941
+  C    0.2617    -1.129    0.2081    0.6591
+  G      0.28    0.1932   -0.7048    0.2317
+  T    0.3074    0.7349    0.2782     -1.32
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.3364
+
+ Category  Relative_rate  Proportion
+  1         0.00871        0.25
+  2         0.133          0.25
+  3         0.6522         0.25
+  4         3.206          0.25
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+STARTING TREE
+-------------
+
+Log-likelihood of the tree: -10027.9052 (s.e. 330.8064)
+Unconstrained log-likelihood (without tree): -5158.9189
+Number of free parameters (#branches + #model parameters): 166
+Akaike information criterion (AIC) score: 20387.8104
+Corrected Akaike information criterion (AICc) score: 20440.1160
+Bayesian information criterion (BIC) score: 21236.4567
+
+Total tree length (sum of branch lengths): 1.5463
+Sum of internal branch lengths: 0.9851 (63.7083% of tree length)
+
+WARNING: 10 near-zero internal branches (<0.0008) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'KM230012_unassigned_c8_grass' is drawn at root
+
++**KM230012_unassigned_c8_grass
+|
+|                 +**KM230011_unassigned_c8_maize
+|              +**|
+|              |  |           +**KM229998_unassigned_c8_grass
+|              |  |        +--|
+|              |  |        |  +**KM229985_unassigned_c8_grass
+|              |  |     +**|
+|              |  |     |  +--KM229986_unassigned_c8_grass
+|              |  |  +--|
+|              |  |  |  |  +**KM229983_unassigned_c8_grass
+|              |  |  |  +--|
+|              |  |  |     +--KM229978_unassigned_c8_grass
+|              |  +--|
+|              |     |                 +--EU628622_MSVC_c5_NA
+|              |     |              +--|
+|              |     |              |  |  +**KM229938_MSVC_c5_grass
+|              |     |              |  +--|
+|              |     |              |     +**KM229937_MSVC_c5_grass
+|              |     |           +--|
+|              |     |           |  +--KM229936_MSVC_c5_grass
+|              |     |        +--|
+|              |     |        |  |  +--EU628642_MSVK_c6_grass
+|              |     |        |  +--|
+|              |     |        |     |  +**KM229941_MSVK_c6_grass
+|              |     |        |     +--|
+|              |     |        |        +--KM229940_MSVK_c6_grass
+|              |     |     +--|
+|              |     |     |  +--EU628643_MSVK_c6_grass
+|              |     |  +--|
+|              |     |  |  |                      +--EU628623_MSVE_c4_NA
+|              |     |  |  |                   +--|
+|              |     |  |  |                   |  |     +**KM229977_MSVE_c4_grass
+|              |     |  |  |                   |  |  +**|
+|              |     |  |  |                   |  |  |  +--KM229975_MSVE_c4_grass
+|              |     |  |  |                   |  +--|
+|              |     |  |  |                   |     +--KM229976_MSVE_c4_grass
+|              |     |  |  |                +--|
+|              |     |  |  |                |  |  +--EU628626_MSVE_c4_grass
+|              |     |  |  |                |  +--|
+|              |     |  |  |                |     +--EU628625_MSVE_c4_NA
+|              |     |  |  |             +--|
+|              |     |  |  |             |  +--EU628624_MSVE_c4_grass
+|              |     |  |  |          +--|
+|              |     |  |  |          |  |  +--EU628641_MSVJ_c2_grass
+|              |     |  |  |          |  +--|
+|              |     |  |  |          |     +--KM229942_MSVJ_c2_grass
+|              |     |  |  |       +--|
+|              |     |  |  |       |  |     +--EU628640_MSVI_c3_grass
+|              |     |  |  |       |  +-----|
+|              |     |  |  |       |        +--EU628639_MSVI_c3_grass
+|              |     |  |  +-------|
+|              |     |  |          |               +-----EU628638_MSVH_c18_grass
+|              |     |  |          +---------------|
+|              |     |  |                          |                                                    +--OR258402_MSVG_c9_grass
+|              |     |  |                          |                                                 +--|
+|              |     |  |                          |                                                 |  +**OR258401_MSVG_c9_grass
+|              |     |  |                          |                                              +**|
+|              |     |  |                          |                                              |  +--EU628635_MSVG_c9_grass
+|              |     |  |                          |                                           +**|
+|              |     |  |                          |                                           |  +--EU628636_MSVG_c9_grass
+|              |     |  |                          |                                        +--|
+|              |     |  |                          |                                        |  |        +--OR258400_MSVG_c9_grass
+|              |     |  |                          |                                        |  |     +--|
+|              |     |  |                          |                                        |  |     |  |  +--EU628634_MSVG_c9_grass
+|              |     |  |                          |                                        |  |     |  +--|
+|              |     |  |                          |                                        |  |     |     +--EU628632_MSVG_c9_grass
+|              |     |  |                          |                                        |  |  +**|
+|              |     |  |                          |                                        |  |  |  +--EU628637_MSVG_c9_grass
+|              |     |  |                          |                                        |  +--|
+|              |     |  |                          |                                        |     +--EU628631_MSVG_c9_grass
+|              |     |  |                          |                                     +--|
+|              |     |  |                          |                                     |  +--EU628633_MSVG_c9_grass
+|              |     |  |                          |                                  +--|
+|              |     |  |                          |                                  |  +--OR258398_MSVG_c9_grass
+|              |     |  |                          |                              +---|
+|              |     |  |                          |                              |   +--KM229943_MSVG_c9_grass
+|              |     |  |                          |                     +--------|
+|              |     |  |                          |                     |        |              +--EU628627_MSVF_c11_NA
+|              |     |  |                          |                     |        |           +--|
+|              |     |  |                          |                     |        |           |  +--EU628630_MSVF_c10_grass
+|              |     |  |                          |                     |        |        +--|
+|              |     |  |                          |                     |        |        |  +--KM229972_MSVF_c10_grass
+|              |     |  |                          |                     |        |     +--|
+|              |     |  |                          |                     |        |     |  +--KM229974_MSVF_c10_grass
+|              |     |  |                          |                     |        |  +--|
+|              |     |  |                          |                     |        |  |  +--KM229944_MSVF_c10_grass
+|              |     |  |                          |                     |        +--|
+|              |     |  |                          |                     |           |  +--KM229957_MSVF_c10_grass
+|              |     |  |                          |                     |           +--|
+|              |     |  |                          |                     |              |  +--KM229965_MSVF_c10_grass
+|              |     |  |                          |                     |              +--|
+|              |     |  |                          |                     |                 +--KM229964_MSVF_c10_grass
+|              |     |  |                          |                 +---|
+|              |     |  |                          |                 |   +**KM230025_MSVB_c14_grass
+|              |     |  |                          |              +--|
+|              |     |  |                          |              |  |                    +--ON193577_MSVA_c12_maize
+|              |     |  |                          |              |  |                 +--|
+|              |     |  |                          |              |  |                 |  +--FJ882101_MSVA_c12_maize
+|              |     |  |                          |              |  |              +--|
+|              |     |  |                          |              |  |              |  |        +--KY304920_MSVA_c12_maize
+|              |     |  |                          |              |  |              |  |     +--|
+|              |     |  |                          |              |  |              |  |     |  +--KY304848_MSVA_c12_maize
+|              |     |  |                          |              |  |              |  |  +--|
+|              |     |  |                          |              |  |              |  |  |  +--KY311935_MSVA_c12_maize
+|              |     |  |                          |              |  |              |  +--|
+|              |     |  |                          |              |  |              |     +--HQ693327_MSVA_c12_maize
+|              |     |  |                          |              |  |           +--|
+|              |     |  |                          |              |  |           |  |  +--HQ693436_MSVA_c13_grass
+|              |     |  |                          |              |  |           |  +--|
+|              |     |  |                          |              |  |           |     +--EU628573_MSVA_c13_NA
+|              |     |  |                          |              |  |        +--|
+|              |     |  |                          |              |  |        |  +--KY618118_MSVA_c12_maize
+|              |     |  |                          |              |  |     +--|
+|              |     |  |                          |              |  |     |  +--KY618088_MSVA_c12_maize
+|              |     |  |                          |              |  |  +--|
+|              |     |  |                          |              |  |  |  +--FJ882109_MSVA_c13_maize
+|              |     |  |                          |              |  +--|
+|              |     |  |                          |              |     +--KY618119_MSVA_c13_maize
+|              |     |  |                          |           +--|
+|              |     |  |                          |           |  +--KM230023_MSVB_c14_grass
+|              |     |  |                          |        +--|
+|              |     |  |                          |        |  +--KM230027_MSVB_c14_grass
+|              |     |  |                          |     +--|
+|              |     |  |                          |     |  +--KM230020_MSVB_c16_grass
+|              |     |  |                          +-----|
+|              |     |  |                                |        +**EU628612_MSVB_c15_grass
+|              |     |  |                                |     +--|
+|              |     |  |                                |     |  +--EU628610_MSVB_c15_grass
+|              |     |  |                                |  +--|
+|              |     |  |                                |  |  +--EU628613_MSVB_c15_grass
+|              |     |  |                                +--|
+|              |     |  |                                   |     +--KM230014_MSVB_c16_grass
+|              |     |  |                                   |  +--|
+|              |     |  |                                   |  |  +--EU628605_MSVB_c16_grass
+|              |     |  |                                   +--|
+|              |     |  |                                      |     +--EU628608_MSVB_c16_NA
+|              |     |  |                                      |  +--|
+|              |     |  |                                      |  |  +--KM230013_MSVB_c16_grass
+|              |     |  |                                      +--|
+|              |     |  |                                         +--EU628592_MSVB_c16_grass
+|              |     +--|
+|              |        +--EU628644_MSVK_c6_grass
+|           +**|
+|           |  +--KM229997_unassigned_c8_maize
+|        +**|
+|        |  |  +--KM230003_unassigned_c8_grass
+|        |  +--|
+|        |     +**KM230000_unassigned_c8_grass
+|     +**|
+|     |  +**KM230010_unassigned_c8_maize
+|  +**|
+|  |  +--KM230008_unassigned_c8_maize
++--|
+|  |  +--KM230005_unassigned_c8_maize
+|  +--|
+|     +--KM229993_unassigned_c8_grass
+|
++**KM229988_unassigned_c8_grass
+
+Tree in newick format:
+
+(KM230012_unassigned_c8_grass:0.0000010000,((((((KM230011_unassigned_c8_maize:0.0000010000,((((KM229998_unassigned_c8_grass:0.0000010000,KM229985_unassigned_c8_grass:0.0000010000):0.0044978115,KM229986_unassigned_c8_grass:0.0026935474):0.0000025916,(KM229983_unassigned_c8_grass:0.0000010000,KM229978_unassigned_c8_grass:0.0008925500):0.0017866004):0.0008637561,((((((EU628622_MSVC_c5_NA:0.0027453922,(KM229938_MSVC_c5_grass:0.0000010000,KM229937_MSVC_c5_grass:0.0000010000):0.0026993361):0.0066447309,KM229936_MSVC_c5_grass:0.0090847975):0.0177274545,(EU628642_MSVK_c6_grass:0.0064196037,(KM229941_MSVK_c6_grass:0.0000010000,KM229940_MSVK_c6_grass:0.0009015447):0.0017730574):0.0073891555):0.0018586743,EU628643_MSVK_c6_grass:0.0049008972):0.0123141521,((((((EU628623_MSVE_c4_NA:0.0009084445,((KM229977_MSVE_c4_grass:0.0000010000,KM229975_MSVE_c4_grass:0.0027158991):0.0000010000,KM229976_MSVE_c4_grass:0.0036285685):0.0064074822):0.0027061771,(EU628626_MSVE_c4_grass:0.0018190564,EU628625_MSVE_c4_NA:0.0018135384):0.0027661932):0.0084934852,EU628624_MSVE_c4_grass:0.0037160989):0.0296531022,(EU628641_MSVJ_c2_grass:0.0150177480,KM229942_MSVJ_c2_grass:0.0133168141):0.0165109478):0.0197394194,(EU628640_MSVI_c3_grass:0.0028853491,EU628639_MSVI_c3_grass:0.0043741151):0.0662509361):0.0173518861,(EU628638_MSVH_c18_grass:0.0651152849,((((((((((((((OR258402_MSVG_c9_grass:0.0008864756,OR258401_MSVG_c9_grass:0.0000010000):0.0017811518,EU628635_MSVG_c9_grass:0.0035689347):0.0000010000,EU628636_MSVG_c9_grass:0.0044600401):0.0000010000,(((OR258400_MSVG_c9_grass:0.0008953999,(EU628634_MSVG_c9_grass:0.0026752203,EU628632_MSVG_c9_grass:0.0017884253):0.0017845056):0.0017890516,EU628637_MSVG_c9_grass:0.0081490502):0.0000010000,EU628631_MSVG_c9_grass:0.0044767571):0.0017731664):0.0009651625,EU628633_MSVG_c9_grass:0.0061797092):0.0009188630,OR258398_MSVG_c9_grass:0.0045346182):0.0048267680,KM229943_MSVG_c9_grass:0.0311769377):0.0441303536,(((((EU628627_MSVF_c11_NA:0.0078193421,EU628630_MSVF_c10_grass:0.0040686979):0.0017458319,KM229972_MSVF_c10_grass:0.0022551715):0.0013191828,KM229974_MSVF_c10_grass:0.0064122559):0.0072463415,KM229944_MSVF_c10_grass:0.0011754009):0.0048876640,(KM229957_MSVF_c10_grass:0.0045981070,(KM229965_MSVF_c10_grass:0.0009826568,KM229964_MSVF_c10_grass:0.0053490767):0.0009255933):0.0049662930):0.0378975552):0.0928840887,KM230025_MSVB_c14_grass:0.0000027823):0.0451930375,(((((((ON193577_MSVA_c12_maize:0.0290216438,FJ882101_MSVA_c12_maize:0.0074585161):0.0074581408,(((KY304920_MSVA_c12_maize:0.0148845488,KY304848_MSVA_c12_maize:0.0055229680):0.0009227521,KY311935_MSVA_c12_maize:0.0214890886):0.0008442322,HQ693327_MSVA_c12_maize:0.0074058165):0.0028228488):0.0112476036,(HQ693436_MSVA_c13_grass:0.0063773383,EU628573_MSVA_c13_NA:0.0074222195):0.0101191919):0.0020380040,KY618118_MSVA_c12_maize:0.0143708847):0.0026464515,KY618088_MSVA_c12_maize:0.0062719399):0.0126916973,FJ882109_MSVA_c13_maize:0.0159679657):0.0049899768,KY618119_MSVA_c13_maize:0.0258921155):0.0271894691):0.0047839096,KM230023_MSVB_c14_grass:0.0271772719):0.0037553130,KM230027_MSVB_c14_grass:0.0216239364):0.0127979151,KM230020_MSVB_c16_grass:0.0244064045):0.0048371781,(((EU628612_MSVB_c15_grass:0.0007519976,EU628610_MSVB_c15_grass:0.0094325724):0.0086250383,EU628613_MSVB_c15_grass:0.0113377114):0.0158532696,((KM230014_MSVB_c16_grass:0.0076350205,EU628605_MSVB_c16_grass:0.0084879614):0.0023181102,((EU628608_MSVB_c16_NA:0.0035432928,KM230013_MSVB_c16_grass:0.0083607967):0.0026499157,EU628592_MSVB_c16_grass:0.0060861241):0.0056213791):0.0106770601):0.0016525974):0.0667978016):0.1614705115):0.0803355007):0.0051223143,EU628644_MSVK_c6_grass:0.0101571736):0.0327820972):0.0027190260):0.0000010000,KM229997_unassigned_c8_maize:0.0008932478):0.0000010000,(KM230003_unassigned_c8_grass:0.0008921959,KM230000_unassigned_c8_grass:0.0000010000):0.0008918981):0.0000010000,KM230010_unassigned_c8_maize:0.0000010000):0.0000010000,KM230008_unassigned_c8_maize:0.0008915900):0.0000010000,(KM230005_unassigned_c8_maize:0.0024234012,KM229993_unassigned_c8_grass:0.0033626453):0.0013642993):0.0017859417,KM229988_unassigned_c8_grass:0.0000010000);
+
+
+USER TREES
+----------
+
+See au_cp.trees for trees with branch lengths.
+
+Tree      logL    deltaL  bp-RELL    p-KH     p-SH       c-ELW       p-AU
+-------------------------------------------------------------------------
+  1 -10005.35888       0       1 +      1 +      1 +         1 +        1 + 
+  2 -11406.59709  1401.2       0 -      0 -      0 -         0 - 2.23e-05 - 
+
+deltaL  : logL difference from the maximal logl in the set.
+bp-RELL : bootstrap proportion using RELL method (Kishino et al. 1990).
+p-KH    : p-value of one sided Kishino-Hasegawa test (1989).
+p-SH    : p-value of Shimodaira-Hasegawa test (2000).
+c-ELW   : Expected Likelihood Weight (Strimmer & Rambaut 2002).
+p-AU    : p-value of approximately unbiased (AU) test (Shimodaira, 2002).
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+All tests performed 10000 resamplings using the RELL method.
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t au_cp.treefile -m "GTR{1.08098,1.15643,1.2696,0.747937,2.84489}+F{0.239631,0.255712,0.275347,0.229311}+G4{0.336427}" --length 1227
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s part_cp.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s part_cp.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Dec  4 05:10:40 2026
+Total CPU time used: 0.45 seconds (0h:0m:0s)
+Total wall-clock time used: 1.18 seconds (0h:0m:1s)
+

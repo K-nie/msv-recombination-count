@@ -1,0 +1,12 @@
+# Build an R environment on the cluster (no R on PATH, no module system).
+universe              = vanilla
+executable            = build_py_env.sh
+should_transfer_files = NO
+output                = logs/build_py_env.out
+error                 = logs/build_py_env.err
+log                   = logs/condor.log
+request_cpus          = 1
+request_memory        = 4GB
+request_disk          = 8GB
+requirements          = (OpSys == "LINUX") && (Arch == "X86_64")
+queue

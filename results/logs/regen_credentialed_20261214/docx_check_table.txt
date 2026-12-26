@@ -1,0 +1,7 @@
+file | images (old/new) | images with credentials (new) | AI text in docProps (new) | creator / lastModifiedBy (new) | paragraphs (old/new) | body text identical
+v40/12_manuscript_v40_lines.docx | 8/8 | 0 | none | '' / '(absent)' | 367/367 | True
+v40/14_supplementary_v40_lines.docx | 7/7 | 0 | none | '' / '(absent)' | 742/742 | True
+v41_derivations/12_manuscript_v41_derivations_lines.docx | 8/8 | 0 | none | '' / '(absent)' | 369/369 | True
+v41_derivations/14_supplementary_v41_derivations_lines.docx | 7/7 | 0 | none | '' / '(absent)' | 891/891 | True
+v41/12_manuscript_v41_lines.docx | 8/8 | 0 | none | '' / '(absent)' | 369/369 | True
+v41/14_supplementary_v41_lines.docx | 7/7 | 0 | none | '' / '(absent)' | 891/891 | True

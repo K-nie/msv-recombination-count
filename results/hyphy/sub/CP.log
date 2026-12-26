@@ -1,0 +1,233 @@
+IQ-TREE version 3.1.4 for Linux ARM 64-bit built Sep 29 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    analysis-host (SSE4.2, 7 GB RAM)
+Command: iqtree -s CP.fna -m GTR+F+G4 -T 4 --prefix CP --quiet -redo
+Seed:    26918 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Sat Dec  5 00:04:42 2026
+Kernel:  SSE2 - 4 threads (4 CPU cores detected)
+
+Reading alignment file CP.fna ... Fasta format detected
+Reading fasta file: done in 0.000938177 secs using 59.69% CPU
+Alignment most likely contains DNA/RNA sequences
+Constructing alignment: done in 0.00079298 secs using 212.6% CPU
+Alignment has 96 sequences with 732 columns, 296 distinct patterns
+265 parsimony-informative, 52 singleton sites, 415 constant sites
+                              Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 1.90735e-05 secs using 167.8% CPU
+   1  OR258402_MSVG_c9_grass          0.00%    passed     92.22%
+   2  OR258401_MSVG_c9_grass          0.00%    passed     92.22%
+   3  OR258400_MSVG_c9_grass          0.00%    passed     96.19%
+   4  OR258398_MSVG_c9_grass          0.00%    passed     96.10%
+   5  ON193577_MSVA_c12_maize         0.00%    passed     75.30%
+   6  KY618119_MSVA_c13_maize         0.00%    passed     93.84%
+   7  KY618118_MSVA_c12_maize         0.00%    passed     88.89%
+   8  KY618088_MSVA_c12_maize         0.00%    passed     97.21%
+   9  HQ693436_MSVA_c13_grass         0.00%    passed     94.30%
+  10  HQ693327_MSVA_c12_maize         0.00%    passed     94.00%
+  11  EU628623_MSVE_c4_NA             0.00%    passed     89.19%
+  12  FJ882109_MSVA_c13_maize         0.00%    passed     87.85%
+  13  FJ882101_MSVA_c12_maize         0.00%    passed     65.14%
+  14  EU628644_MSVK_c6_grass          0.00%    passed     97.69%
+  15  EU628643_MSVK_c6_grass          0.00%    passed     94.14%
+  16  EU628642_MSVK_c6_grass          0.00%    passed     97.06%
+  17  EU628641_MSVJ_c2_grass          0.00%    passed     91.54%
+  18  EU628640_MSVI_c3_grass          0.00%    passed     98.50%
+  19  EU628639_MSVI_c3_grass          0.00%    passed     95.50%
+  20  EU628638_MSVH_c18_grass         0.00%    passed     97.75%
+  21  EU628637_MSVG_c9_grass          0.00%    passed     94.59%
+  22  EU628636_MSVG_c9_grass          0.00%    passed     90.12%
+  23  EU628635_MSVG_c9_grass          0.00%    passed     95.52%
+  24  EU628634_MSVG_c9_grass          0.00%    passed     93.42%
+  25  EU628633_MSVG_c9_grass          0.00%    passed     88.65%
+  26  EU628632_MSVG_c9_grass          0.00%    passed     93.42%
+  27  EU628631_MSVG_c9_grass          0.00%    passed     93.83%
+  28  EU628630_MSVF_c10_grass         0.00%    passed     90.16%
+  29  EU628627_MSVF_c11_NA            0.00%    passed     93.20%
+  30  EU628626_MSVE_c4_grass          0.00%    passed     92.06%
+  31  EU628625_MSVE_c4_NA             0.00%    passed     91.89%
+  32  EU628624_MSVE_c4_grass          0.00%    passed     95.44%
+  33  EU628622_MSVC_c5_NA             0.00%    passed     90.80%
+  34  EU628613_MSVB_c15_grass         0.00%    passed     83.13%
+  35  EU628612_MSVB_c15_grass         0.00%    passed     92.03%
+  36  EU628610_MSVB_c15_grass         0.00%    passed     96.75%
+  37  EU628608_MSVB_c16_NA            0.00%    passed     96.12%
+  38  EU628605_MSVB_c16_grass         0.00%    passed     96.13%
+  39  EU628592_MSVB_c16_grass         0.00%    passed     95.90%
+  40  EU628573_MSVA_c13_NA            0.00%    passed     95.30%
+  41  KY304920_MSVA_c12_maize         0.00%    passed     86.10%
+  42  KY304848_MSVA_c12_maize         0.00%    passed     91.07%
+  43  KY311935_MSVA_c12_maize         0.00%    passed     94.85%
+  44  KM230027_MSVB_c14_grass         0.00%    passed     99.95%
+  45  KM230025_MSVB_c14_grass         0.00%    passed     99.04%
+  46  KM230023_MSVB_c14_grass         0.00%    passed     99.36%
+  47  KM230020_MSVB_c16_grass         0.00%    passed     95.79%
+  48  KM230014_MSVB_c16_grass         0.00%    passed     90.99%
+  49  KM230013_MSVB_c16_grass         0.00%    passed     88.68%
+  50  KM230012_unassigned_c8_grass    0.00%    passed     99.71%
+  51  KM230011_unassigned_c8_maize    0.00%    passed     99.06%
+  52  KM230010_unassigned_c8_maize    0.00%    passed     99.06%
+  53  KM230009_unassigned_c8_maize    0.00%    passed     99.06%
+  54  KM230008_unassigned_c8_maize    0.00%    passed     98.24%
+  55  KM230007_unassigned_c8_maize    0.00%    passed     99.06%
+  56  KM230006_unassigned_c8_grass    0.00%    passed     99.06%
+  57  KM230005_unassigned_c8_maize    0.00%    passed     99.71%
+  58  KM230004_unassigned_c8_maize    0.00%    passed     99.06%
+  59  KM230003_unassigned_c8_grass    0.00%    passed     99.06%
+  60  KM230002_unassigned_c8_grass    0.00%    passed     99.06%
+  61  KM230001_unassigned_c8_grass    0.00%    passed     99.06%
+  62  KM230000_unassigned_c8_grass    0.00%    passed     99.36%
+  63  KM229999_unassigned_c8_maize    0.00%    passed     99.06%
+  64  KM229998_unassigned_c8_grass    0.00%    passed     98.90%
+  65  KM229997_unassigned_c8_maize    0.00%    passed     99.06%
+  66  KM229996_unassigned_c8_maize    0.00%    passed     99.06%
+  67  KM229995_unassigned_c8_maize    0.00%    passed     99.06%
+  68  KM229994_unassigned_c8_grass    0.00%    passed     99.06%
+  69  KM229993_unassigned_c8_grass    0.00%    passed     97.67%
+  70  KM229992_unassigned_c8_grass    0.00%    passed     99.06%
+  71  KM229991_unassigned_c8_grass    0.00%    passed     99.06%
+  72  KM229990_unassigned_c8_maize    0.00%    passed     99.06%
+  73  KM229989_unassigned_c8_grass    0.00%    passed     99.06%
+  74  KM229988_unassigned_c8_grass    0.00%    passed     99.71%
+  75  KM229987_unassigned_c8_grass    0.00%    passed     99.06%
+  76  KM229986_unassigned_c8_grass    0.00%    passed     99.86%
+  77  KM229985_unassigned_c8_grass    0.00%    passed     98.90%
+  78  KM229984_unassigned_c8_grass    0.00%    passed     99.06%
+  79  KM229983_unassigned_c8_grass    0.00%    passed     98.92%
+  80  KM229978_unassigned_c8_grass    0.00%    passed     98.92%
+  81  KM229977_MSVE_c4_grass          0.00%    passed     94.28%
+  82  KM229976_MSVE_c4_grass          0.00%    passed     94.28%
+  83  KM229975_MSVE_c4_grass          0.00%    passed     92.80%
+  84  KM229974_MSVF_c10_grass         0.00%    passed     91.69%
+  85  KM229972_MSVF_c10_grass         0.00%    passed     95.72%
+  86  KM229965_MSVF_c10_grass         0.00%    passed     86.56%
+  87  KM229964_MSVF_c10_grass         0.00%    passed     85.09%
+  88  KM229957_MSVF_c10_grass         0.00%    passed     82.58%
+  89  KM229944_MSVF_c10_grass         0.00%    passed     97.07%
+  90  KM229943_MSVG_c9_grass          0.00%    passed     98.36%
+  91  KM229942_MSVJ_c2_grass          0.00%    passed     91.56%
+  92  KM229941_MSVK_c6_grass          0.00%    passed     92.80%
+  93  KM229940_MSVK_c6_grass          0.00%    passed     95.44%
+  94  KM229938_MSVC_c5_grass          0.00%    passed     91.70%
+  95  KM229937_MSVC_c5_grass          0.00%    passed     91.70%
+  96  KM229936_MSVC_c5_grass          0.00%    passed     94.28%
+****  TOTAL                           0.00%  0 sequences failed composition chi2 test (p-value<5%; df=3)
+NOTE: OR258401_MSVG_c9_grass is identical to OR258402_MSVG_c9_grass but kept for subsequent analysis
+NOTE: KM229988_unassigned_c8_grass is identical to KM230012_unassigned_c8_grass but kept for subsequent analysis
+NOTE: KM230010_unassigned_c8_maize is identical to KM230011_unassigned_c8_maize but kept for subsequent analysis
+NOTE: KM229985_unassigned_c8_grass is identical to KM229998_unassigned_c8_grass but kept for subsequent analysis
+NOTE: KM229978_unassigned_c8_grass is identical to KM229983_unassigned_c8_grass but kept for subsequent analysis
+NOTE: KM229937_MSVC_c5_grass is identical to KM229938_MSVC_c5_grass but kept for subsequent analysis
+Checking for duplicate sequences: done in 0.00122905 secs using 290.5% CPU
+Identifying sites to remove: done in 0.000447989 secs using 290% CPU
+NOTE: 17 identical sequences (see below) will be ignored for subsequent analysis
+NOTE: KM230009_unassigned_c8_maize (identical to KM230011_unassigned_c8_maize) is ignored but added at the end
+NOTE: KM230007_unassigned_c8_maize (identical to KM230011_unassigned_c8_maize) is ignored but added at the end
+NOTE: KM230006_unassigned_c8_grass (identical to KM230011_unassigned_c8_maize) is ignored but added at the end
+NOTE: KM230004_unassigned_c8_maize (identical to KM230011_unassigned_c8_maize) is ignored but added at the end
+NOTE: KM230002_unassigned_c8_grass (identical to KM230011_unassigned_c8_maize) is ignored but added at the end
+NOTE: KM230001_unassigned_c8_grass (identical to KM230011_unassigned_c8_maize) is ignored but added at the end
+NOTE: KM229999_unassigned_c8_maize (identical to KM230011_unassigned_c8_maize) is ignored but added at the end
+NOTE: KM229997_unassigned_c8_maize (identical to KM230011_unassigned_c8_maize) is ignored but added at the end
+NOTE: KM229996_unassigned_c8_maize (identical to KM230011_unassigned_c8_maize) is ignored but added at the end
+NOTE: KM229995_unassigned_c8_maize (identical to KM230011_unassigned_c8_maize) is ignored but added at the end
+NOTE: KM229994_unassigned_c8_grass (identical to KM230011_unassigned_c8_maize) is ignored but added at the end
+NOTE: KM229992_unassigned_c8_grass (identical to KM230011_unassigned_c8_maize) is ignored but added at the end
+NOTE: KM229991_unassigned_c8_grass (identical to KM230011_unassigned_c8_maize) is ignored but added at the end
+NOTE: KM229990_unassigned_c8_maize (identical to KM230011_unassigned_c8_maize) is ignored but added at the end
+NOTE: KM229989_unassigned_c8_grass (identical to KM230011_unassigned_c8_maize) is ignored but added at the end
+NOTE: KM229987_unassigned_c8_grass (identical to KM230011_unassigned_c8_maize) is ignored but added at the end
+NOTE: KM229984_unassigned_c8_grass (identical to KM230011_unassigned_c8_maize) is ignored but added at the end
+Alignment was printed to CP.uniqueseq.phy
+
+For your convenience alignment with unique sequences printed to CP.uniqueseq.phy
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.003 seconds
+
+NOTE: 3 MB RAM (0 GB) is required!
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -5968.332
+2. Current log-likelihood: -5789.468
+3. Current log-likelihood: -5785.758
+Optimal log-likelihood: -5785.745
+Rate parameters:  A-C: 0.95569  A-G: 1.02992  A-T: 0.79537  C-G: 0.60193  C-T: 2.68936  G-T: 1.00000
+Base frequencies:  A: 0.249  C: 0.265  G: 0.289  T: 0.197
+Gamma shape alpha: 0.331
+Parameters optimization took 3 rounds (0.061 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.0036788 secs using 392.9% CPU
+Computing ML distances took 0.004068 sec (of wall-clock time) 0.015601 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 0.000145912 secs using 324.2% CPU
+Constructing RapidNJ tree: done in 0.00242901 secs using 143.8% CPU
+Computing RapidNJ tree took 0.003156 sec (of wall-clock time) 0.004916 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -5843.109
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 0.235 second
+Computing log-likelihood of 98 initial trees ... 0.325 seconds
+Current best score: -5777.992
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -5773.308
+Iteration 10 / LogL: -5774.530 / Time: 0h:0m:1s
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 14: -5772.804
+Iteration 20 / LogL: -5774.078 / Time: 0h:0m:1s
+Finish initializing candidate tree set (20)
+Current best tree score: -5772.804 / CPU time: 1.551
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 30: -5772.520
+Iteration 30 / LogL: -5772.520 / Time: 0h:0m:2s (0h:0m:8s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 31: -5770.990
+Iteration 40 / LogL: -5772.001 / Time: 0h:0m:3s (0h:0m:8s left)
+BETTER TREE FOUND at iteration 44: -5770.988
+Iteration 50 / LogL: -5770.995 / Time: 0h:0m:4s (0h:0m:9s left)
+Iteration 60 / LogL: -5772.605 / Time: 0h:0m:5s (0h:0m:8s left)
+Iteration 70 / LogL: -5771.006 / Time: 0h:0m:7s (0h:0m:7s left)
+Iteration 80 / LogL: -5779.676 / Time: 0h:0m:8s (0h:0m:6s left)
+Iteration 90 / LogL: -5776.865 / Time: 0h:0m:9s (0h:0m:5s left)
+Iteration 100 / LogL: -5771.042 / Time: 0h:0m:10s (0h:0m:4s left)
+Iteration 110 / LogL: -5771.325 / Time: 0h:0m:11s (0h:0m:3s left)
+Iteration 120 / LogL: -5773.307 / Time: 0h:0m:12s (0h:0m:2s left)
+Iteration 130 / LogL: -5771.340 / Time: 0h:0m:14s (0h:0m:1s left)
+Iteration 140 / LogL: -5772.651 / Time: 0h:0m:15s (0h:0m:0s left)
+TREE SEARCH COMPLETED AFTER 145 ITERATIONS / Time: 0h:0m:15s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -5770.988
+Optimal log-likelihood: -5770.986
+Rate parameters:  A-C: 0.95437  A-G: 1.01590  A-T: 0.79555  C-G: 0.61205  C-T: 2.68307  G-T: 1.00000
+Base frequencies:  A: 0.249  C: 0.265  G: 0.289  T: 0.197
+Gamma shape alpha: 0.329
+Parameters optimization took 1 rounds (0.013 sec)
+BEST SCORE FOUND : -5770.986
+Total tree length: 1.657
+
+Total number of iterations: 145
+CPU time used for tree search: 60.723 sec (0h:1m:0s)
+Wall-clock time used for tree search: 15.538 sec (0h:0m:15s)
+Total CPU time used: 61.226 sec (0h:1m:1s)
+Total wall-clock time used: 15.680 sec (0h:0m:15s)
+
+Analysis results written to: 
+  IQ-TREE report:                CP.iqtree
+  Maximum-likelihood tree:       CP.treefile
+  Likelihood distances:          CP.mldist
+  Screen log file:               CP.log
+
+ERROR: Cannot remove file CP.ckp.gz

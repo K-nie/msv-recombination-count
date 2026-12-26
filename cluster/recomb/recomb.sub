@@ -1,0 +1,39 @@
+# One 3SEQ screen per subsample replicate, one job each.
+#
+#   condor_submit recomb.sub
+#
+# Resources are set from measurement, not guesswork: the 700^3 p-value table
+# is 436 MB resident (measured on the local runs), so 2 GB covers the table,
+# the alignment and 3SEQ's own structures with room to spare. A 700-genome
+# replicate tests 3.4e8 triplets and the measured single-core throughput is
+# about 1e5 triplets per second, so roughly one hour per job.
+
+universe                = vanilla
+executable              = run_3seq.sh
+arguments               = $(tag)
+
+should_transfer_files   = YES
+when_to_transfer_output = ON_EXIT
+transfer_input_files    = fasta/$(tag).fasta
+transfer_output_files   = $(tag)
+
+output                  = logs/$(tag).out
+error                   = logs/$(tag).err
+log                     = logs/condor.log
+
+request_cpus            = 1
+request_memory          = 2GB
+request_disk            = 4GB
+
+# A replicate that dies is retried twice, then left held for inspection
+# rather than silently dropped: a missing replicate biases the mean.
+max_retries             = 2
+
+# The bioconda build of 3SEQ dies with SIGILL on this pool's x86_64-v2 nodes
+# (observed on a worker node), so it needs at least AVX2. Microarch is advertised
+# by every slot here, which makes this a requirement rather than a retry loop.
+# 41 of the pool's unclaimed slots satisfy it at the time of writing.
+requirements            = (OpSys == "LINUX") && (Arch == "X86_64") && \
+                          (Microarch == "x86_64-v3" || Microarch == "x86_64-v4")
+
+queue tag from tags.txt

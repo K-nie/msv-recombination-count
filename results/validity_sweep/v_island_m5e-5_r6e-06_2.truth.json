@@ -1,0 +1,1 @@
+{"scenario": "island_m5e-5", "kind": "island", "mig": 5e-05, "weights": [760, 66, 38, 31, 12, 7, 5, 4, 2, 2], "n": 933, "rho_per_site": 6e-06, "mu_per_site": 1.66e-05, "replicate": 2, "seed": 20261232, "mean_pairwise_divergence": 0.06248, "segregating_sites": 1682, "true_re_events": 1575, "true_topology_changes": 93, "polymorphic_columns": 1647}

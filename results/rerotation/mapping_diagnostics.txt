@@ -1,0 +1,8 @@
+columns in the rotated alignment : 2778
+columns that map                 : 2778
+columns below 95% agreement      : 31
+rotated column 1 maps to         : 2001
+declared rotation column         : 2000
+chunks read                      : 12
+flagged sequences (rotated screen): 933
+mapped triplets written to       : results/rerotation/msv933_rerot_triplets_mapped.csv

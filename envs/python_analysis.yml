@@ -1,0 +1,31 @@
+# Pinned Python environment for this project's analysis scripts.
+#
+# Until now the Python side was whatever happened to be installed: the Homebrew
+# python for numpy/scipy work, the aim3_pc conda environment where pandas was
+# needed, and a scratch venv when a package was missing. That left
+# scripts/72_simulator_audit.py unrunnable, because it reaches scripts/34 and
+# then scripts/31, which needs dendropy, and no environment held dendropy
+# together with numpy and scipy.
+#
+# Versions are the ones the existing results were produced with, so a rebuild
+# reproduces them: numpy, scipy and pandas as in aim3_pc (confirmed 2026-12-07),
+# dendropy 5.1.3 as recorded in notes/20 and notes/27.
+#
+#   conda env create -f envs/python_analysis.yml      # or: mamba env create -f ...
+#   conda run -n msv_py python scripts/72_simulator_audit.py 20
+#
+# Not covered here: msprime work, which stays in slim_env (msprime 1.4.5,
+# tskit 1.0.4) because the simulated histories must come from that build; and
+# the R side, which is the project renv.
+name: msv_py
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11.18
+  - numpy=2.4.6
+  - scipy=1.17.1
+  - pandas=2.3.3
+  - matplotlib-base=3.11.2
+  - pip
+  - pip:
+      - DendroPy==5.1.3

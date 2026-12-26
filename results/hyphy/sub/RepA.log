@@ -1,0 +1,142 @@
+IQ-TREE version 3.1.4 for Linux ARM 64-bit built Sep 29 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    analysis-host (SSE4.2, 7 GB RAM)
+Command: iqtree -s RepA.fna -m GTR+F+G4 -T 4 --prefix RepA --quiet -redo
+Seed:    616440 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Sat Dec  5 00:07:06 2026
+Kernel:  SSE2 - 4 threads (4 CPU cores detected)
+
+Reading alignment file RepA.fna ... Fasta format detected
+Reading fasta file: done in 0.000954151 secs using 33.96% CPU
+Alignment most likely contains DNA/RNA sequences
+Constructing alignment: done in 0.000871181 secs using 321.9% CPU
+Alignment has 89 sequences with 816 columns, 371 distinct patterns
+299 parsimony-informative, 86 singleton sites, 431 constant sites
+                              Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 1.5974e-05 secs using 375.6% CPU
+   1  OR258402_MSVG_c9_grass          0.00%    passed     82.27%
+   2  OR258401_MSVG_c9_grass          0.00%    passed     90.13%
+   3  OR258400_MSVG_c9_grass          0.00%    passed     90.13%
+   4  OR258398_MSVG_c9_grass          0.00%    passed     94.47%
+   5  ON193577_MSVA_c12_maize         0.00%    passed     78.15%
+   6  KY618119_MSVA_c13_maize         0.00%    passed     91.48%
+   7  KY618118_MSVA_c12_maize         0.00%    passed     84.82%
+   8  KY618088_MSVA_c12_maize         0.00%    passed     82.34%
+   9  HQ693436_MSVA_c13_grass         0.00%    passed     73.84%
+  10  HQ693327_MSVA_c12_maize         0.00%    passed     72.59%
+  11  FJ882109_MSVA_c13_maize         0.00%    passed     82.59%
+  12  FJ882101_MSVA_c12_maize         0.00%    passed     80.63%
+  13  EU628644_MSVK_c6_grass          0.00%    passed     99.25%
+  14  EU628643_MSVK_c6_grass          0.00%    passed     94.26%
+  15  EU628642_MSVK_c6_grass          0.00%    passed     91.22%
+  16  EU628641_MSVJ_c2_grass          0.00%    passed     87.14%
+  17  EU628640_MSVI_c3_grass          0.00%    passed     59.21%
+  18  EU628639_MSVI_c3_grass          0.00%    passed     56.60%
+  19  EU628638_MSVH_c18_grass         0.00%    passed     86.83%
+  20  EU628637_MSVG_c9_grass          0.00%    passed     90.01%
+  21  EU628636_MSVG_c9_grass          0.00%    passed     87.04%
+  22  EU628635_MSVG_c9_grass          0.00%    passed     94.30%
+  23  EU628634_MSVG_c9_grass          0.00%    passed     86.61%
+  24  EU628633_MSVG_c9_grass          0.00%    passed     61.79%
+  25  EU628632_MSVG_c9_grass          0.00%    passed     90.13%
+  26  EU628631_MSVG_c9_grass          0.00%    passed     92.96%
+  27  EU628630_MSVF_c10_grass         0.00%    passed     97.24%
+  28  EU628627_MSVF_c11_NA            0.00%    passed     95.69%
+  29  EU628622_MSVC_c5_NA             0.00%    passed     73.91%
+  30  EU628613_MSVB_c15_grass         0.00%    passed     72.86%
+  31  EU628612_MSVB_c15_grass         0.00%    passed     73.44%
+  32  EU628610_MSVB_c15_grass         0.00%    passed     76.58%
+  33  EU628608_MSVB_c16_NA            0.00%    passed     93.58%
+  34  EU628605_MSVB_c16_grass         0.00%    passed     71.01%
+  35  EU628592_MSVB_c16_grass         0.00%    passed     90.85%
+  36  EU628573_MSVA_c13_NA            0.00%    passed     73.17%
+  37  KY304920_MSVA_c12_maize         0.00%    passed     64.78%
+  38  KY304848_MSVA_c12_maize         0.00%    passed     81.26%
+  39  KY311935_MSVA_c12_maize         0.00%    passed     89.05%
+  40  KM230027_MSVB_c14_grass         0.00%    passed     97.32%
+  41  KM230025_MSVB_c14_grass         0.00%    passed     99.06%
+  42  KM230023_MSVB_c14_grass         0.00%    passed     95.46%
+  43  KM230020_MSVB_c16_grass         0.00%    passed     88.89%
+  44  KM230014_MSVB_c16_grass         0.00%    passed     81.09%
+  45  KM230013_MSVB_c16_grass         0.00%    passed     94.65%
+  46  KM230012_unassigned_c8_grass    0.00%    passed     89.07%
+  47  KM230011_unassigned_c8_maize    0.00%    passed     89.59%
+  48  KM230010_unassigned_c8_maize    0.00%    passed     89.59%
+  49  KM230009_unassigned_c8_maize    0.00%    passed     89.59%
+  50  KM230008_unassigned_c8_maize    0.00%    passed     89.59%
+  51  KM230007_unassigned_c8_maize    0.00%    passed     89.59%
+  52  KM230006_unassigned_c8_grass    0.00%    passed     89.59%
+  53  KM230005_unassigned_c8_maize    0.00%    passed     88.67%
+  54  KM230004_unassigned_c8_maize    0.00%    passed     89.59%
+  55  KM230003_unassigned_c8_grass    0.00%    passed     89.59%
+  56  KM230002_unassigned_c8_grass    0.00%    passed     89.59%
+  57  KM230001_unassigned_c8_grass    0.00%    passed     89.59%
+  58  KM230000_unassigned_c8_grass    0.00%    passed     89.59%
+  59  KM229999_unassigned_c8_maize    0.00%    passed     89.59%
+  60  KM229998_unassigned_c8_grass    0.00%    passed     89.00%
+  61  KM229997_unassigned_c8_maize    0.00%    passed     89.59%
+  62  KM229996_unassigned_c8_maize    0.00%    passed     89.59%
+  63  KM229995_unassigned_c8_maize    0.00%    passed     89.59%
+  64  KM229994_unassigned_c8_grass    0.00%    passed     89.59%
+  65  KM229993_unassigned_c8_grass    0.00%    passed     89.59%
+  66  KM229992_unassigned_c8_grass    0.00%    passed     89.59%
+  67  KM229991_unassigned_c8_grass    0.00%    passed     89.59%
+  68  KM229990_unassigned_c8_maize    0.00%    passed     89.59%
+  69  KM229989_unassigned_c8_grass    0.00%    passed     92.44%
+  70  KM229988_unassigned_c8_grass    0.00%    passed     89.07%
+  71  KM229987_unassigned_c8_grass    0.00%    passed     89.59%
+  72  KM229986_unassigned_c8_grass    0.00%    passed     84.97%
+  73  KM229985_unassigned_c8_grass    0.00%    passed     89.00%
+  74  KM229984_unassigned_c8_grass    0.00%    passed     89.59%
+  75  KM229983_unassigned_c8_grass    0.00%    passed     85.62%
+  76  KM229978_unassigned_c8_grass    0.00%    passed     85.62%
+  77  KM229974_MSVF_c10_grass         0.00%    passed     82.27%
+  78  KM229972_MSVF_c10_grass         0.00%    passed     96.32%
+  79  KM229965_MSVF_c10_grass         0.00%    passed     91.25%
+  80  KM229964_MSVF_c10_grass         0.00%    passed     95.93%
+  81  KM229957_MSVF_c10_grass         0.00%    passed     99.17%
+  82  KM229944_MSVF_c10_grass         0.00%    passed     94.29%
+  83  KM229943_MSVG_c9_grass          0.00%    passed     74.93%
+  84  KM229942_MSVJ_c2_grass          0.00%    passed     57.03%
+  85  KM229941_MSVK_c6_grass          0.00%    passed     97.26%
+  86  KM229940_MSVK_c6_grass          0.00%    passed     98.19%
+  87  KM229938_MSVC_c5_grass          0.00%    passed     78.68%
+  88  KM229937_MSVC_c5_grass          0.00%    passed     78.68%
+  89  KM229936_MSVC_c5_grass          0.00%    passed     60.63%
+****  TOTAL                           0.00%  0 sequences failed composition chi2 test (p-value<5%; df=3)
+NOTE: KM229988_unassigned_c8_grass is identical to KM230012_unassigned_c8_grass but kept for subsequent analysis
+NOTE: KM230010_unassigned_c8_maize is identical to KM230011_unassigned_c8_maize but kept for subsequent analysis
+NOTE: KM229985_unassigned_c8_grass is identical to KM229998_unassigned_c8_grass but kept for subsequent analysis
+NOTE: KM229978_unassigned_c8_grass is identical to KM229983_unassigned_c8_grass but kept for subsequent analysis
+NOTE: KM229937_MSVC_c5_grass is identical to KM229938_MSVC_c5_grass but kept for subsequent analysis
+Checking for duplicate sequences: done in 0.00137997 secs using 101.5% CPU
+Identifying sites to remove: done in 0.000468969 secs using 284.7% CPU
+NOTE: 19 identical sequences (see below) will be ignored for subsequent analysis
+NOTE: KM230009_unassigned_c8_maize (identical to KM230011_unassigned_c8_maize) is ignored but added at the end
+NOTE: KM230008_unassigned_c8_maize (identical to KM230011_unassigned_c8_maize) is ignored but added at the end
+NOTE: KM230007_unassigned_c8_maize (identical to KM230011_unassigned_c8_maize) is ignored but added at the end
+NOTE: KM230006_unassigned_c8_grass (identical to KM230011_unassigned_c8_maize) is ignored but added at the end
+NOTE: KM230004_unassigned_c8_maize (identical to KM230011_unassigned_c8_maize) is ignored but added at the end
+NOTE: KM230003_unassigned_c8_grass (identical to KM230011_unassigned_c8_maize) is ignored but added at the end
+NOTE: KM230002_unassigned_c8_grass (identical to KM230011_unassigned_c8_maize) is ignored but added at the end
+NOTE: KM230001_unassigned_c8_grass (identical to KM230011_unassigned_c8_maize) is ignored but added at the end
+NOTE: KM230000_unassigned_c8_grass (identical to KM230011_unassigned_c8_maize) is ignored but added at the end
+NOTE: KM229999_unassigned_c8_maize (identical to KM230011_unassigned_c8_maize) is ignored but added at the end
+NOTE: KM229997_unassigned_c8_maize (identical to KM230011_unassigned_c8_maize) is ignored but added at the end
+NOTE: KM229996_unassigned_c8_maize (identical to KM230011_unassigned_c8_maize) is ignored but added at the end
+NOTE: KM229995_unassigned_c8_maize (identical to KM230011_unassigned_c8_maize) is ignored but added at the end
+NOTE: KM229994_unassigned_c8_grass (identical to KM230011_unassigned_c8_maize) is ignored but added at the end
+NOTE: KM229993_unassigned_c8_grass (identical to KM230011_unassigned_c8_maize) is ignored but added at the end
+NOTE: KM229992_unassigned_c8_grass (identical to KM230011_unassigned_c8_maize) is ignored but added at the end
+NOTE: KM229991_unassigned_c8_grass (identical to KM230011_unassigned_c8_maize) is ignored but added at the end
+NOTE: KM229990_unassigned_c8_maize (identical to KM230011_unassigned_c8_maize) is ignored but added at the end
+NOTE: KM229984_unassigned_c8_grass (identical to KM230011_unassigned_c8_maize) is ignored but added at the end
+Alignment was printed to RepA.uniqueseq.phy
+
+For your convenience alignment with unique sequences printed to RepA.uniqueseq.phy
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.003 seconds
+ERROR: Cannot remove file RepA.ckp.gz

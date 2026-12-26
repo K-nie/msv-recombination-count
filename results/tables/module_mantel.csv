@@ -1,0 +1,6 @@
+statistic,observed,null_median,null_97.5pct,p_two_sided,permutations,note
+mantel_pearson,0.9245777609415538,-0.0011654939407161424,0.056687976452422635,0.0001,9999,
+mantel_spearman,0.8586002361113929,-0.00037977203182922264,0.045569098590911974,0.0001,9999,
+partial_mantel_pearson_given_patristic,0.35664329169137643,-0.00018269230125800046,0.0465100621498296,0.0001,9999,"control estimated from the whole alignment, so a lower bound on the half-to-half correlation"
+mantel_pearson_cap_vs_patristic,0.9154193229864209,,,,0,descriptive
+mantel_pearson_rep_vs_patristic,0.9755194106537295,,,,0,descriptive

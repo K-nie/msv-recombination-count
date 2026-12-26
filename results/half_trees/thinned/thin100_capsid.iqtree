@@ -1,0 +1,468 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Input file name: thin100_capsid.fasta
+Type of analysis: tree reconstruction
+Random seed number: 20261222
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 178 sequences with 1057 nucleotide sites
+Number of constant sites: 597 (= 56.4806% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 597 (= 56.4806% of all sites)
+Number of parsimony informative sites: 377
+Number of distinct site patterns: 452
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: GTR+F+G4
+
+Rate parameter R:
+
+  A-C: 0.8159
+  A-G: 0.9631
+  A-T: 1.1482
+  C-G: 0.6703
+  C-T: 2.7253
+  G-T: 1.0000
+
+State frequencies: (empirical counts from alignment)
+
+  pi(A) = 0.2432
+  pi(C) = 0.2642
+  pi(G) = 0.2822
+  pi(T) = 0.2104
+
+Rate matrix Q:
+
+  A   -0.8319     0.246    0.3102    0.2757
+  C    0.2265    -1.097    0.2159    0.6544
+  G    0.2673    0.2021   -0.7095    0.2401
+  T    0.3187    0.8217    0.3221    -1.462
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.3003
+
+ Category  Relative_rate  Proportion
+  1         0.005322       0.25
+  2         0.1047         0.25
+  3         0.5963         0.25
+  4         3.294          0.25
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -11532.4237 (s.e. 486.9866)
+Unconstrained log-likelihood (without tree): -4375.6105
+Number of free parameters (#branches + #model parameters): 362
+Akaike information criterion (AIC) score: 23788.8473
+Corrected Akaike information criterion (AICc) score: 24167.5390
+Bayesian information criterion (BIC) score: 25585.5221
+
+Total tree length (sum of branch lengths): 2.3830
+Sum of internal branch lengths: 1.2887 (54.0785% of tree length)
+
+WARNING: 53 near-zero internal branches (<0.0009) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'KM229975_MSVE_c4_grass' is drawn at root
+Numbers in parentheses are SH-aLRT support (%)
+
++--KM229975_MSVE_c4_grass
+|
++--EU628624_MSVE_c4_grass
+|
+|        +---EU628639_MSVI_c3_grass
+|     +--| (70.1)
+|     |  |                   +-----EU628638_MSVH_c18_grass
+|     |  +-------------------| (100)
+|     |                      |                                                   +--OR258401_MSVG_c9_grass
+|     |                      |                                                +--| (90.1)
+|     |                      |                                                |  |  +--EU628635_MSVG_c9_grass
+|     |                      |                                                |  +--| (73.4)
+|     |                      |                                                |     |  +--OR258398_MSVG_c9_grass
+|     |                      |                                                |     +--| (79)
+|     |                      |                                                |        |  +--OR258400_MSVG_c9_grass
+|     |                      |                                                |        +--| (73.1)
+|     |                      |                                                |           +--EU628632_MSVG_c9_grass
+|     |                      |                                            +---| (99.7)
+|     |                      |                                            |   +--KM229943_MSVG_c9_grass
+|     |                      |                                 +----------| (100)
+|     |                      |                                 |          |            +--KJ437655_MSVF_c10_grass
+|     |                      |                                 |          |         +--| (28.9)
+|     |                      |                                 |          |         |  +--EU628627_MSVF_c11_NA
+|     |                      |                                 |          |      +--| (97.6)
+|     |                      |                                 |          |      |  +--KM229972_MSVF_c10_grass
+|     |                      |                                 |          |   +--| (89)
+|     |                      |                                 |          |   |  +--KM229944_MSVF_c10_grass
+|     |                      |                                 |          +---| (99.8)
+|     |                      |                                 |              |     +**KM229966_MSVF_c10_grass
+|     |                      |                                 |              |  +--| (55.9)
+|     |                      |                                 |              |  |  +--KM229955_MSVF_c10_grass
+|     |                      |                                 |              +--| (90.9)
+|     |                      |                                 |                 +--KM229957_MSVF_c10_grass
+|     |                      |                             +---| (100)
+|     |                      |                             |   +**KM230025_MSVB_c14_grass
+|     |                      |                          +--| (75.4)
+|     |                      |                          |  |  +**EU628621_MSVB_c14_grass
+|     |                      |                          |  +--| (74.9)
+|     |                      |                          |     +--EU628615_MSVB_c14_grass
+|     |                      |                       +--| (85.7)
+|     |                      |                       |  |     +--KM230029_MSVB_c14_grass
+|     |                      |                       |  |  +--| (75.7)
+|     |                      |                       |  |  |  +--KM230023_MSVB_c14_grass
+|     |                      |                       |  +--| (76.5)
+|     |                      |                       |     +--KM230026_MSVB_c14_grass
+|     |                      |                    +--| (12.6)
+|     |                      |                    |  +--EU628616_MSVB_c14_grass
+|     |                      |                 +--| (75.1)
+|     |                      |                 |  +--KM230018_MSVB_c14_grass
+|     |                      |              +--| (99)
+|     |                      |              |  |                                                                                                                       +--ON193626_MSVA_c12_maize
+|     |                      |              |  |                                                                                                                    +--| (99.2)
+|     |                      |              |  |                                                                                                                    |  +**HQ693348_MSVA_c12_maize
+|     |                      |              |  |                                                                                                                 +--| (92)
+|     |                      |              |  |                                                                                                                 |  +--HQ693358_MSVA_c12_maize
+|     |                      |              |  |                                                                                                              +--| (88.9)
+|     |                      |              |  |                                                                                                              |  +--FJ882107_MSVA_c12_maize
+|     |                      |              |  |                                                                                                           +--| (95.8)
+|     |                      |              |  |                                                                                                           |  +--HQ693419_MSVA_c12_maize
+|     |                      |              |  |                                                                                                        +--| (92.4)
+|     |                      |              |  |                                                                                                        |  +--EU628568_MSVA_c12_grass
+|     |                      |              |  |                                                                                                     +--| (83.7)
+|     |                      |              |  |                                                                                                     |  +--EF547075_MSVA_c12_NA
+|     |                      |              |  |                                                                                                  +**| (0)
+|     |                      |              |  |                                                                                                  |  +--KY304885_MSVA_c12_maize
+|     |                      |              |  |                                                                                               +**| (0)
+|     |                      |              |  |                                                                                               |  +**KY618097_MSVA_c12_maize
+|     |                      |              |  |                                                                                            +**| (0)
+|     |                      |              |  |                                                                                            |  +--HQ693316_MSVA_c12_maize
+|     |                      |              |  |                                                                                         +**| (0)
+|     |                      |              |  |                                                                                         |  |     +--KY304902_MSVA_c12_grass
+|     |                      |              |  |                                                                                         |  |  +--| (42.5)
+|     |                      |              |  |                                                                                         |  |  |  +**KY304916_MSVA_c12_maize
+|     |                      |              |  |                                                                                         |  +**| (0)
+|     |                      |              |  |                                                                                         |     |  +**EF547091_MSVA_c12_NA
+|     |                      |              |  |                                                                                         |     +--| (90.7)
+|     |                      |              |  |                                                                                         |        +--KY618089_MSVA_c12_maize
+|     |                      |              |  |                                                                                      +--| (76)
+|     |                      |              |  |                                                                                      |  +--KJ699341_MSVA_c12_maize
+|     |                      |              |  |                                                                                   +**| (0)
+|     |                      |              |  |                                                                                   |  +--KY618090_MSVA_c12_maize
+|     |                      |              |  |                                                                                +**| (0)
+|     |                      |              |  |                                                                                |  |  +--KY618102_MSVA_c12_maize
+|     |                      |              |  |                                                                                |  +--| (83.2)
+|     |                      |              |  |                                                                                |     +**KY618091_MSVA_c12_maize
+|     |                      |              |  |                                                                             +**| (0)
+|     |                      |              |  |                                                                             |  |                    +--ON193572_MSVA_c12_maize
+|     |                      |              |  |                                                                             |  |                 +**| (0)
+|     |                      |              |  |                                                                             |  |                 |  +--EF547112_MSVA_c12_NA
+|     |                      |              |  |                                                                             |  |              +**| (0)
+|     |                      |              |  |                                                                             |  |              |  +--KY304843_MSVA_c12_maize
+|     |                      |              |  |                                                                             |  |           +**| (0)
+|     |                      |              |  |                                                                             |  |           |  |  +--KY304853_MSVA_c12_maize
+|     |                      |              |  |                                                                             |  |           |  +**| (0)
+|     |                      |              |  |                                                                             |  |           |     |  +--HQ693299_MSVA_c12_maize
+|     |                      |              |  |                                                                             |  |           |     +**| (0)
+|     |                      |              |  |                                                                             |  |           |        +--EF547074_MSVA_c12_NA
+|     |                      |              |  |                                                                             |  |        +--| (80.8)
+|     |                      |              |  |                                                                             |  |        |  +--ON193576_MSVA_c12_maize
+|     |                      |              |  |                                                                             |  |     +--| (78.4)
+|     |                      |              |  |                                                                             |  |     |  +--HQ693296_MSVA_c12_maize
+|     |                      |              |  |                                                                             |  |  +--| (85.7)
+|     |                      |              |  |                                                                             |  |  |  |              +--ON193573_MSVA_c12_maize
+|     |                      |              |  |                                                                             |  |  |  |           +**| (0)
+|     |                      |              |  |                                                                             |  |  |  |           |  +--KY304862_MSVA_c12_maize
+|     |                      |              |  |                                                                             |  |  |  |        +--| (85.5)
+|     |                      |              |  |                                                                             |  |  |  |        |  +--EF547064_MSVA_c12_NA
+|     |                      |              |  |                                                                             |  |  |  |     +--| (77.2)
+|     |                      |              |  |                                                                             |  |  |  |     |  |  +--HQ693333_MSVA_c12_maize
+|     |                      |              |  |                                                                             |  |  |  |     |  +**| (0)
+|     |                      |              |  |                                                                             |  |  |  |     |     +--EF547113_MSVA_c12_NA
+|     |                      |              |  |                                                                             |  |  |  |  +--| (79.5)
+|     |                      |              |  |                                                                             |  |  |  |  |  +--EF547120_MSVA_c12_NA
+|     |                      |              |  |                                                                             |  |  |  +**| (0)
+|     |                      |              |  |                                                                             |  |  |     +--KY311956_MSVA_c12_maize
+|     |                      |              |  |                                                                             |  +**| (0)
+|     |                      |              |  |                                                                             |     |           +--KY304920_MSVA_c12_maize
+|     |                      |              |  |                                                                             |     |        +--| (99)
+|     |                      |              |  |                                                                             |     |        |  +**KY618100_MSVA_c12_maize
+|     |                      |              |  |                                                                             |     |     +**| (0)
+|     |                      |              |  |                                                                             |     |     |  |              +--KY304991_MSVA_c12_maize
+|     |                      |              |  |                                                                             |     |     |  |           +**| (0)
+|     |                      |              |  |                                                                             |     |     |  |           |  +--KY304930_MSVA_c12_maize
+|     |                      |              |  |                                                                             |     |     |  |        +--| (72.4)
+|     |                      |              |  |                                                                             |     |     |  |        |  +--KY304927_MSVA_c12_maize
+|     |                      |              |  |                                                                             |     |     |  |     +**| (0)
+|     |                      |              |  |                                                                             |     |     |  |     |  +--HQ693291_MSVA_c12_maize
+|     |                      |              |  |                                                                             |     |     |  |  +--| (83)
+|     |                      |              |  |                                                                             |     |     |  |  |  +--KY304878_MSVA_c12_maize
+|     |                      |              |  |                                                                             |     |     |  +--| (98.2)
+|     |                      |              |  |                                                                             |     |     |     |  +--KY304969_MSVA_c12_maize
+|     |                      |              |  |                                                                             |     |     |     +**| (0)
+|     |                      |              |  |                                                                             |     |     |        +--EF547124_MSVA_c12_NA
+|     |                      |              |  |                                                                             |     |  +**| (0)
+|     |                      |              |  |                                                                             |     |  |  |     +--FJ882149_MSVA_c12_maize
+|     |                      |              |  |                                                                             |     |  |  |  +--| (84.7)
+|     |                      |              |  |                                                                             |     |  |  |  |  |  +**FJ882145_MSVA_c12_maize
+|     |                      |              |  |                                                                             |     |  |  |  |  +**| (0)
+|     |                      |              |  |                                                                             |     |  |  |  |     +**FJ882147_MSVA_c12_maize
+|     |                      |              |  |                                                                             |     |  |  +**| (0)
+|     |                      |              |  |                                                                             |     |  |     +--FJ882140_MSVA_c12_maize
+|     |                      |              |  |                                                                             |     +--| (72.4)
+|     |                      |              |  |                                                                             |        +--FJ882102_MSVA_c12_maize
+|     |                      |              |  |                                                                          +--| (78.3)
+|     |                      |              |  |                                                                          |  +--KY311963_MSVA_c12_maize
+|     |                      |              |  |                                                                       +--| (78.2)
+|     |                      |              |  |                                                                       |  +--HQ693284_MSVA_c12_maize
+|     |                      |              |  |                                                                    +**| (0)
+|     |                      |              |  |                                                                    |  |                 +--KY311930_MSVA_c12_maize
+|     |                      |              |  |                                                                    |  |              +**| (0)
+|     |                      |              |  |                                                                    |  |              |  +--KY311919_MSVA_c12_maize
+|     |                      |              |  |                                                                    |  |           +--| (74.3)
+|     |                      |              |  |                                                                    |  |           |  +--KY304988_MSVA_c12_maize
+|     |                      |              |  |                                                                    |  |        +**| (0)
+|     |                      |              |  |                                                                    |  |        |  |     +--FJ882092_MSVA_c12_maize
+|     |                      |              |  |                                                                    |  |        |  |  +**| (0)
+|     |                      |              |  |                                                                    |  |        |  |  |  +--EF547070_MSVA_c12_NA
+|     |                      |              |  |                                                                    |  |        |  +--| (73.5)
+|     |                      |              |  |                                                                    |  |        |     +--HQ693313_MSVA_c12_maize
+|     |                      |              |  |                                                                    |  |     +**| (0)
+|     |                      |              |  |                                                                    |  |     |  |                 +**KY311927_MSVA_c12_maize
+|     |                      |              |  |                                                                    |  |     |  |              +**| (0)
+|     |                      |              |  |                                                                    |  |     |  |              |  |  +--HQ693473_MSVA_c12_maize
+|     |                      |              |  |                                                                    |  |     |  |              |  +**| (0)
+|     |                      |              |  |                                                                    |  |     |  |              |     +--KY311913_MSVA_c12_maize
+|     |                      |              |  |                                                                    |  |     |  |           +--| (82.5)
+|     |                      |              |  |                                                                    |  |     |  |           |  +--KY304926_MSVA_c12_maize
+|     |                      |              |  |                                                                    |  |     |  |        +**| (0)
+|     |                      |              |  |                                                                    |  |     |  |        |  +--KY304868_MSVA_c12_maize
+|     |                      |              |  |                                                                    |  |     |  |     +**| (0)
+|     |                      |              |  |                                                                    |  |     |  |     |  |  +--HQ693289_MSVA_c12_maize
+|     |                      |              |  |                                                                    |  |     |  |     |  +--| (85.6)
+|     |                      |              |  |                                                                    |  |     |  |     |     +**HQ693290_MSVA_c12_maize
+|     |                      |              |  |                                                                    |  |     |  |  +**| (0)
+|     |                      |              |  |                                                                    |  |     |  |  |  +**KY304838_MSVA_c12_maize
+|     |                      |              |  |                                                                    |  |     |  +**| (0)
+|     |                      |              |  |                                                                    |  |     |     |        +--KY311947_MSVA_c12_maize
+|     |                      |              |  |                                                                    |  |     |     |     +**| (0)
+|     |                      |              |  |                                                                    |  |     |     |     |  +--KY304898_MSVA_c12_maize
+|     |                      |              |  |                                                                    |  |     |     |  +**| (0)
+|     |                      |              |  |                                                                    |  |     |     |  |  +--KY304944_MSVA_c12_maize
+|     |                      |              |  |                                                                    |  |     |     +**| (0)
+|     |                      |              |  |                                                                    |  |     |        |  +--HQ693292_MSVA_c12_maize
+|     |                      |              |  |                                                                    |  |     |        +**| (0)
+|     |                      |              |  |                                                                    |  |     |           +--HQ693458_MSVA_c12_maize
+|     |                      |              |  |                                                                    |  |  +--| (76.2)
+|     |                      |              |  |                                                                    |  |  |  +--HQ693317_MSVA_c12_maize
+|     |                      |              |  |                                                                    |  +--| (89.3)
+|     |                      |              |  |                                                                    |     +--HQ693294_MSVA_c12_maize
+|     |                      |              |  |                                                                 +--| (87.4)
+|     |                      |              |  |                                                                 |  |  +--KY304951_MSVA_c12_maize
+|     |                      |              |  |                                                                 |  +--| (86.5)
+|     |                      |              |  |                                                                 |     +--KY304941_MSVA_c12_maize
+|     |                      |              |  |                                                              +--| (74)
+|     |                      |              |  |                                                              |  +--HQ693437_MSVA_c12_maize
+|     |                      |              |  |                                                           +--| (95.1)
+|     |                      |              |  |                                                           |  |  +--KY304936_MSVA_c12_maize
+|     |                      |              |  |                                                           |  +--| (74.8)
+|     |                      |              |  |                                                           |     +--EF547083_MSVA_c12_NA
+|     |                      |              |  |                                                        +--| (95)
+|     |                      |              |  |                                                        |  +--KY290456_MSVA_c12_maize
+|     |                      |              |  |                                                     +--| (15.4)
+|     |                      |              |  |                                                     |  +--FJ882106_MSVA_c12_maize
+|     |                      |              |  |                                                  +--| (79.3)
+|     |                      |              |  |                                                  |  |  +--KY618118_MSVA_c12_maize
+|     |                      |              |  |                                                  |  +--| (89.5)
+|     |                      |              |  |                                                  |     +--FJ882146_MSVA_c12_maize
+|     |                      |              |  |                                               +--| (87.8)
+|     |                      |              |  |                                               |  |  +--FJ882115_MSVA_c13_maize
+|     |                      |              |  |                                               |  +--| (81.8)
+|     |                      |              |  |                                               |     |           +--KY618088_MSVA_c12_maize
+|     |                      |              |  |                                               |     |        +**| (0)
+|     |                      |              |  |                                               |     |        |  +--KY618087_MSVA_c12_maize
+|     |                      |              |  |                                               |     |     +--| (75.9)
+|     |                      |              |  |                                               |     |     |  +--FJ882091_MSVA_c12_maize
+|     |                      |              |  |                                               |     |  +--| (72.9)
+|     |                      |              |  |                                               |     |  |  +--X01089_MSVA_c12_NA
+|     |                      |              |  |                                               |     +--| (93.5)
+|     |                      |              |  |                                               |        +--KY618086_MSVA_c12_maize
+|     |                      |              |  |                                            +--| (75.2)
+|     |                      |              |  |                                            |  +--KY618112_MSVA_c13_maize
+|     |                      |              |  |                                         +--| (63.2)
+|     |                      |              |  |                                         |  +--FJ882123_MSVA_c13_maize
+|     |                      |              |  |                                      +**| (0)
+|     |                      |              |  |                                      |  +--HQ693443_MSVA_c13_grass
+|     |                      |              |  |                                   +--| (91.5)
+|     |                      |              |  |                                   |  |        +--Y00514_MSVA_c13_NA
+|     |                      |              |  |                                   |  |     +--| (75.2)
+|     |                      |              |  |                                   |  |     |  |  +--HQ693422_MSVA_c13_grass
+|     |                      |              |  |                                   |  |     |  +--| (74.2)
+|     |                      |              |  |                                   |  |     |     |  +--KY618116_MSVA_c13_maize
+|     |                      |              |  |                                   |  |     |     +--| (90.4)
+|     |                      |              |  |                                   |  |     |        +--FJ882137_MSVA_c13_maize
+|     |                      |              |  |                                   |  |  +--| (74.9)
+|     |                      |              |  |                                   |  |  |  +--HQ693432_MSVA_c13_grass
+|     |                      |              |  |                                   |  +**| (0)
+|     |                      |              |  |                                   |     +--FJ882124_MSVA_c13_grass
+|     |                      |              |  |                                +**| (0)
+|     |                      |              |  |                                |  |  +--EU152254_MSVA_c13_NA
+|     |                      |              |  |                                |  +**| (0)
+|     |                      |              |  |                                |     +--FJ882095_MSVA_c13_maize
+|     |                      |              |  |                             +--| (74.2)
+|     |                      |              |  |                             |  |     +--FJ882142_MSVA_c13_maize
+|     |                      |              |  |                             |  |  +--| (90.4)
+|     |                      |              |  |                             |  |  |  +--HQ693436_MSVA_c13_grass
+|     |                      |              |  |                             |  +--| (84.1)
+|     |                      |              |  |                             |     +--HQ693411_MSVA_c13_grass
+|     |                      |              |  |                          +--| (88.3)
+|     |                      |              |  |                          |  +--KY618103_MSVA_c13_maize
+|     |                      |              |  |                       +--| (89)
+|     |                      |              |  |                       |  |     +--EU152255_MSVA_c13_NA
+|     |                      |              |  |                       |  |  +**| (0)
+|     |                      |              |  |                       |  |  |  |     +--EU628573_MSVA_c13_NA
+|     |                      |              |  |                       |  |  |  |  +--| (86.2)
+|     |                      |              |  |                       |  |  |  |  |  +--HQ693469_MSVA_c13_grass
+|     |                      |              |  |                       |  |  |  +**| (0)
+|     |                      |              |  |                       |  |  |     +--FJ882141_MSVA_c13_maize
+|     |                      |              |  |                       |  +--| (73.4)
+|     |                      |              |  |                       |     +--EU628576_MSVA_c13_grass
+|     |                      |              |  |                    +--| (73.5)
+|     |                      |              |  |                    |  +--KY618110_MSVA_c13_maize
+|     |                      |              |  |                 +--| (98.9)
+|     |                      |              |  |                 |  +--HQ693417_MSVA_c13_maize
+|     |                      |              |  |              +--| (86.6)
+|     |                      |              |  |              |  |  +--FJ882110_MSVA_c13_maize
+|     |                      |              |  |              |  +**| (0)
+|     |                      |              |  |              |     +**FJ882108_MSVA_c13_maize
+|     |                      |              |  |           +--| (20.8)
+|     |                      |              |  |           |  |  +--KY618117_MSVA_c13_maize
+|     |                      |              |  |           |  +--| (99.3)
+|     |                      |              |  |           |     +--KY618115_MSVA_c13_maize
+|     |                      |              |  |        +--| (94.1)
+|     |                      |              |  |        |  +--KY618105_MSVA_c13_maize
+|     |                      |              |  |     +--| (91.7)
+|     |                      |              |  |     |  +--FJ882109_MSVA_c13_maize
+|     |                      |              |  |  +--| (100)
+|     |                      |              |  |  |  |     +--KY618120_MSVA_c13_maize
+|     |                      |              |  |  |  |  +--| (92.2)
+|     |                      |              |  |  |  |  |  +--FJ882103_MSVA_c13_maize
+|     |                      |              |  |  |  +--| (99.8)
+|     |                      |              |  |  |     +**X94330_MSVA_c13_maize
+|     |                      |              |  +--| (82.8)
+|     |                      |              |     |  +--EU628620_MSVB_c14_grass
+|     |                      |              |     +--| (35.8)
+|     |                      |              |        +--EU628618_MSVB_c14_grass
+|     |                      |           +--| (77.5)
+|     |                      |           |  +--KM230020_MSVB_c16_grass
+|     |                      |        +--| (86.3)
+|     |                      |        |  |                       +--EU628607_MSVB_c16_NA
+|     |                      |        |  |                    +--| (66.6)
+|     |                      |        |  |                    |  +--EU628589_MSVB_c16_grass
+|     |                      |        |  |                 +**| (0)
+|     |                      |        |  |                 |  +--EU628606_MSVB_c16_grass
+|     |                      |        |  |              +**| (0)
+|     |                      |        |  |              |  +--EU628590_MSVB_c16_NA
+|     |                      |        |  |           +**| (0)
+|     |                      |        |  |           |  +--EU628601_MSVB_c16_NA
+|     |                      |        |  |        +--| (44.9)
+|     |                      |        |  |        |  +--EU628605_MSVB_c16_grass
+|     |                      |        |  |     +--| (73)
+|     |                      |        |  |     |  +--EU628577_MSVB_c16_grass
+|     |                      |        |  |  +--| (75.7)
+|     |                      |        |  |  |  +--EU628587_MSVB_c16_grass
+|     |                      |        |  +--| (94.1)
+|     |                      |        |     |                 +--EU628608_MSVB_c16_NA
+|     |                      |        |     |              +--| (74.2)
+|     |                      |        |     |              |  |     +--EU628591_MSVB_c16_grass
+|     |                      |        |     |              |  |  +**| (0)
+|     |                      |        |     |              |  |  |  +--EU628583_MSVB_c16_grass
+|     |                      |        |     |              |  +--| (95.2)
+|     |                      |        |     |              |     +--EU628584_MSVB_c16_grass
+|     |                      |        |     |           +--| (91)
+|     |                      |        |     |           |  +--EU628594_MSVB_c16_grass
+|     |                      |        |     |        +--| (92.2)
+|     |                      |        |     |        |  +--EU628592_MSVB_c16_grass
+|     |                      |        |     |     +**| (0)
+|     |                      |        |     |     |  |     +--EU628595_MSVB_c16_grass
+|     |                      |        |     |     |  |  +**| (0)
+|     |                      |        |     |     |  |  |  +--EU628599_MSVB_c16_NA
+|     |                      |        |     |     |  +--| (76.4)
+|     |                      |        |     |     |     +--EU628597_MSVB_c16_NA
+|     |                      |        |     |  +--| (77.1)
+|     |                      |        |     |  |  |  +--KM230017_MSVB_c16_grass
+|     |                      |        |     |  |  +--| (91.3)
+|     |                      |        |     |  |     +--KM230016_MSVB_c16_grass
+|     |                      |        |     +--| (94.6)
+|     |                      |        |        +--EU628582_MSVB_c16_NA
+|     |                      |     +--| (34.5)
+|     |                      |     |  |  +--EU628613_MSVB_c15_grass
+|     |                      |     |  +--| (99.4)
+|     |                      |     |     |  +--EU628612_MSVB_c15_grass
+|     |                      |     |     +--| (91.7)
+|     |                      |     |        +--EU628610_MSVB_c15_grass
+|     |                      +-----| (99.4)
+|     |                            +--KM229939_unassigned_c17_grass
+|  +--| (93.1)
+|  |  |          +--EU628644_MSVK_c6_grass
+|  |  |       +--| (58.4)
+|  |  |       |  |     +--EU628643_MSVK_c6_grass
+|  |  |       |  |  +--| (84.3)
+|  |  |       |  |  |  |  +--EU628642_MSVK_c6_grass
+|  |  |       |  |  |  +--| (95.6)
+|  |  |       |  |  |     +--KM229940_MSVK_c6_grass
+|  |  |       |  +--| (99.3)
+|  |  |       |     |  +--KM229938_MSVC_c5_grass
+|  |  |       |     +--| (94.4)
+|  |  |       |        +--KM229936_MSVC_c5_grass
+|  |  +-------| (100)
+|  |          |  +--KM230012_unassigned_c8_grass
+|  |          +--| (68.3)
+|  |             +--KM229981_unassigned_c7_grass
++--| (69.9)
+   |  +--EU628641_MSVJ_c2_grass
+   +--| (98)
+      +--KM229942_MSVJ_c2_grass
+
+Tree in newick format:
+
+(KM229975_MSVE_c4_grass:0.0166602297,EU628624_MSVE_c4_grass:0.0097085187,(((EU628639_MSVI_c3_grass:0.0580262759,(EU628638_MSVH_c18_grass:0.0758695025,(((((((((((((OR258401_MSVG_c9_grass:0.0023959700,(EU628635_MSVG_c9_grass:0.0023658680,(OR258398_MSVG_c9_grass:0.0035751714,(OR258400_MSVG_c9_grass:0.0023750182,EU628632_MSVG_c9_grass:0.0035657853)73.1:0.0011718661)79:0.0011775832)73.4:0.0011554059)90.1:0.0079056473,KM229943_MSVG_c9_grass:0.0285714964)99.7:0.0538720087,((((KJ437655_MSVF_c10_grass:0.0048787440,EU628627_MSVF_c11_NA:0.0095123491)28.9:0.0011622481,KM229972_MSVF_c10_grass:0.0012892478)97.6:0.0081376544,KM229944_MSVF_c10_grass:0.0015640537)89:0.0050129941,((KM229966_MSVF_c10_grass:0.0000026584,KM229955_MSVF_c10_grass:0.0035682152)55.9:0.0012218727,KM229957_MSVF_c10_grass:0.0071727775)90.9:0.0056723507)99.8:0.0529304320)100:0.1351623548,KM230025_MSVB_c14_grass:0.0000021548)100:0.0561329297,(EU628621_MSVB_c14_grass:0.0000027310,EU628615_MSVB_c14_grass:0.0061026478)74.9:0.0011978379)75.4:0.0012367216,((KM230029_MSVB_c14_grass:0.0018235509,KM230023_MSVB_c14_grass:0.0331726459)75.7:0.0019399689,KM230026_MSVB_c14_grass:0.0036540445)76.5:0.0012072974)85.7:0.0024904765,EU628616_MSVB_c14_grass:0.0036456348)12.6:0.0012197739,KM230018_MSVB_c14_grass:0.0039059121)75.1:0.0018272291,((((((((((((((((((((((((((((((((((((((((ON193626_MSVA_c12_maize:0.0099721483,HQ693348_MSVA_c12_maize:0.0000023693)99.2:0.0126698216,HQ693358_MSVA_c12_maize:0.0022691258)92:0.0049998470,FJ882107_MSVA_c12_maize:0.0126961225)88.9:0.0037511651,HQ693419_MSVA_c12_maize:0.0073552246)95.8:0.0078593774,EU628568_MSVA_c12_grass:0.0101482556)92.4:0.0058371017,EF547075_MSVA_c12_NA:0.0017448308)83.7:0.0022387509,KY304885_MSVA_c12_maize:0.0049105630)0:0.0000021226,KY618097_MSVA_c12_maize:0.0000010000)0:0.0000025213,HQ693316_MSVA_c12_maize:0.0036676202)0:0.0000020093,((KY304902_MSVA_c12_grass:0.0200819018,KY304916_MSVA_c12_maize:0.0000021124)42.5:0.0012204598,(EF547091_MSVA_c12_NA:0.0000022743,KY618089_MSVA_c12_maize:0.0098813563)90.7:0.0024486606)0:0.0000021350)0:0.0000020715,KJ699341_MSVA_c12_maize:0.0024476060)76:0.0009522808,KY618090_MSVA_c12_maize:0.0035903122)0:0.0003482479,(KY618102_MSVA_c12_maize:0.0048866491,KY618091_MSVA_c12_maize:0.0000028179)83.2:0.0012155529)0:0.0000021940,(((((((ON193572_MSVA_c12_maize:0.0012204764,EF547112_MSVA_c12_NA:0.0024436232)0:0.0000010000,KY304843_MSVA_c12_maize:0.0024449175)0:0.0000010000,(KY304853_MSVA_c12_maize:0.0012220280,(HQ693299_MSVA_c12_maize:0.0049259312,EF547074_MSVA_c12_NA:0.0036943068)0:0.0000010000)0:0.0000027219)0:0.0000029864,ON193576_MSVA_c12_maize:0.0036741821)80.8:0.0012274404,HQ693296_MSVA_c12_maize:0.0012168468)78.4:0.0012224107,(((((ON193573_MSVA_c12_maize:0.0024395599,KY304862_MSVA_c12_maize:0.0049008921)0:0.0000021311,EF547064_MSVA_c12_NA:0.0012207112)85.5:0.0012195431,(HQ693333_MSVA_c12_maize:0.0061176910,EF547113_MSVA_c12_NA:0.0012190487)0:0.0000021306)77.2:0.0012235703,EF547120_MSVA_c12_NA:0.0012206566)79.5:0.0012149419,KY311956_MSVA_c12_maize:0.0061323823)0:0.0000021871)85.7:0.0012160884,((((KY304920_MSVA_c12_maize:0.0073625250,KY618100_MSVA_c12_maize:0.0000026366)99:0.0073754132,(((((KY304991_MSVA_c12_maize:0.0012062475,KY304930_MSVA_c12_maize:0.0048707771)0:0.0000021021,KY304927_MSVA_c12_maize:0.0036330758)72.4:0.0012069446,HQ693291_MSVA_c12_maize:0.0036125395)0:0.0000022771,KY304878_MSVA_c12_maize:0.0048660575)83:0.0012182562,(KY304969_MSVA_c12_maize:0.0036424540,EF547124_MSVA_c12_NA:0.0012085352)0:0.0000027298)98.2:0.0048997312)0:0.0000020914,((FJ882149_MSVA_c12_maize:0.0048976600,(FJ882145_MSVA_c12_maize:0.0000010000,FJ882147_MSVA_c12_maize:0.0000010000)0:0.0000025585)84.7:0.0012176044,FJ882140_MSVA_c12_maize:0.0036578532)0:0.0000023620)0:0.0000022036,FJ882102_MSVA_c12_maize:0.0073176567)72.4:0.0012168016)0:0.0000022131)0:0.0000021096,KY311963_MSVA_c12_maize:0.0012165497)78.3:0.0012236194,HQ693284_MSVA_c12_maize:0.0012174270)78.2:0.0012139599,((((((KY311930_MSVA_c12_maize:0.0024353367,KY311919_MSVA_c12_maize:0.0036675508)0:0.0000026299,KY304988_MSVA_c12_maize:0.0086353078)74.3:0.0012128971,((FJ882092_MSVA_c12_maize:0.0061324830,EF547070_MSVA_c12_NA:0.0024389877)0:0.0000020917,HQ693313_MSVA_c12_maize:0.0049048203)73.5:0.0012173963)0:0.0000020213,((((((KY311927_MSVA_c12_maize:0.0000010000,(HQ693473_MSVA_c12_maize:0.0012112132,KY311913_MSVA_c12_maize:0.0024351155)0:0.0000021063)0:0.0000027762,KY304926_MSVA_c12_maize:0.0073368489)82.5:0.0012129502,KY304868_MSVA_c12_maize:0.0012142842)0:0.0000021189,(HQ693289_MSVA_c12_maize:0.0048836847,HQ693290_MSVA_c12_maize:0.0000027503)85.6:0.0012134120)0:0.0000021212,KY304838_MSVA_c12_maize:0.0000010000)0:0.0000010000,(((KY311947_MSVA_c12_maize:0.0098736183,KY304898_MSVA_c12_maize:0.0036533615)0:0.0000022275,KY304944_MSVA_c12_maize:0.0048835377)0:0.0000021038,(HQ693292_MSVA_c12_maize:0.0024305005,HQ693458_MSVA_c12_maize:0.0036565099)0:0.0000020755)0:0.0000022334)0:0.0000021021)0:0.0000021864,HQ693317_MSVA_c12_maize:0.0012169682)76.2:0.0012148987,HQ693294_MSVA_c12_maize:0.0024435128)89.3:0.0024387967)0:0.0000025010,(KY304951_MSVA_c12_maize:0.0024401013,KY304941_MSVA_c12_maize:0.0049194120)86.5:0.0024206455)87.4:0.0024529499,HQ693437_MSVA_c12_maize:0.0163570802)74:0.0011891486,(KY304936_MSVA_c12_maize:0.0189841083,EF547083_MSVA_c12_NA:0.0075025277)74.8:0.0011505890)95.1:0.0051676005,KY290456_MSVA_c12_maize:0.0034851072)95:0.0064044253,FJ882106_MSVA_c12_maize:0.0121639235)15.4:0.0013613814,(KY618118_MSVA_c12_maize:0.0134818346,FJ882146_MSVA_c12_maize:0.0066300452)89.5:0.0044818882)79.3:0.0020994170,(FJ882115_MSVA_c13_maize:0.0119589991,((((KY618088_MSVA_c12_maize:0.0074209301,KY618087_MSVA_c12_maize:0.0012148008)0:0.0000022355,FJ882091_MSVA_c12_maize:0.0036639463)75.9:0.0011953263,X01089_MSVA_c12_NA:0.0024867240)72.9:0.0012168027,KY618086_MSVA_c12_maize:0.0036782617)93.5:0.0054622609)81.8:0.0037239044)87.8:0.0029839898,KY618112_MSVA_c13_maize:0.0036703408)75.2:0.0012053989,FJ882123_MSVA_c13_maize:0.0024385181)63.2:0.0024295079,HQ693443_MSVA_c13_grass:0.0098381600)0:0.0000020875,(((Y00514_MSVA_c13_NA:0.0036470824,(HQ693422_MSVA_c13_grass:0.0049175783,(KY618116_MSVA_c13_maize:0.0082869239,FJ882137_MSVA_c13_maize:0.0070201910)90.4:0.0043188909)74.2:0.0011769458)75.2:0.0012229187,HQ693432_MSVA_c13_grass:0.0036385088)74.9:0.0024368654,FJ882124_MSVA_c13_grass:0.0048966903)0:0.0000023087)91.5:0.0012126713,(EU152254_MSVA_c13_NA:0.0036576833,FJ882095_MSVA_c13_maize:0.0073462246)0:0.0000022131)0:0.0000022682,((FJ882142_MSVA_c13_maize:0.0048787277,HQ693436_MSVA_c13_grass:0.0061671630)90.4:0.0037062286,HQ693411_MSVA_c13_grass:0.0024690424)84.1:0.0049194827)74.2:0.0012131347,KY618103_MSVA_c13_maize:0.0086681781)88.3:0.0024634660,((EU152255_MSVA_c13_NA:0.0048894271,((EU628573_MSVA_c13_NA:0.0049447607,HQ693469_MSVA_c13_grass:0.0049459813)86.2:0.0036614241,FJ882141_MSVA_c13_maize:0.0036633912)0:0.0000020117)0:0.0000020886,EU628576_MSVA_c13_grass:0.0036556160)73.4:0.0024406780)89:0.0024753059,KY618110_MSVA_c13_maize:0.0074009370)73.5:0.0011027818,HQ693417_MSVA_c13_maize:0.0049492725)98.9:0.0087011256,(FJ882110_MSVA_c13_maize:0.0012043965,FJ882108_MSVA_c13_maize:0.0000010000)0:0.0000025043)86.6:0.0024376964,(KY618117_MSVA_c13_maize:0.0012210068,KY618115_MSVA_c13_maize:0.0035848961)99.3:0.0111497547)20.8:0.0023990024,KY618105_MSVA_c13_maize:0.0051323625)94.1:0.0096591722,FJ882109_MSVA_c13_maize:0.0128690550)91.7:0.0115171543,((KY618120_MSVA_c13_maize:0.0012068555,FJ882103_MSVA_c13_maize:0.0085726352)92.2:0.0024215208,X94330_MSVA_c13_maize:0.0000029399)99.8:0.0242297656)100:0.0392388908,(EU628620_MSVB_c14_grass:0.0012287033,EU628618_MSVB_c14_grass:0.0011993052)35.8:0.0010543169)82.8:0.0032614170)99:0.0160664199,KM230020_MSVB_c16_grass:0.0256735320)77.5:0.0030716805,((((((((EU628607_MSVB_c16_NA:0.0024535314,EU628589_MSVB_c16_grass:0.0024511251)66.6:0.0024540584,EU628606_MSVB_c16_grass:0.0024389633)0:0.0000021594,EU628590_MSVB_c16_NA:0.0036688830)0:0.0000022101,EU628601_MSVB_c16_NA:0.0012183648)0:0.0000022160,EU628605_MSVB_c16_grass:0.0024358146)44.9:0.0012396296,EU628577_MSVB_c16_grass:0.0061942932)73:0.0011368175,EU628587_MSVB_c16_grass:0.0049795285)75.7:0.0010650914,((((((EU628608_MSVB_c16_NA:0.0036582753,((EU628591_MSVB_c16_grass:0.0048629929,EU628583_MSVB_c16_grass:0.0036424490)0:0.0000020837,EU628584_MSVB_c16_grass:0.0024172769)95.2:0.0049104261)74.2:0.0011642274,EU628594_MSVB_c16_grass:0.0099615153)91:0.0037763070,EU628592_MSVB_c16_grass:0.0061362383)92.2:0.0039087923,((EU628595_MSVB_c16_grass:0.0024475938,EU628599_MSVB_c16_NA:0.0061511546)0:0.0000010000,EU628597_MSVB_c16_NA:0.0036760390)76.4:0.0022475462)0:0.0000254581,(KM230017_MSVB_c16_grass:0.0024233207,KM230016_MSVB_c16_grass:0.0037198343)91.3:0.0037345824)77.1:0.0036563765,EU628582_MSVB_c16_NA:0.0026761433)94.6:0.0062404043)94.1:0.0072209239)86.3:0.0062230182,(EU628613_MSVB_c15_grass:0.0087251294,(EU628612_MSVB_c15_grass:0.0021015670,EU628610_MSVB_c15_grass:0.0118746214)91.7:0.0085147379)99.4:0.0197293835)34.5:0.0203660119,KM229939_unassigned_c17_grass:0.0247107153)99.4:0.0715261953)100:0.2343491922)70.1:0.0278111094,((EU628644_MSVK_c6_grass:0.0099170331,((EU628643_MSVK_c6_grass:0.0075861754,(EU628642_MSVK_c6_grass:0.0083776184,KM229940_MSVK_c6_grass:0.0037358322)95.6:0.0072858109)84.3:0.0033543209,(KM229938_MSVC_c5_grass:0.0121625768,KM229936_MSVC_c5_grass:0.0087631704)94.4:0.0065449324)99.3:0.0199518801)58.4:0.0085884631,(KM230012_unassigned_c8_grass:0.0234229407,KM229981_unassigned_c7_grass:0.0261706249)68.3:0.0149259553)100:0.1013685091)93.1:0.0223011825,(EU628641_MSVJ_c2_grass:0.0157143947,KM229942_MSVJ_c2_grass:0.0158091636)98:0.0218299674)69.9:0.0178391694);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t thin_out_100/thin100_capsid.treefile -m "GTR{0.815882,0.963108,1.14824,0.670342,2.72534}+F{0.243213,0.264173,0.282227,0.210387}+G4{0.300326}" --length 1057
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s thin100_capsid.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s thin100_capsid.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Tue Dec 22 11:31:26 2026
+Total CPU time used: 768.598 seconds (0h:12m:48s)
+Total wall-clock time used: 388.48 seconds (0h:6m:28s)
+

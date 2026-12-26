@@ -1,0 +1,22 @@
+- The project is out-of-sync -- use `renv::status()` for details.
+Warning message:
+package 'dplyr' was built under R version 4.4.3 
+Scale for y is already present.
+Adding another scale for y, which will replace the existing scale.
+Scale for fill is already present.
+Adding another scale for fill, which will replace the existing scale.
+Warning message:
+In plot_theme(plot) :
+  The `base_size` theme element is not defined in the element hierarchy.
+Warning message:
+In plot_theme(plot) :
+  The `base_size` theme element is not defined in the element hierarchy.
+                              item value
+1                     children (m)   933
+2    distinct exact signatures (D)    66
+3                    largest class   234
+4 MSVB x MSVG strain-pair children   587
+5                       singletons    29
+6                       doubletons    11
+R version 4.4.2 (2024-10-31) | ggplot2 3.5.2 | ggtree 3.14.0 
+53 exit 0

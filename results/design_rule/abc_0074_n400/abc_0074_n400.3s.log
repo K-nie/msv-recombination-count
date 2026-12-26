@@ -1,0 +1,61 @@
+════════════════════════════════════════════════════════════════════════════════
+3SEQ -- Full Run
+════════════════════════════════════════════════════════════════════════════════
+
+COMMAND:
+  -full abc_0074_n400.fasta -ptable $CLUSTER_HOME/msv_recomb/env/share/3seq/PVT.3SEQ.2017.700 -id abc_0074_n400
+
+Using 400 sequences as parents.
+Using 400 sequences as children.
+
+Need a p-value of 7.87144e-10 to survive multiple comparisons correction.
+
+All recombinant triplets will be recorded to the file "abc_0074_n400.3s.rec.csv".
+
+Long recombinants will be recorded to the file "abc_0074_n400.3s.longRec".
+
+Loading P-value table from file
+"$CLUSTER_HOME/msv_recomb/env/share/3seq/PVT.3SEQ.2017.700"
+  Table size : 700 * 700 * 700
+
+This will take 436 MB of memory (RAM). Proceed? (Y/N) - YES
+
+Please be patient while the table loads into memory.
+This will typically take less than twenty seconds.
+
+────────────────────────────────────────────────────────────────────────────────
+
+                                                Recombinant
+Progress    Time Elapsed    Minimum P-Value    Triplets Found
+100.000%      000:13:31       0.000000e+00          5922183
+
+────────────────────────────────────────────────────────────────────────────────
+
+Number of triples tested :              6.35208e+07
+Number of p-values computed exactly :   6.35208e+07
+Number of p-values approximated (HS) :  0
+Number of p-values not computed :       0
+
+Number of recombinant triplets :                               	5.92218e+06
+Number of distinct recombinant sequences :                     	400
+Number of distinct recombinant sequences at least 100nt long : 	400
+Longest of short recombinant segments :                        	1341nt
+
+────────────────────────────────────────────────────────────────────────────────
+
+Rejection of the null hypothesis of clonal evolution at p = 0
+                                                        p = 0.000e+00
+                                            Uncorrected p = 0
+                                            Bonferroni  p = 0
+
+────────────────────────────────────────────────────────────────────────────────
+
+The histogram of P-values has been saved in the file "abc_0074_n400.3s.pvalHist".
+
+════════════════════════════════════════════════════════════════════════════════
+
+
+                                            ╔══════════════════════════════════╗
+                                            ║ Log saved at 2026/12/15 08:15:52 ║
+                                            ╚══════════════════════════════════╝
+

@@ -1,0 +1,7 @@
+scenario,n,rho_per_site,mu_per_site,demes,replicate,seed,mean_pairwise_divergence,segregating_sites,true_re_events,true_topology_changes,polymorphic_columns,triplets,triplets_used,detected_bp_exact,detected_bp_bin,detected_parentpair,detected_parentpair_bp,top_class_rows,singleton_signatures,status,pvals_approximated
+island_m5e-3,933,4.5e-06,3.6e-05,10,0,20261260,0.04605,936,191,109,934,933,933,45,38,40,46,151,14,ok,0
+island_m5e-3,933,4.5e-06,3.6e-05,10,1,20261267,0.07066,1031,248,117,1022,933,933,55,37,41,54,175,14,ok,0
+island_m5e-3,933,4.5e-06,3.6e-05,10,2,20261274,0.06143,1053,168,98,1050,933,933,55,43,49,57,154,10,ok,0
+island_m5e-3,933,4.5e-06,3.6e-05,10,3,20261281,0.05156,1026,171,98,1024,933,933,55,45,55,58,235,14,ok,0
+island_m5e-3,933,4.5e-06,3.6e-05,10,4,20261288,0.06567,1000,189,114,993,933,933,54,44,54,56,118,17,ok,0
+island_m5e-3,933,4.5e-06,3.6e-05,10,5,20261295,0.06675,1038,223,100,1036,933,933,50,44,46,51,175,11,ok,0

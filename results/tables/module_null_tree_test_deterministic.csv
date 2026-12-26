@@ -1,0 +1,3 @@
+"partition","statistic","observed","null_2.5pct","null_median","null_97.5pct","p_one_sided","direction_tested","simulations","rate_cap","rate_rep","obs_cap_states","obs_rep_states","null_cap_states","null_rep_states","obs_cap_share","obs_rep_share","null_cap_share","null_rep_share"
+"module_clusters_deterministic.csv","distinct_combinations",20,38,51,65,0.000999000999000999,"low",1000,0.00215443469003188,0.001,12,17,12,16,0.652733118971061,0.814576634512326,0.657020364415863,0.772240085744909
+"module_clusters_deterministic.csv","adjusted_rand_index",0.58631368152982,0.0437999121901877,0.356993894526743,0.681354238171857,0.113886113886114,"high",1000,0.00215443469003188,0.001,12,17,12,16,0.652733118971061,0.814576634512326,0.657020364415863,0.772240085744909

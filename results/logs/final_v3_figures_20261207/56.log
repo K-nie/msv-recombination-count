@@ -1,0 +1,49 @@
+- The project is out-of-sync -- use `renv::status()` for details.
+Warning message:
+package 'dplyr' was built under R version 4.4.3 
+                clade   n shalrt
+1                   A 760  100.0
+2                   B  66     NA
+3                   C   4  100.0
+4                   E   7  100.0
+5                   F  38  100.0
+6                   G  12  100.0
+7                   I   2  100.0
+8                   J   2   99.7
+9                   K   5   88.5
+10     sister lineage  31  100.0
+11 sister lineage + C  35   98.7
+Warning message:
+NAs introduced by coercion 
+A rerooted: 100 unrooted: 100 
+C rerooted: 100 unrooted: 100 
+E rerooted: 100 unrooted: 100 
+F rerooted: 100 unrooted: 100 
+G rerooted: 100 unrooted: 100 
+I rerooted: 100 unrooted: 100 
+J rerooted: 99.7 unrooted: 99.7 
+K rerooted: 88.5 unrooted: 88.5 
+sister lineage rerooted: 100 unrooted: 100 
+sister lineage + C rerooted: 98.7 unrooted: 98.7 
+Scale for y is already present.
+Adding another scale for y, which will replace the existing scale.
+                                                                     check
+1  strain token = GenBank label, else identity assignment, else unassigned
+2                                      cluster token = strain_clusters.csv
+3                                            host token vs NCBI host field
+4 region derived from country_raw (map in fig1v3_phylogeny_region_map.csv)
+5                                                  collection year present
+6                   sister lineage (cluster 8) monophyletic in the ML tree
+7                       SH-aLRT of strain clades unchanged after rerooting
+8                                 dots drawn (>=10 tips and SH-aLRT >= 80)
+  n_checked n_fail                              note
+1       933      0                                  
+2       933      0 0 tips not in strain_clusters.csv
+3       933      0                                  
+4       933      0                86 tips no country
+5       933      0  89 tips no year; range 1979-2019
+6         1      0                                  
+7        11      0                                  
+8       261      0                          105 dots
+sessionInfo
+R version 4.4.2 (2024-10-31) | ggtree 3.14.0 | treeio 1.30.0 | ape 5.8.1 | ggtreeExtra 1.16.0 

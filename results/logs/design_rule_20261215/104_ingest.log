@@ -1,0 +1,4 @@
+('n100', 'ok') 100
+('n200', 'ok') 100
+('n400', 'ok') 100
+wrote results/tables/design_rule_n_truth.csv 300 rows

@@ -1,0 +1,15 @@
+host: a worker node  start: 2026-12-17T13:09:01-06:00
+R version 4.4.2 (2024-10-31) | ape 5.8.1 | phangorn 2.12.1 
+tree: 933 tips, total length 43197.5
+capsid side: rate 0.001 -> median 12 states (observed 12)
+replication side: rate 0.00133 -> median 17 states (observed 17)
+
+attempted 6049, retained 2000 (0.331)
+  quantity observed retained_n median lo hi p_conditional uncond_median
+1        N       20       2000     49 34 67     1.0000000            47
+2    Delta        9       2000      5  0 13     0.9650175             5
+  uncond_p attempted
+1        1      6049
+2       NA      6049
+wrote depth_null_{retained,summary,all_draws}.csv
+end: 2026-12-17T13:48:07-06:00

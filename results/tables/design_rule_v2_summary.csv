@@ -1,0 +1,7 @@
+scenario,side,screens,K_true_median,geo_mean_ratio,min_ratio,max_ratio,coverage,coverage_frac,median_half_width_frac
+n100,train,67,67.0,0.97,0.371,2.4,63/67,0.94,0.833
+n100,validate,33,98.0,0.847,0.283,1.599,27/33,0.818,0.867
+n200,train,67,84.0,0.965,0.438,2.178,63/67,0.94,0.68
+n200,validate,33,132.0,0.84,0.291,1.524,24/33,0.727,0.668
+n400,train,67,103.0,0.959,0.365,1.97,63/67,0.94,0.667
+n400,validate,33,165.0,0.819,0.265,1.532,24/33,0.727,0.631

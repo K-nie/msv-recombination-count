@@ -1,0 +1,37 @@
+# The re-rotation control: the published 933-genome screen repeated on an
+# alignment rotated to a second origin in mid-Rep.
+#
+#   condor_submit rerot.sub
+#
+# Resources follow the measured 700-genome runs: the PVT-700 table is 436 MB
+# resident, so 2 GB covers it with the alignment and 3SEQ's own structures.
+# Each chunk tests 78 children against every pair of the 933 parents, about
+# 3.4e7 triplets, so roughly ten minutes at the measured 1e5 triplets/second.
+
+universe                = vanilla
+# MSV_3SEQ_ENV names the conda env holding the 3SEQ build and its p-value
+# table, so no home path is written into the repository.
+environment             = "MSV_3SEQ_ENV=$ENV(MSV_3SEQ_ENV)"
+executable              = run_rerot.sh
+arguments               = $(tag) $(b) $(e)
+
+should_transfer_files   = YES
+when_to_transfer_output = ON_EXIT
+transfer_input_files    = msv933_rot2000.aln.fasta
+transfer_output_files   = $(tag)
+
+output                  = logs/$(tag).out
+error                   = logs/$(tag).err
+log                     = logs/condor.log
+
+request_cpus            = 1
+request_memory          = 2GB
+request_disk            = 4GB
+max_retries             = 2
+
+# The bioconda 3SEQ build dies with SIGILL on this pool's x86_64-v2 nodes, so
+# AVX2 is a requirement rather than something to discover by retrying.
+requirements            = (OpSys == "LINUX") && (Arch == "X86_64") && \
+                          (Microarch == "x86_64-v3" || Microarch == "x86_64-v4")
+
+queue tag,b,e from chunks.txt

@@ -1,0 +1,63 @@
+════════════════════════════════════════════════════════════════════════════════
+3SEQ -- Full Run
+════════════════════════════════════════════════════════════════════════════════
+
+COMMAND:
+  -full work/full933.fasta -b855 -e932 -id c12
+
+Using 933 sequences as parents.
+Using 78 sequences as children.
+
+Need a p-value of 6.17622e-11 to survive multiple comparisons correction.
+
+All recombinant triplets will be recorded to the file "c12.3s.rec.csv".
+
+Long recombinants will be recorded to the file "c12.3s.longRec".
+
+Searching for P-value table file...
+
+Loading P-value table from file
+"ENV/envs/geneconv3seq/share/3seq/PVT.3SEQ.2017.700"
+  Table size : 700 * 700 * 700
+
+This will take 436 MB of memory (RAM). Proceed? (Y/N) - YES
+
+Please be patient while the table loads into memory.
+This will typically take less than twenty seconds.
+
+────────────────────────────────────────────────────────────────────────────────
+
+                                                Recombinant
+Progress    Time Elapsed    Minimum P-Value    Triplets Found
+100.000%      000:43:10       3.275975e-29           273585
+
+────────────────────────────────────────────────────────────────────────────────
+
+Number of triples tested :              6.768e+07
+Number of p-values computed exactly :   6.768e+07
+Number of p-values approximated (HS) :  0
+Number of p-values not computed :       0
+
+Number of recombinant triplets :                               	273585
+Number of distinct recombinant sequences :                     	78
+Number of distinct recombinant sequences at least 100nt long : 	71
+Longest of short recombinant segments :                        	1020nt
+
+────────────────────────────────────────────────────────────────────────────────
+
+Rejection of the null hypothesis of clonal evolution at p = 2.65209e-20
+                                                        p = 2.652e-20
+                                            Uncorrected p = 3.27597e-29
+                                            Bonferroni  p = 2.65209e-20
+
+────────────────────────────────────────────────────────────────────────────────
+
+The histogram of P-values has been saved in the file "c12.3s.pvalHist".
+
+════════════════════════════════════════════════════════════════════════════════
+
+
+                                            ╔══════════════════════════════════╗
+                                            ║ Log saved at 2026/12/05 21:08:29 ║
+                                            ╚══════════════════════════════════╝
+

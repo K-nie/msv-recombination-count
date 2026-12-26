@@ -1,0 +1,3 @@
+level,null,events,breakpoints,sir_breakpoints,expected_share,fold_observed,permutations,seed,P_event_permutation,fold_over_null_median,null_fold_median,null_fold_p95
+signature_exact,informative_site (primary),66,132,21,0.07889,2.017,10000,20261215,0.0004,2.333,0.864,1.344
+signature_exact,"length (secondary, descriptive)",66,132,21,0.06263,2.54,10000,20261215,0.0001,2.625,0.968,1.572

@@ -1,0 +1,22 @@
+tree: 933 tips, 1533 nodes
+  34  rep  0  mean p 0.08413  sd 0.08320  q95 0.23463  seg 900  K 22
+  34  rep  1  mean p 0.08295  sd 0.07980  q95 0.22044  seg 908  K 22
+  34  rep  2  mean p 0.08601  sd 0.08098  q95 0.23084  seg 884  K 21
+  34  rep  3  mean p 0.08380  sd 0.08222  q95 0.22990  seg 883  K 23
+  34  rep  4  mean p 0.08546  sd 0.08351  q95 0.23841  seg 902  K 23
+  34  rep  5  mean p 0.08167  sd 0.07778  q95 0.21097  seg 904  K 22
+  34  rep  6  mean p 0.08434  sd 0.08224  q95 0.23368  seg 894  K 23
+  34  rep  7  mean p 0.08127  sd 0.08324  q95 0.23936  seg 890  K 20
+  34  rep  8  mean p 0.08621  sd 0.08309  q95 0.23368  seg 882  K 22
+  34  rep  9  mean p 0.08438  sd 0.08014  q95 0.23368  seg 888  K 22
+  34  rep 10  mean p 0.08277  sd 0.08000  q95 0.22800  seg 903  K 23
+  34  rep 11  mean p 0.09162  sd 0.08790  q95 0.25639  seg 904  K 22
+  34  rep 12  mean p 0.08615  sd 0.08323  q95 0.23084  seg 907  K 22
+  34  rep 13  mean p 0.08385  sd 0.08442  q95 0.22800  seg 908  K 23
+  34  rep 14  mean p 0.08608  sd 0.08082  q95 0.22895  seg 886  K 21
+  34  rep 15  mean p 0.08415  sd 0.07905  q95 0.22800  seg 916  K 23
+  34  rep 16  mean p 0.08048  sd 0.07973  q95 0.22233  seg 886  K 22
+  34  rep 17  mean p 0.08489  sd 0.08407  q95 0.22800  seg 895  K 22
+  34  rep 18  mean p 0.08244  sd 0.08031  q95 0.22611  seg 891  K 21
+  34  rep 19  mean p 0.07799  sd 0.07518  q95 0.21854  seg 885  K 21
+wrote ours.csv

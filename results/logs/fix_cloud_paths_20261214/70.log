@@ -1,0 +1,7 @@
+./scripts/27_detection_correction.py:121: RuntimeWarning: invalid value encountered in subtract
+  t = (gammaln((K - 1) * a + m) - gammaln((K - 1) * a)
+./scripts/27_detection_correction.py:121: RuntimeWarning: invalid value encountered in add
+  t = (gammaln((K - 1) * a + m) - gammaln((K - 1) * a)
+signature_exact D_obs 65.0 K_hat 108.0 phi 0.85 nearest sim D 49.0 gap 16.0
+bp_bin_50nt D_obs 43.0 K_hat 93.5 phi 0.7 nearest sim D 40.0 gap 3.0
+wrote results/tables/fig_calib933_{points,curve,real}.csv

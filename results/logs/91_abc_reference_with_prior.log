@@ -1,0 +1,4 @@
+reference rows: 403
+by scenario: {'abc_prior': 299, 'island_m5e-4': 12, 'gap': 8, 'panmictic': 38, 'growth_g1': 4, 'hotspot_x20': 6, 'hotspot_x5': 6, 'island_even': 6, 'island_m5e-3': 6, 'island_skew98': 6, 'mutgamma_a0.2': 6, 'mutgamma_a0.5': 6}
+dropped: {'approximated p-values': 7, 'no 3SEQ rec.csv (no recombinant flagged, or not returned)': 10}
+real screen: {'D': 65, 'm': 933, 'top_share': 0.2508038585209003, 'sing_share': 0.4461538461538462}

@@ -1,0 +1,7 @@
+scenario,n,rho_per_site,mu_per_site,demes,replicate,seed,mean_pairwise_divergence,segregating_sites,true_re_events,true_topology_changes,polymorphic_columns,triplets,triplets_used,detected_bp_exact,detected_bp_bin,detected_parentpair,detected_parentpair_bp,top_class_rows,singleton_signatures,status,pvals_approximated
+mutgamma_a0.5,933,3.3e-06,4e-05,1,0,20261554,0.05915,844,165,106,840,933,933,72,45,59,72,77,20,ok,0
+mutgamma_a0.5,933,3.3e-06,4e-05,1,1,20261561,0.07058,960,183,113,955,933,933,66,54,65,78,123,15,ok,0
+mutgamma_a0.5,933,3.3e-06,4e-05,1,2,20261568,0.05297,894,139,102,892,933,933,84,51,75,88,83,17,ok,0
+mutgamma_a0.5,933,3.3e-06,4e-05,1,3,20261575,0.07875,955,218,125,952,933,933,74,58,74,83,126,24,ok,0
+mutgamma_a0.5,933,3.3e-06,4e-05,1,4,20261582,0.0509,845,118,78,838,933,933,46,34,48,60,126,6,ok,0
+mutgamma_a0.5,933,3.3e-06,4e-05,1,5,20261589,0.0782,921,191,122,919,933,933,72,56,60,75,62,15,ok,0

@@ -1,0 +1,10 @@
+protein,site,MSV_A,A_f,sister,S_f,grass,G_f,sister_state
+CP,30,R,0.999,K,1.0,K,1.0,grass
+CP,100,R,0.997,K,1.0,K,0.92,grass
+RepA,40,V,0.999,S,1.0,G,0.946,third
+RepA,74,S,0.999,T,1.0,T,0.954,grass
+RepA,96,R,0.996,K,1.0,K,1.0,grass
+RepA,188,T,0.999,I,1.0,I,0.992,grass
+RepA,205,N,0.999,K,1.0,K,0.985,grass
+RepA,243,V,0.925,L,1.0,L,0.985,grass
+RepA,246,H,0.997,K,1.0,Q,0.9,third

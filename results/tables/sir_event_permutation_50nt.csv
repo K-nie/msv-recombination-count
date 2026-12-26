@@ -1,0 +1,3 @@
+level,null,events,breakpoints,sir_breakpoints,expected_share,fold_observed,permutations,seed,P_event_permutation,fold_over_null_median,null_fold_median,null_fold_p95
+strain_pair_bp,informative_site (primary),50,100,15,0.07889,1.901,10000,20261215,0.0047,2.143,0.887,1.394
+strain_pair_bp,"length (secondary, descriptive)",50,100,15,0.06263,2.395,10000,20261215,0.001,2.5,0.958,1.597

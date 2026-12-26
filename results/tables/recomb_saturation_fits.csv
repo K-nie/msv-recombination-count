@@ -1,0 +1,7 @@
+"curve","criterion","asymptote","asymptote_se","observed_max","converged"
+"re-detection","strain_pair",20.1520549115763,2.08401392771873,17,TRUE
+"fixed-detection","strain_pair",17.1785266598409,0.417110517026724,17,TRUE
+"re-detection","strain_pair_bp",71.2384811953478,7.39625429070384,50,TRUE
+"fixed-detection","strain_pair_bp",54.6089626111161,1.52794578637624,50,TRUE
+"re-detection","signature_exact",101.812996736838,9.13322541290764,66,TRUE
+"fixed-detection","signature_exact",75.7617963769732,2.57964188907713,66,TRUE

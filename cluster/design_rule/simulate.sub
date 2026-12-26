@@ -1,0 +1,17 @@
+# Step 1 of the per-n design-rule run: re-simulate $(draws) reference draws
+# (scripts/90 seeds) and write nested subsets of 100, 200 and 400 genomes.
+universe                = vanilla
+executable              = simulate.sh
+arguments               = $(draws)
+should_transfer_files   = YES
+when_to_transfer_output = ON_EXIT
+transfer_input_files    = 22_sim_recomb_truth.py,86_validity_sweep_sim.py,90_abc_reference_sim.py,98_design_subsample_sim.py,truth.tar.gz
+transfer_output_files   = fasta_n,tags.txt
+output                  = logs/simulate.out
+error                   = logs/simulate.err
+log                     = logs/condor.log
+request_cpus            = 1
+request_memory          = 4GB
+request_disk            = 4GB
+requirements            = (OpSys == "LINUX") && (Arch == "X86_64")
+queue

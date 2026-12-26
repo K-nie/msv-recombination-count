@@ -1,0 +1,7 @@
+scenario,n,rho_per_site,mu_per_site,demes,replicate,seed,mean_pairwise_divergence,segregating_sites,true_re_events,true_topology_changes,polymorphic_columns,triplets,triplets_used,detected_bp_exact,detected_bp_bin,detected_parentpair,detected_parentpair_bp,top_class_rows,singleton_signatures,status,pvals_approximated
+hotspot_x20,933,3.7e-06,3.6e-05,1,0,20261512,0.06574,1114,183,102,1111,933,933,53,22,47,60,95,10,ok,0
+hotspot_x20,933,3.7e-06,3.6e-05,1,1,20261519,0.08578,1176,190,94,1170,933,933,48,32,28,47,181,10,ok,0
+hotspot_x20,933,3.7e-06,3.6e-05,1,2,20261526,0.06965,1097,187,95,1096,933,933,59,31,55,68,187,14,ok,0
+hotspot_x20,933,3.7e-06,3.6e-05,1,3,20261533,0.0765,1168,160,101,1161,933,933,35,21,15,33,152,8,ok,0
+hotspot_x20,933,3.7e-06,3.6e-05,1,4,20261540,0.04724,1010,141,98,1007,933,933,74,30,74,84,79,14,ok,0
+hotspot_x20,933,3.7e-06,3.6e-05,1,5,20261547,0.06303,1142,192,117,1134,933,933,68,28,76,89,65,14,ok,0

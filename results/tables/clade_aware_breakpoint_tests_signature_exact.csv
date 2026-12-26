@@ -1,0 +1,10 @@
+"level","test","slice_fraction_of_root_depth","blocks","events_older_than_slice","largest_block_events","fold_observed","ci_lo","ci_hi","excludes_one","resamples","seed","P"
+"signature_exact","clade_block_bootstrap",0.25,3,0,54,2.017,0,6.338,FALSE,10000,20261222,NA
+"signature_exact","clade_block_bootstrap",0.4,5,0,31,2.017,0.204,2.983,FALSE,10000,20261222,NA
+"signature_exact","clade_block_bootstrap",0.5,7,0,31,2.017,0.235,2.796,FALSE,10000,20261222,NA
+"signature_exact","clade_block_bootstrap",0.6,12,0,19,2.017,1.014,3.002,TRUE,10000,20261222,NA
+"signature_exact","clade_block_bootstrap",0.75,20,3,17,2.017,1.132,3.104,TRUE,10000,20261222,NA
+"signature_exact","clade_block_bootstrap",0.9,37,13,13,2.017,1.235,3.237,TRUE,10000,20261222,NA
+"signature_exact","event_bootstrap_reference",NA,66,NA,1,2.017,1.344,2.689,TRUE,10000,20261222,NA
+"signature_exact","mantel_phylo_vs_breakpoint",NA,NA,NA,NA,0.2146,NA,NA,TRUE,9999,20261222,1e-04
+"signature_exact","mantel_phylo_vs_sir_hits",NA,NA,NA,NA,-0.041,NA,NA,FALSE,9999,20261222,0.8376

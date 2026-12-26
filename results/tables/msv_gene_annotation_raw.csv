@@ -1,0 +1,5 @@
+feature,type,start,end,strand,n_genomes,n_at_modal_start,n_at_modal_end,start_range,end_range
+CP,gene,495,1229,+,928,928,927,495-495,1229-1232
+MP,gene,173,484,+,880,865,868,115-367,264-484
+Rep,gene,1404,2584,-,490,377,490,1404-1420,2584-2584
+RepA,gene,1762,2584,-,888,887,886,1762-1874,2584-2778

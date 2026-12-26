@@ -1,0 +1,4 @@
+variant,phi_used,K_hat,lo,hi,width,grid_edge_touched
+"published (Gaussian, phi as fitted)",0.853,108.0,79.9,140.9,61.0,False
+"floored (Gaussian, phi >= 1)",1.0,108.0,78.4,143.9,65.5,False
+"count-based (NB/Poisson, phi >= 1)",1.0,108.0,76.4,144.4,68.0,False

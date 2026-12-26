@@ -1,0 +1,17 @@
+# True no-exchange null (cluster/depth_null/STATISTIC_v2.md), scripts/34 unchanged.
+universe              = vanilla
+executable            = noex_null.sh
+should_transfer_files = YES
+when_to_transfer_output = ON_EXIT
+transfer_input_files  = 34_threshold_depth_simulation.py,31_module_combination_theory.py,msv_timetree.nex,msv_935.aln.fasta
+transfer_output_files = all_draws.csv,run.log
+output                = logs/noex_null.out
+error                 = logs/noex_null.err
+log                   = logs/condor.log
+request_cpus          = 4
+# Measured peak RSS is 259 MB (/usr/bin/time -l, 2 replicates on 2 processes,
+# 2026-12-26). 2 GB leaves a sevenfold margin and is scheduled sooner than the
+# 16 GB this line asked for before, which was a guess.
+request_memory        = 2GB
+request_disk          = 12GB
+queue

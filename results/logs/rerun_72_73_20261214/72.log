@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "<project>/scripts/72_simulator_audit.py", line 19, in <module>
+    m34 = importlib.util.module_from_spec(spec); spec.loader.exec_module(m34)
+                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "<project>/scripts/34_threshold_depth_simulation.py", line 37, in <module>
+    m31 = importlib.util.module_from_spec(spec); spec.loader.exec_module(m31)
+                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "<project>/scripts/31_module_combination_theory.py", line 93, in <module>
+    import dendropy
+ModuleNotFoundError: No module named 'dendropy'
+
+real	0m2.455s
+user	0m0.391s
+sys	0m0.147s

@@ -1,0 +1,13 @@
+criterion,model,trained_on,predicted,mean_abs_rel_err,mean_abs_rel_err_K_ge_20,bias
+bp_bin_50nt,linear,n<=300,n=933,0.509,0.365,-15.61
+bp_bin_50nt,power,n<=300,n=933,0.435,0.317,-21.67
+bp_bin_50nt,uniform,n<=300,n=933,0.454,0.48,34.25
+bp_bin_50nt,uniform_fp,n<=300,n=933,0.775,0.678,42.93
+bp_bin_50nt,dirichlet,n<=300,n=933,0.329,0.332,21.64
+bp_bin_50nt,dirichlet_fp,n<=300,n=933,0.85,0.523,28.89
+signature_exact,linear,n<=300,n=933,0.576,0.466,-36.42
+signature_exact,power,n<=300,n=933,0.558,0.403,-43.8
+signature_exact,uniform,n<=300,n=933,0.35,0.267,24.82
+signature_exact,uniform_fp,n<=300,n=933,0.637,0.474,36.62
+signature_exact,dirichlet,n<=300,n=933,0.257,0.164,10.93
+signature_exact,dirichlet_fp,n<=300,n=933,0.7,0.369,20.97

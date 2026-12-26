@@ -1,0 +1,81 @@
+replicates with K > 0: 196
+fit (all n): s=1.301;log_alpha=-1.935;log_c=-4.378  phi(K>=20)=1.044
+
+K/H(n-1) by tier
+  rho=1e-07   n=  50 K=    2.0 R=   0.45 m/n=0.27
+  rho=1e-07   n= 100 K=    3.4 R=   0.66 m/n=0.65
+  rho=1e-07   n= 200 K=    3.0 R=   0.51 m/n=0.62
+  rho=1e-07   n= 300 K=    2.6 R=   0.42 m/n=0.27
+  rho=1e-07   n= 933 K=    2.6 R=   0.35 m/n=0.38
+  rho=5e-07   n=  50 K=    7.8 R=   1.73 m/n=0.80
+  rho=5e-07   n= 100 K=    8.6 R=   1.66 m/n=0.71
+  rho=5e-07   n= 200 K=   11.4 R=   1.94 m/n=0.84
+  rho=5e-07   n= 300 K=   11.6 R=   1.85 m/n=0.71
+  rho=5e-07   n= 933 K=   14.8 R=   1.99 m/n=0.86
+  rho=2e-06   n=  50 K=   29.5 R=   6.59 m/n=1.00
+  rho=2e-06   n= 100 K=   39.5 R=   7.63 m/n=0.99
+  rho=2e-06   n= 200 K=   44.0 R=   7.49 m/n=1.00
+  rho=2e-06   n= 300 K=   49.2 R=   7.84 m/n=1.00
+  rho=2e-06   n= 933 K=   55.0 R=   7.42 m/n=1.00
+  rho=8e-06   n=  50 K=  110.4 R=  24.64 m/n=1.00
+  rho=8e-06   n= 100 K=  148.9 R=  28.75 m/n=1.00
+  rho=8e-06   n= 200 K=  174.6 R=  29.73 m/n=1.00
+  rho=8e-06   n= 300 K=  197.4 R=  31.43 m/n=1.00
+  rho=8e-06   n= 933 K=  225.1 R=  30.36 m/n=1.00
+  rho=3e-05   n=  50 K=  399.2 R=  89.13 m/n=1.00
+  rho=3e-05   n= 100 K=  520.0 R= 100.44 m/n=1.00
+  rho=3e-05   n= 200 K=  628.4 R= 106.99 m/n=1.00
+  rho=3e-05   n= 300 K=  668.2 R= 106.42 m/n=1.00
+  rho=3e-05   n= 933 K=  778.1 R= 104.94 m/n=1.00
+
+validation: SD of ln(K_hat/K), leave-one-out, against prediction
+  rho=1e-07   n=  50 K=   2.5 bias +0.895  emp SD 0.981  pred SD 1.364  cond 2.01  cover 4/4
+  rho=1e-07   n= 100 K=   3.7 bias +1.044  emp SD 0.546  pred SD 0.965  cond 1.85  cover 6/6
+  rho=1e-07   n= 200 K=   3.1 bias +0.659  emp SD 0.723  pred SD 1.082  cond 2.23  cover 7/7
+  rho=1e-07   n= 300 K=   3.8 bias +0.849  emp SD 0.138  pred SD 0.970  cond 2.12  cover 4/4
+  rho=5e-07   n=  50 K=   7.8 bias +0.802  emp SD 0.290  pred SD 0.711  cond 1.57  cover 8/8
+  rho=5e-07   n= 100 K=   8.6 bias +0.670  emp SD 0.549  pred SD 0.630  cond 1.55  cover 5/7
+  rho=5e-07   n= 200 K=  11.4 bias +0.395  emp SD 0.279  pred SD 0.520  cond 1.58  cover 8/8
+  rho=5e-07   n= 300 K=  11.6 bias +0.413  emp SD 0.321  pred SD 0.512  cond 1.63  cover 8/8
+  rho=5e-07   n= 933 K=  14.8 bias -0.422  emp SD 0.558  pred SD 0.504  cond 2.16  cover 7/8
+  rho=2e-06   n=  50 K=  29.5 bias +0.383  emp SD 0.341  pred SD 0.445  cond 1.56  cover 8/8
+  rho=2e-06   n= 100 K=  39.5 bias +0.313  emp SD 0.152  pred SD 0.345  cond 1.48  cover 8/8
+  rho=2e-06   n= 200 K=  44.0 bias +0.199  emp SD 0.178  pred SD 0.291  cond 1.44  cover 8/8
+  rho=2e-06   n= 300 K=  49.2 bias +0.131  emp SD 0.327  pred SD 0.264  cond 1.43  cover 7/8
+  rho=2e-06   n= 933 K=  55.0 bias -0.379  emp SD 0.256  pred SD 0.236  cond 1.56  cover 5/8
+  rho=8e-06   n=  50 K= 110.4 bias +0.129  emp SD 0.140  pred SD 0.393  cond 2.02  cover 8/8
+  rho=8e-06   n= 100 K= 148.9 bias +0.174  emp SD 0.162  pred SD 0.275  cond 1.79  cover 8/8
+  rho=8e-06   n= 200 K= 174.6 bias +0.045  emp SD 0.111  pred SD 0.205  cond 1.60  cover 8/8
+  rho=8e-06   n= 300 K= 197.4 bias -0.071  emp SD 0.270  pred SD 0.176  cond 1.53  cover 7/8
+  rho=8e-06   n= 933 K= 225.1 bias -0.124  emp SD 0.160  pred SD 0.132  cond 1.42  cover 7/8
+  rho=3e-05   n=  50 K= 399.2 bias -0.252  emp SD 0.194  pred SD 0.553  cond 3.61  cover 8/8
+  rho=3e-05   n= 100 K= 520.0 bias -0.127  emp SD 0.168  pred SD 0.328  cond 2.82  cover 8/8
+  rho=3e-05   n= 200 K= 628.4 bias +0.008  emp SD 0.096  pred SD 0.204  cond 2.25  cover 8/8
+  rho=3e-05   n= 300 K= 668.2 bias -0.057  emp SD 0.104  pred SD 0.160  cond 1.99  cover 8/8
+  rho=3e-05   n= 933 K= 778.1 bias -0.041  emp SD 0.052  pred SD 0.097  cond 1.58  cover 8/8
+  tiers with K>=20: 15; median predicted/empirical SD = 1.70; Spearman-free check: corr(log pred, log emp) = 0.55
+
+design rule (smallest n reaching a 95% relative half-width)
+  R=0.4     target 0.50 -> n = not reached by 3000 (K = , in range )
+  R=0.4     target 0.33 -> n = not reached by 3000 (K = , in range )
+  R=0.4     target 0.25 -> n = not reached by 3000 (K = , in range )
+  R=2.0     target 0.50 -> n = not reached by 3000 (K = , in range )
+  R=2.0     target 0.33 -> n = not reached by 3000 (K = , in range )
+  R=2.0     target 0.25 -> n = not reached by 3000 (K = , in range )
+  R=7.4     target 0.50 -> n = not reached by 3000 (K = , in range )
+  R=7.4     target 0.33 -> n = not reached by 3000 (K = , in range )
+  R=7.4     target 0.25 -> n = not reached by 3000 (K = , in range )
+  R=14.56   target 0.50 -> n = 359 (K = 94.0, in range True)
+  R=14.56   target 0.33 -> n = not reached by 3000 (K = , in range )
+  R=14.56   target 0.25 -> n = not reached by 3000 (K = , in range )
+  R=30.4    target 0.50 -> n = 198 (K = 178.2, in range True)
+  R=30.4    target 0.33 -> n = 598 (K = 211.9, in range True)
+  R=30.4    target 0.25 -> n = 2756 (K = 258.4, in range False)
+  R=104.9   target 0.50 -> n = 198 (K = 615.0, in range True)
+  R=104.9   target 0.33 -> n = 359 (K = 677.6, in range True)
+  R=104.9   target 0.25 -> n = 650 (K = 739.9, in range True)
+  MSV (R = 14.56) at n ~ 933: predicted half-width 0.41
+wrote results/tables/design_rule_growth.csv
+wrote results/tables/design_rule_validation.csv
+wrote results/tables/design_rule_curve.csv
+wrote results/tables/design_rule_rule.csv

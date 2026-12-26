@@ -1,0 +1,103 @@
+accession,length,motif_in_linear_sequence,motif_when_treated_as_circular,motif_spans_record_junction,strain_label,isolate,country,year,host
+AF003952,2690,0,1,1,A,Komatipoort,,,
+AF007881,2701,0,1,1,,,,,
+AF239960,2682,0,1,1,B,VW,,,
+AF239961,2690,0,1,1,A,VM,,,
+AF239962,2683,0,1,1,B,Tas,,,
+AF329878,2689,0,1,1,A,MSV-Ama,Kenya,,
+AF329879,2689,0,1,1,A,MSV-Gat,Kenya,,
+AF329880,2689,0,1,1,A,MSV-Sag,Kenya,,
+AF329881,2689,0,1,1,A,MSV-MatA,Zimbabwe,,
+AF329882,2689,0,1,1,A,MSV-MatB,Zimbabwe,,
+AF329883,2687,0,1,1,A,MSV-MatC,Zimbabwe,,
+AF329884,2687,0,1,1,A,MSV-MakD,South Africa,,
+AF329885,2687,0,1,1,A,MSV-MtKA,Kenya,,
+AF329886,2683,0,1,1,B,MSV-Mom,Kenya,,
+AF329887,2683,0,1,1,B,MSV-Jam,Kenya,,
+AF329888,2689,0,1,1,E,MSV-Pat,South Africa,,
+AF329889,2690,0,1,1,D,MSV-Raw,South Africa,,
+EF015778,2687,0,1,1,,MSV-UWak56,Uganda,,
+EF015779,2687,0,1,1,,MSV-UKas43,,,
+EF015780,2689,0,1,1,,MSV-UKas42,,,
+EF015781,2689,0,1,1,,MSV-UMba27,,,
+EF015782,2689,0,1,1,,MSV-UKab48,,,
+EF015783,2689,0,1,1,,MSV-UMub49,,,
+FM210279,2689,0,1,1,A,MB1K1,Cameroon:Bambui,,Zea mays
+HC035650,2690,0,1,1,,,,,
+HC035653,2690,0,0,0,,,,,
+HC035655,2690,0,0,0,,,,,
+HC035658,2690,0,0,0,,,,,
+HC035661,2690,0,1,1,,,,,
+HC035664,2690,0,0,0,,,,,
+HC035666,2690,0,0,0,,,,,
+HC035669,2690,0,0,0,,,,,
+KX787926,2687,0,1,1,A,Sc97-MR-1,Nigeria,2015,Saccharum officinarum
+KX787927,2687,0,1,1,A,Sc97-MR-4,Nigeria,2015,Saccharum officinarum
+KX787928,2687,0,1,1,A,Mz80-MI-2,Nigeria,2015,Zea mays
+KX787929,2687,0,1,1,A,Mz80-MR-6,Nigeria,2015,Zea mays
+KX787930,2687,0,1,1,A,Mz80-MR-4,Nigeria,2015,Zea mays
+KX787931,2687,0,1,1,A,Mz80-MR-8,Nigeria,2015,Zea mays
+KX787932,2687,0,1,1,A,Mz80-MI-1,Nigeria,2015,Zea mays
+KY554655,2682,0,1,1,B,Contig10A,South Africa,2014,Ehrharta erecta
+KY554656,2682,0,1,1,B,Contig10B,South Africa,2014,Ehrharta erecta
+KY554657,2682,0,1,1,B,Contig11B,South Africa,2014,Ehrharta erecta
+KY554658,2682,0,1,1,B,Contig11C,South Africa,2014,Ehrharta erecta
+KY554659,2682,0,1,1,B,Contig11F,South Africa,2014,Ehrharta erecta
+KY554660,2682,0,1,1,B,Contig4A,South Africa,2014,Ehrharta erecta
+KY554661,2682,0,1,1,B,Contig4B,South Africa,2014,Ehrharta erecta
+KY554662,2682,0,1,1,B,Contig5A,South Africa,2014,Ehrharta erecta
+KY554663,2682,0,1,1,B,Contig6A,South Africa,2014,Ehrharta erecta
+KY554664,2682,0,1,1,B,Contig6B,South Africa,2014,Ehrharta erecta
+KY554665,2682,0,1,1,B,Contig6D,South Africa,2014,Ehrharta erecta
+KY554666,2682,0,1,1,B,Contig7A,South Africa,2014,Ehrharta erecta
+KY554667,2682,0,1,1,B,Contig7B,South Africa,2014,Ehrharta erecta
+KY554668,2682,0,1,1,B,Contig9A,South Africa,2014,Ehrharta erecta
+MH205606,2687,0,1,1,A,KARLO,Kenya,2012,Zea mays
+MH667487,2689,0,1,1,,NA15-Tz,Tanzania: Arusha,2015,Zea mays (maize)
+MH667488,2689,0,1,1,,MDA26-Tz,Tanzania: Arusha,2015,Zea mays (maize)
+MK329306,2687,0,1,1,,MSV-Et-136,Ethiopia: Asosa,2015,Zea mays
+MK329307,2687,0,1,1,,MSV-Et-149,Ethiopia: Asosa,2015,Zea mays
+MK329308,2687,0,1,1,,MSV-MV-171,Ethiopia: Arbaminch Zuria,2016,Zea mays
+MK329309,2687,0,1,1,,MSV-MV-242,Ethiopia: Berecha,2016,Zea mays
+MK546374,2684,0,1,1,,Reunion-Bassin plat-Digitaria ciliaris-RE081-2014,Reunion,2014,Digitaria ciliaris
+MK546375,2684,0,1,1,,Reunion-Bassin plat-Cenchrus echinatus-RE001-2014,Reunion,2014,Cenchrus echinatus
+MK546376,2684,0,1,1,,Reunion-Bassin plat-Digitaria ciliaris-RE019-2014,Reunion,2014,Digitaria ciliaris
+MK546377,2686,0,1,1,,Reunion-Bassin plat-Dactyloctenium aegyptium-RE025-2014,Reunion,2014,Dactyloctenium aegyptium
+MN901976,2685,0,1,1,,Reunion-Bassin plat-Sorghum arundinaceum-RE179_e-2017,Reunion,2017,Sorghum arundinaceum
+NC_001346,2689,0,1,1,A,MSV-Ama,Kenya,,
+OQ102042,2689,0,1,1,,DSMZ PV-1103,Nigeria: Ibadan,,Zea mays
+OQ102043,2689,0,1,1,,DSMZ PV-1103,Nigeria: Ibadan,,Zea mays
+OQ102044,2689,0,1,1,,DSMZ PV-1103,Nigeria: Ibadan,,Zea mays
+OQ211418,2685,0,1,1,,Reunion-Bassin Plat-Melinis repens-RE1081_48a,France:Reunion,2016,Melinis repens
+OQ211419,2673,0,1,1,,Reunion-Bassin Plat-Chloris gayana-RE1211_16d,France:Reunion,2016,Chloris gayana
+OQ211420,2684,0,1,1,,Reunion-Bassin Plat-Digitaria ciliaris-RE476_43b,France:Reunion,2016,Digitaria ciliaris
+OQ211421,2685,0,1,1,,Reunion-Bassin Plat-Digitaria ciliaris-RE476_16a,France:Reunion,2016,Digitaria ciliaris
+OQ211422,2685,0,1,1,,Reunion-Bassin Plat-Brachiaria umbellata-RE827_b,France:Reunion,2017,Brachiaria umbellata
+OQ211423,2683,0,1,1,,Reunion-Bassin Plat-Digitaria ciliaris-RE946_47j,France:Reunion,2016,Digitaria ciliaris
+OQ211428,2684,0,1,1,,Reunion-Bassin Plat-Brachiaria umbellata-RE060_a,France:Reunion,2017,Brachiaria umbellata
+OQ211429,2685,0,1,1,,Reunion-Bassin Plat-Brachiaria umbellata-RE075_c,France:Reunion,2017,Brachiaria umbellata
+OQ211430,2684,0,1,1,,Reunion-Bassin Plat-Avena sativa-RE116_2j,France:Reunion,2016,Avena sativa
+OQ211431,2685,0,1,1,,Reunion-Bassin Plat-Cenchrus echinatus-RE1363_63j,France:Reunion,2016,Cenchrus echinatus
+OQ211432,2684,0,1,1,,Reunion-Bassin Plat-Digitaria ciliaris-RE1385_16a,France:Reunion,2016,Digitaria ciliaris
+OQ211433,2684,0,1,1,,Reunion-Bassin Plat-Cenchrus echinatus-RE399_b,France:Reunion,2017,Cenchrus echinatus
+OQ211434,2684,0,1,1,,Reunion-Bassin Plat-Cynodon dactylon-RE407_1h,France:Reunion,2016,Cynodon dactylon
+OQ211435,2684,0,1,1,,Reunion-Bassin Plat-Digitaria debilis-RE423_p,France:Reunion,2017,Digitaria debilis
+OQ211436,2685,0,1,1,,Reunion-Bassin Plat-Digitaria ciliaris-RE445_3e,France:Reunion,2016,Digitaria ciliaris
+OQ211437,2685,0,1,1,,Reunion-Bassin Plat-Cynodon dactylon-RE448_38a,France:Reunion,2016,Cynodon dactylon
+OQ211438,2685,0,1,1,,Reunion-Bassin Plat-Digitaria ciliaris-RE450_39h,France:Reunion,2016,Digitaria ciliaris
+OQ211439,2686,0,1,1,,Reunion-Bassin Plat-Digitaria ciliaris-RE467_40c,France:Reunion,2016,Digitaria ciliaris
+OQ211440,2684,0,1,1,,Reunion-Bassin Plat-Chloris gayana-RE468_12g,France:Reunion,2016,Chloris gayana
+OQ211441,2684,0,1,1,,Reunion-Bassin Plat-Chloris gayana-RE468_16d,France:Reunion,2016,Chloris gayana
+OQ211442,2685,0,1,1,,Reunion-Bassin Plat-Chloris gayana-RE468_41f,France:Reunion,2016,Chloris gayana
+OQ211443,2684,0,1,1,,Reunion-Bassin Plat-Melinis repens-RE474_16b,France:Reunion,2016,Melinis repens
+OQ211444,2685,0,1,1,,Reunion-Bassin Plat-Digitaria ciliaris-RE475_14c,France:Reunion,2016,Digitaria ciliaris
+OQ211445,2684,0,1,1,,Reunion-Bassin Plat-Digitaria ciliaris-RE477_11a,France:Reunion,2016,Digitaria ciliaris
+OQ211446,2684,0,1,1,,Reunion-Bassin Plat-Digitaria ciliaris-RE539_44a,France:Reunion,2016,Digitaria ciliaris
+OQ211447,2685,0,1,1,,Reunion-Bassin Plat-Cenchrus echinatus-RE757_14f,France:Reunion,2017,Cenchrus echinatus
+OQ211448,2686,0,1,1,,Reunion-Bassin Plat-Cenchrus echinatus-RE764_a,France:Reunion,2017,Cenchrus echinatus
+OQ211449,2682,0,1,1,,Reunion-Bassin Plat-Cenchrus echinatus-RE765_b,France:Reunion,2017,Cenchrus echinatus
+OQ211450,2684,0,1,1,,Reunion-Bassin Plat-Sorghum arundinaceum-RE767_23h,France:Reunion,2016,Sorghum arundinaceum
+OQ211451,2684,0,1,1,,Reunion-Bassin Plat-Sorghum arundinaceum-RE767_23b,France:Reunion,2016,Sorghum arundinaceum
+OQ211452,2685,0,1,1,,Reunion-Bassin Plat-Digitaria ciliaris-RE834_e,France:Reunion,2017,Digitaria ciliaris
+OQ211453,2684,0,1,1,,Reunion-Bassin Plat-Digitaria ciliaris-RE914_16c,France:Reunion,2016,Digitaria ciliaris
+OQ211454,2684,0,1,1,,Reunion-Bassin Plat-Digitaria ciliaris-RE915_46b,France:Reunion,2016,Digitaria ciliaris
