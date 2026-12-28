@@ -24,7 +24,7 @@ Output
 
 Uses only the Python standard library (urllib) so it runs in base env.
 """
-import csv, json, re, sys, time, urllib.request, urllib.parse
+import csv, json, os, re, sys, time, urllib.request, urllib.parse
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -32,7 +32,15 @@ META = ROOT / "data/processed/msv_metadata.csv"
 GB   = ROOT / "data/raw/ncbi/msv_complete.gb"
 OUT  = ROOT / "data/raw/ncbi/undated_accessions_dates.csv"
 EUTILS = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils"
-TOOL = "msv_durability"; EMAIL = "narhmadey15@gmail.com"   # NCBI etiquette
+TOOL = "msv_durability"
+# NCBI etiquette: E-utilities wants a contact address with each request, so set
+# NCBI_EMAIL to your own before running this script.
+EMAIL = os.environ.get("NCBI_EMAIL", "")
+if not EMAIL:
+    raise SystemExit(
+        "set NCBI_EMAIL to your own address before running this script; "
+        "NCBI asks for a contact with each E-utilities request"
+    )
 
 def targets():
     with open(META) as fh:

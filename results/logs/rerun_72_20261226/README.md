@@ -1,6 +1,6 @@
 # Rerun of script 72, closing the open item of 2026-12-14 (2026-12-26)
 
-Question: the rerun of 2026-12-14 (`results/logs/rerun_72_20261214/README.md`)
+Question: the rerun of 2026-12-14 (`results/logs/rerun_72_73_20261214/README.md`)
 left script 72 unrun and marked it **Open**, recording that "no environment used
 for this project has numpy, scipy and dendropy together". Does an environment
 now have all three, and does script 72 reproduce its stored table?

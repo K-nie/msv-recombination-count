@@ -189,8 +189,9 @@ Each half still rejects the other's topology on 70 well-separated genomes, and
 the conflicting-to-shared ratio does not fall as crowding is removed. Clade B
 stays non-monophyletic in both halves at every sample size.
 
-Reproduce: `Rscript scripts/118_half_trees_clade_thinned.R 150 <dir>` then the
-cluster job in `cluster/half_trees/`, then
+Reproduce: `Rscript scripts/118_half_trees_clade_thinned.R 150 <dir>` then
+an ML search per half under IQ-TREE 3.1.4, GTR+G, SH-aLRT 1000 (run on HTCondor;
+the submit file is not in this repository), then
 `Rscript scripts/117_half_genome_trees.R <capsid> <rep> <out>`. Seed 20261222
 throughout. Trees and AU reports in `results/half_trees/thinned/`.
 

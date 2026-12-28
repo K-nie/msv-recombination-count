@@ -37,7 +37,7 @@ generation.
   `results/tables/recomb_sim933_manifest.json` records the local
   `geneconv3seq` binary path in its `threeseq` field: that field is the
   ingest step's default argument, not the binary that ran these screens.
-* **Copied from** `glbrc:~/msv_sim933/` on 2026-12-08 (rsync of `*.3s.rec.csv`
+* **Copied from** `<submit-host>:~/msv_sim933/` on 2026-12-08 (rsync of `*.3s.rec.csv`
   and `*.3s.log` only). `notes/22` described 39 screens in
   `~/msv_sim933_complete_snapshot`; the 40th (`r8e-06_1`) finished after that
   snapshot and is in the live folder. For the other 39 the `.rec.csv` in the

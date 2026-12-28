@@ -17,7 +17,7 @@ the data cannot vouch for.
 
 | File | What it supplies | Provenance |
 |---|---|---|
-| `results/tables/table_s1_accessions.csv` | `country` and `strain` per accession | GenBank metadata, built by `scripts/74_table_s1.py` |
+| `results/tables/table_s1_accessions.csv` | `country` and `strain` per accession | GenBank metadata, built by `scripts/74_table_s1_accessions.py` |
 | `results/tables/event_clade_table_signature_exact.csv` | the 66 exact-signature classes and their carrier accessions | `scripts/114_event_clade_table.py` |
 
 Country is present for 847 of 933 genomes across 25 countries. Of the 66

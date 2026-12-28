@@ -29,6 +29,10 @@ Raw downloads (GenBank records, NASA POWER pulls, the 3SEQ p-value table) are
 not held here. They are public, and the scripts that fetch them are in
 `scripts/`.
 
+File paths in the scripts and in the recorded tool logs were parameterised after
+the runs to remove an account home directory, so a log's command line shows the
+placeholder rather than the path the job was given.
+
 ## Reproducing the corrected count
 
 Build the Python environment from `environment_msv_py.yml`, then from the
@@ -62,11 +66,14 @@ what it writes.
 
 `cluster/` holds the HTCondor submit files and driver scripts for the
 simulation and screening jobs. They run on a submit host rather than here, and
-they expect `CLUSTER_HOME` in the environment, set to your own working
-directory on that host, under which they look for `msv_recomb/env`,
-`abc_reference/env` and the job inputs. The shell drivers fail immediately with
-a message if it is unset. The `.sub` files take the same path and are edited
-rather than parameterised. The 3SEQ jobs require AVX2 nodes.
+the simulation and screening drivers expect `CLUSTER_HOME` in the environment,
+set to your own working directory on that host, under which they look for
+`msv_recomb/env`, `abc_reference/env` and the job inputs. Those drivers fail
+immediately with a message naming the variable if it is unset. Two sets do not
+take `CLUSTER_HOME`: the `depth_null` drivers build and use environments under
+`$HOME`, and `rerotation/run_rerot.sh` takes `MSV_3SEQ_ENV`, which it guards the
+same way. The `.sub` files take the same path and are edited rather than
+parameterised. The 3SEQ jobs require AVX2 nodes.
 
 ## Applying the correction to another screen
 
@@ -83,13 +90,21 @@ simulations and `scripts/27_detection_correction.py` fits and inverts the model.
 The 196 simulated ancestries are not stored. Each replicate's parameters, seed
 and recorded event count are in `results/tables/recomb_sim_truth.csv` and
 `results/tables/recomb_sim933_truth.csv`, from which the ancestries regenerate
-exactly with `scripts/22_sim_recomb_truth.py`.
+exactly with `scripts/22_sim_recomb_truth.py`. That script imports msprime and
+tskit, so it needs the simulation environment named under Software, not
+`environment_msv_py.yml`.
 
 ## Software
 
 3SEQ 1.8.0 (build 210224, with `PVT.3SEQ.2017.700`), MAFFT v7.526, IQ-TREE
-3.1.4 with LSD2, RDP5CL 5.84, msprime 1.4.5, tskit 1.0.4, Python 3.13 and
-R 4.4.2 under the pinned `renv`.
+3.1.4 with LSD2, RDP5CL 5.84, Python 3.11.18 as pinned in
+`environment_msv_py.yml`, and R 4.4.2 under the pinned `renv`.
+
+The simulation scripts additionally need msprime 1.4.5 and tskit 1.0.4, which
+are **not** in `environment_msv_py.yml`. The simulated histories were produced
+under a separate environment holding those two builds, and that environment is
+not shipped here. Everything except the regeneration of the simulated
+ancestries runs in the pinned environment above.
 
 ## Licence
 

@@ -50,7 +50,7 @@ tskit 1.0.4, Python 3.15.2 (slim_env). Log: `emit.log`.
 ## Submit and collect
 
     tar czf /tmp/vs.tgz --exclude fasta -C cluster validity_sweep
-    scp /tmp/vs.tgz glbrc:~/ && ssh glbrc 'tar xzf vs.tgz && cd validity_sweep \
+    scp /tmp/vs.tgz <user>@<submit-host>:~/ && ssh <user>@<submit-host> 'tar xzf vs.tgz && cd validity_sweep \
         && tar xzf fasta.tar.gz && mkdir -p logs && condor_submit recomb.sub'
 
 `run_3seq.sh` is the fixed wrapper (md5 fd25edcb05ed83e066d774293dbcb423),
