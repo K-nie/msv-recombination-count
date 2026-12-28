@@ -53,6 +53,9 @@ signatures, giving 108 events with a 95% calibration interval of 80 to 141.
 It writes `detection_correction_n933_fits.csv`, `..._oos.csv` and
 `..._inversion.csv`, which are the sources of Tables 1, 4 and 5 of the paper.
 
+Expect about half an hour of single-core CPU: 1,836 s wall on an Apple-silicon
+Mac, almost all of it in the two bootstraps.
+
 `scripts/65_fig6_threshold_depth_v4.R` draws the threshold-depth figure, which
 is numbered as a main-text figure in the earlier version of the manuscript and
 as Supplementary Figure S6 in the version submitted.
