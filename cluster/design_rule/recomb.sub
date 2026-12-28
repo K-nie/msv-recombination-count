@@ -30,4 +30,11 @@ max_retries             = 2
 requirements            = (OpSys == "LINUX") && (Arch == "X86_64") && \
                           (Microarch == "x86_64-v3" || Microarch == "x86_64-v4")
 
+# HTCondor passes no environment to a job unless the submit file asks for it, so
+# without this line every wrapper dies on its CLUSTER_HOME guard, whatever the
+# submitting shell exported. The variable is named rather than written out, so no
+# account home enters a file that may be archived publicly. It must be exported in
+# the shell that runs the submission.
+getenv                  = CLUSTER_HOME
+
 queue tag from tags.txt

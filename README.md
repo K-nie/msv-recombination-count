@@ -53,6 +53,10 @@ signatures, giving 108 events with a 95% calibration interval of 80 to 141.
 It writes `detection_correction_n933_fits.csv`, `..._oos.csv` and
 `..._inversion.csv`, which are the sources of Tables 1, 4 and 5 of the paper.
 
+`scripts/65_fig6_threshold_depth_v4.R` draws the threshold-depth figure, which
+is numbered as a main-text figure in the earlier version of the manuscript and
+as Supplementary Figure S6 in the version submitted.
+
 `scripts/27_detection_correction.py` is the same correction fitted to the 156
 screens at n <= 300, and `scripts/92_abc_event_count.R` produces the estimate
 of 139 that includes population structure, from
@@ -74,6 +78,27 @@ take `CLUSTER_HOME`: the `depth_null` drivers build and use environments under
 `$HOME`, and `rerotation/run_rerot.sh` takes `MSV_3SEQ_ENV`, which it guards the
 same way. The `.sub` files take the same path and are edited rather than
 parameterised. The 3SEQ jobs require AVX2 nodes.
+
+HTCondor gives a job no environment unless the submit file asks for it, so the
+twelve submit files whose wrapper reads `CLUSTER_HOME` carry
+`getenv = CLUSTER_HOME`. Export the variable in the shell that submits, and pass
+it to DAGMan explicitly:
+
+```
+export CLUSTER_HOME=<your working directory on the submit host>
+condor_submit_dag -include_env CLUSTER_HOME <dag file>
+```
+
+The `-include_env` flag is not optional. `condor_submit_dag` runs DAGMan as a
+scheduler job under its own environment filter, which excludes `CLUSTER_HOME`,
+so DAGMan starts without it and every per-node submit then inherits a shell that
+lacks it; the per-stage `getenv` lines are then left asking to inherit something
+that is not there. Without both halves, each wrapper stops on its `CLUSTER_HOME`
+guard.
+
+This form was verified on the same scheduler on a separate submission, not on
+these files. The twelve MSV submit files have not themselves been run since the
+line was added, so the MSV recipe is not verified end to end.
 
 ## Applying the correction to another screen
 
